@@ -1,10 +1,10 @@
 <?php
 
 /**
- * Plugin Name:       Tranzly
+ * Plugin Name:       Tranzly - AI DeepL Translation Plugin
  * Plugin URI:        https://tranzly.io
  * Description:       Translate your WordPress Website content automatically incl./ WooCommerce and Yoast using  Tranzly, A revolutionary AI DeepL WordPress Plugin.
- * Version:           1.0.0
+ * Version:           1.0.2
  * Author:            tranzly
  * Author URI:        https://tranzly.io
  * License:           GPL-2.0+
@@ -19,7 +19,56 @@ if ( !defined( 'ABSPATH' ) ) {
 /**
  * Currently plugin version.
  */
-define( 'TRANZLY_VERSION', '1.0.0' );
+define( 'TRANZLY_VERSION', '1.0.2' );
+
+
+
+
+if ( ! function_exists( 'tranzly_fs' ) ) {
+    // Create a helper function for easy SDK access.
+    function tranzly_fs() {
+        global $tranzly_fs;
+
+        if ( ! isset( $tranzly_fs ) ) {
+            // Include Freemius SDK.
+            require_once dirname(__FILE__) . '/freemius/start.php';
+
+            $tranzly_fs = fs_dynamic_init( array(
+                'id'                  => '6843',
+                'slug'                => 'tranzly',
+                'type'                => 'plugin',
+                'public_key'          => 'pk_41c863827b360a912566ffb91d7fd',
+                'is_premium'          => true,
+                'premium_suffix'      => 'Pro',
+                // If your plugin is a serviceware, set this option to false.
+                'has_premium_version' => true,
+                'has_addons'          => false,
+                'has_paid_plans'      => true,
+                'has_affiliation'     => 'all',
+                'menu'                => array(
+                    'slug'           => 'tranzly',
+                    'first-path'     => 'admin.php?page=tranzly',
+                    'support'        => false,
+                ),
+
+            ) );
+        }
+
+        return $tranzly_fs;
+    }
+
+    // Init Freemius.
+    tranzly_fs();
+    // Signal that SDK was initiated.
+    do_action( 'tranzly_fs_loaded' );
+}
+
+
+
+
+
+
+
 
 
 /**

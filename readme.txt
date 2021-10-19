@@ -1,9 +1,9 @@
 === Tranzly: Automatic Translation ===
 Contributors: tranzly
-Tags: Translation, Woocommerce Translation, Localisation , Translators, Translate, Automatic translation, DeepL, Google Translate, Multilingual, Bulk Translation,
+Tags: Translation, Woocommerce Translation,DeepL, Localisation , Translators, Translate, Automatic translation, Google Translate, Multilingual, Bulk Translation,
 Requires at least: 4.5
-Tested up to: 5.7.2
-Stable tag: 1.0.0
+Tested up to: 5.8.1
+Stable tag: 1.0.2
 Requires PHP: 5.6.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -13,7 +13,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 == Description ==
 
-**Tranzly** is a **Translation Wordpress plugin** .It helps you to automatically generate a multilanguage website in just a few clicks!
+**Tranzly** is a **AI DeepL Translation Wordpress plugin** .It helps you to automatically generate a multilanguage website in just a few clicks!
 
 - This plugin uses [DeepL](https://www.deepl.com/) API to translate the wordpress posts' and pages' content, The title, The content and the slug as well.
 - However, The API Pro key is chargeable, You can find out more details about the api [here](https://www.deepl.com/pro/), Tranzly is not a service or a product provided by DeepL.
@@ -75,6 +75,13 @@ You can email us on support@tranzly.io
 = 1.0 =
 
 == Changelog ==
+
+= 1.0.2 =
+* Added Freeemius SDK
+
+
+= 1.0.1 =
+* Improved code
 
 = 1.0 =
 * Initial release
