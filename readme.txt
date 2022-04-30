@@ -1,14 +1,14 @@
-=== Tranzly: Automatic Translation ===
+=== Tranzly: AI DeepL WordPress Translation ===
 Contributors: tranzly
 Tags: Translation, Woocommerce Translation,DeepL, Localisation , Translators, Translate, Automatic translation, Google Translate, Multilingual, Bulk Translation,
-Requires at least: 4.5
-Tested up to: 5.8.1
-Stable tag: 1.0.2
+Requires at least: 5.0
+Tested up to: 5.9.3
+Stable tag: 1.1.0
 Requires PHP: 5.6.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-**Translate your WordPress Website** content automatically including WooCommerce and Yoast using  Tranzly, A revolutionary AI DeepL WordPress Plugin.
+**Translate your WordPress Website** content automatically including WooCommerce and Yoast using Tranzly, A revolutionary AI DeepL WordPress Plugin.
 
 
 == Description ==
@@ -71,10 +71,16 @@ You can email us on support@tranzly.io
 2. Language Switcher Widget
 3. Traznly MetaBox Options (Pages & Posts)
 
-== Upgrade Notice ==
-= 1.0 =
 
 == Changelog ==
+
+= 1.1.0 =
+* Fixed Freemius SDK
+* Compatible with WP 5.9.3
+
+= 1.0.3 =
+* Compatible with WP 5.9
+
 
 = 1.0.2 =
 * Added Freeemius SDK
