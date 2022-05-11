@@ -4,7 +4,7 @@
  * Plugin Name:       Tranzly - AI DeepL Translation Plugin
  * Plugin URI:        https://tranzly.io
  * Description:       Translate your WordPress Website content automatically incl./ WooCommerce and Yoast using  Tranzly, A revolutionary AI DeepL WordPress Plugin.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Author:            tranzly
  * Author URI:        https://tranzly.io
  * License:           GPL-2.0+

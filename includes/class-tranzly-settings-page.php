@@ -270,7 +270,7 @@ class Tranzly_Settings_Page {
 					<td class="progress-info">
 						<?php
 						
-						echo tranzly_get_placeholder_markup_for_total_translated_posts();
+						echo esc_html(tranzly_get_placeholder_markup_for_total_translated_posts());
 						
 						?>
 					</td>
@@ -504,7 +504,7 @@ class Tranzly_Settings_Page {
 		>
 
 		<?php if ( $desc ) : ?>
-			<p class="description"><?php echo $desc ; ?></p>
+			<p class="description"><?php echo esc_html($desc); ?></p>
 		<?php endif; ?>
 		<?php
 	}
@@ -529,10 +529,10 @@ class Tranzly_Settings_Page {
 		$required    = isset( $field['required'] ) ? $field['required'] : '';
 		$placeholder = isset( $field['placeholder'] ) ? $field['placeholder'] : '';
 		?>
-		<?php echo  $placeholder; ?>
+		<?php echo  esc_html($placeholder); ?>
 
 		<?php if ( $desc ) : ?>
-			<p class="description"><?php echo $desc; ?></p>
+			<p class="description"><?php echo esc_html($desc); ?></p>
 		<?php endif; ?>
 		<?php
 	}
@@ -556,10 +556,10 @@ class Tranzly_Settings_Page {
 		$required    = isset( $field['required'] ) ? $field['required'] : '';
 		$placeholder = isset( $field['placeholder'] ) ? $field['placeholder'] : '';
 		?>
-		<?php echo  $placeholder; ?>
+		<?php echo  esc_html($placeholder); ?>
 
 		<?php if ( $desc ) : ?>
-			<p class="description"><?php echo $desc; ?></p>
+			<p class="description"><?php echo esc_html($desc);  ?></p>
 		<?php endif; ?>
 		<?php
 	}
@@ -624,8 +624,8 @@ class Tranzly_Settings_Page {
 		?>
 		<div class="mylod" id="mylod" style="">
 		    <div class="mylodsub">
-		        <img class="spinner_img" src="<?php echo TRANZLY_PLUGIN_URI ?>../admin/img/world.svg" style="">
-		        <p id="cnmsg"><?php _e( 'AI Translating...' ,'tranzly' ); ?><br><?php _e( 'Check the status below' ,'tranzly' ); ?></p>
+		        <img class="spinner_img" src="<?php echo esc_url(TRANZLY_PLUGIN_URI)?>../admin/img/world.svg" style="">
+		        <p id="cnmsg"><?php esc_html_e( 'AI Translating...' ,'tranzly' ); ?><br><?php esc_html_e( 'Check the status below' ,'tranzly' ); ?></p>
 		    </div>
     	</div>
     	

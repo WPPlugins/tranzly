@@ -127,14 +127,14 @@ class Tranzly_Custom_Widget extends WP_Widget
         ?>
 	<p>
 		<label for="<?php 
-        echo  $this->get_field_id( 'title' ) ;
+        echo  esc_attr($this->get_field_id( 'title' ))  ;
         ?>"><?php 
-        _e( 'Title:', 'tranzly' );
+        esc_html_e( 'Title:', 'tranzly' );
         ?></label> 
 		<input class="widefat" id="<?php 
-        echo  $this->get_field_id( 'title' ) ;
+        echo  esc_attr($this->get_field_id( 'title' )) ;
         ?>" name="<?php 
-        echo  $this->get_field_name( 'title' ) ;
+        echo  esc_attr($this->get_field_name( 'title' )) ;
         ?>" type="text" value="<?php 
         echo  esc_attr( $title ) ;
         ?>" />
@@ -163,8 +163,8 @@ class Tranzly_Custom_Widget extends WP_Widget
 		
 		$instance['title'] = ( ! empty( $instance['title'] ) ) ? sanitize_text_field( strip_tags( $instance['title'] ) ) : '';
         
-        echo  $args['before_widget'] ;
-        echo  $args['before_title'] . apply_filters( 'widget_title', $title ) . $args['after_title'] ;
+        echo  esc_html($args['before_widget']) ;
+        echo  esc_html($args['before_title'] . apply_filters( 'widget_title', $title ) . $args['after_title']) ;
         
         if ( get_post_type_archive_link( 'post' ) == home_url( $wp->request ) . '/' ) {
             ?>
@@ -175,7 +175,7 @@ class Tranzly_Custom_Widget extends WP_Widget
             if ( $cnlang == '' ) {
                 ?>
 			    	<div tranzly_tag="selected" class="tranzly_select_li tranzly_active"><?php 
-                _e( 'Please Select', 'tranzly' );
+                esc_html_e( 'Please Select', 'tranzly' );
                 ?></div>	
 			    	<?php 
             }
@@ -196,7 +196,7 @@ class Tranzly_Custom_Widget extends WP_Widget
                 echo  esc_attr( $code ) ;
                 ?>">
 						<img class="icon_img" src="<?php 
-                echo  TRANZLY_PLUGIN_URI . 'assets/img/' . esc_html( $name ) ;
+                echo  esc_url(TRANZLY_PLUGIN_URI) . 'assets/img/' . esc_html( $name ) ;
                 ?>.png" style="margin: 2px 10px 0 0;float: left;"> <?php 
                 echo  esc_html( $name ) ;
                 ?>
@@ -206,7 +206,7 @@ class Tranzly_Custom_Widget extends WP_Widget
             ?>
 				</div>
 				<input type="hidden" name="tranzly_url" id="tranzly_url" class="tranzly_url" value="<?php 
-            echo  home_url( $wp->request ) ;
+            echo  esc_url(home_url( $wp->request )) ;
             ?>">
 		    </div>
 			<input type="hidden" name="tranzly_page_id" id="tranzly_page_id" value="<?php 
@@ -303,7 +303,7 @@ class Tranzly_Custom_Widget extends WP_Widget
                         ?>
 			    	<div class="cnopen">
 						<img class="icon_img" src="<?php 
-                        echo  TRANZLY_PLUGIN_URI . 'assets/img/' . esc_html( $name ) ;
+                        echo  esc_url(TRANZLY_PLUGIN_URI). 'assets/img/' . esc_html( $name ) ;
                         ?>.png" style="margin: 2px 10px 0 0;float: left;"> <?php 
                         echo  esc_html( $name ) ;
                         ?>
@@ -318,7 +318,7 @@ class Tranzly_Custom_Widget extends WP_Widget
                 ?>
 					<div class="cnopen">
 						<?php 
-                _e( 'Please Select', 'tranzly' );
+                esc_html_e( 'Please Select', 'tranzly' );
                 ?>
 					</div>
 				<?php 
@@ -326,20 +326,20 @@ class Tranzly_Custom_Widget extends WP_Widget
             
             ?>
 				<?php 
-            echo  $cnlink ;
+            echo esc_html($cnlink) ;
             ?>
 				</div>
 				<input type="hidden" name="tranzly_url" id="tranzly_url" class="tranzly_url" value="<?php 
-            echo  home_url( $wp->request ) ;
+            echo  esc_url(home_url( $wp->request )) ;
             ?>">
 		    </div>
 			<input type="hidden" name="tranzly_page_id" id="tranzly_page_id" value="<?php 
-            echo  get_the_ID() ;
+            echo  esc_attr(get_the_ID()) ;
             ?>">
 		    <?php 
         }
         
-        echo  $args['after_widget'] ;
+        echo  esc_html($args['after_widget']) ;
     }
 
 }

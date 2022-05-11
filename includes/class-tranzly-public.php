@@ -83,7 +83,7 @@ class Tranzly_Public {
 		$link      = empty( $link ) ? sanitize_text_field('') : '';
 		$link2      = empty( $link2 ) ? sanitize_text_field('') : '';
 		/*Language switcher language*/
-		$cnlang = ( !empty( $_GET['lang'] ) ? sanitize_text_field( $_GET['lang'] ) : '' );	
+		$cnlang = ( !empty( $_GET['lang'] ) ? sanitize_text_field( wp_unslash($_GET['lang'] )) : '' );	
 			
 		if ($tranzly_post_translated_to_from) {
 			if ($tranzly_post_translated_to_from['0']['tranzly_parent_post_id']) {
@@ -133,26 +133,26 @@ class Tranzly_Public {
 				} 
 		
 		/*Language switcher language*/
-		$cnlang = ( !empty( $_GET['lang'] ) ? sanitize_text_field( $_GET['lang'] ) : '' );
+		$cnlang = ( !empty( $_GET['lang'] ) ? sanitize_text_field( wp_unslash($_GET['lang'] )) : '' );
 		
 		$post_type=get_post_type($post_id);
 		$lang = get_bloginfo( 'language' );
 		if ($tranzly_post_translated_to_from) {
 			if ($cnlang) {?>
-				<meta name="language" content="<?php echo get_site_url(); ?>/<?php echo $cnlang; ?>">
-				<meta name="canonical" href="<?php echo get_site_url(); ?>/<?php echo $cnlang; ?>/<?php echo $cnpost->post_name; ?>">
+				<meta name="language" content="<?php echo esc_url(get_site_url());  ?>/<?php echo esc_attr($cnlang); ?>">
+				<meta name="canonical" href="<?php echo esc_url(get_site_url()); ?>/<?php echo esc_attr($cnlang); ?>/<?php echo esc_attr($cnpost->post_name); ?>">
 			<?php }else{?>
-					<meta name="language" content="<?php echo get_site_url(); ?>/<?php echo $tranzly_post_translated_to_from[0]['translated_to']; ?>">
-					<meta name="canonical" href="<?php echo get_site_url(); ?>/<?php echo $tranzly_post_translated_to_from[0]['translated_to']; ?>/<?php echo $cnpost->post_name; ?>">
+					<meta name="language" content="<?php echo esc_url(get_site_url()); ?>/<?php echo esc_attr($tranzly_post_translated_to_from[0]['translated_to']); ?>">
+					<meta name="canonical" href="<?php echo esc_url(get_site_url()); ?>/<?php echo esc_attr($tranzly_post_translated_to_from[0]['translated_to']);?>/<?php echo esc_attr($cnpost->post_name); ?>">
 			<?php }
 		}
 		if($tranzly_post_translated_to){
 			if ($cnlang) { ?>
-					<meta name="language" content="<?php echo get_site_url(); ?>/<?php echo $cnlang; ?>">
-					<meta name="canonical" href="<?php echo get_site_url(); ?>/<?php echo $cnlang; ?>/<?php echo $cnpost->post_name; ?>">				
+					<meta name="language" content="<?php echo esc_url(get_site_url()); ?>/<?php echo esc_attr($cnlang); ?>">
+					<meta name="canonical" href="<?php echo esc_url(get_site_url()); ?>/<?php echo esc_attr($cnlang); ?>/<?php echo esc_attr($cnpost->post_name); ?>">				
 			<?php }else{ ?>
-					<meta name="language" content="<?php echo get_site_url(); ?>/<?php echo $tranzly_post_translated_to[0]['translated_from']; ?>">
-					<meta name="canonical" href="<?php echo get_site_url(); ?>/<?php echo $tranzly_post_translated_to[0]['translated_from']; ?>/<?php echo $cnpost->post_name; ?>">
+					<meta name="language" content="<?php echo esc_url(get_site_url()); ?>/<?php echo esc_attr($tranzly_post_translated_to[0]['translated_from']); ?>">
+					<meta name="canonical" href="<?php echo esc_url(get_site_url()); ?>/<?php echo esc_attr($tranzly_post_translated_to[0]['translated_from']); ?>/<?php echo esc_attr($cnpost->post_name); ?>">
 			<?php }
 			
 		}
@@ -314,7 +314,7 @@ class Tranzly_Public {
 
 	 public function tranzly_ajax_handaler(){
     	global $wpdb;
-    	$param= isset($_REQUEST['param'])? esc_url(trim($_REQUEST['param'])):"";
+    	$param= isset($_REQUEST['param'])? sanitize_text_field(trim($_REQUEST['param'])):"";
 		
 		
     	if ($param=='find_post_page') {

@@ -1,9 +1,9 @@
 === Tranzly: AI DeepL WordPress Translation ===
 Contributors: tranzly
-Tags: Translation, Woocommerce Translation,DeepL, Localisation , Translators, Translate, Automatic translation, Google Translate, Multilingual, Bulk Translation,
+Tags: Translation,DeepL, Localisation , Translators, Translate, Automatic translation, Google Translate, Multilingual, Bulk Translation,
 Requires at least: 5.0
 Tested up to: 5.9.3
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 Requires PHP: 5.6.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -73,6 +73,8 @@ You can email us on support@tranzly.io
 
 
 == Changelog ==
+= 1.1.1 =
+* Updated Freemius SDK
 
 = 1.1.0 =
 * Fixed Freemius SDK

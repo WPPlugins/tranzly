@@ -26,7 +26,7 @@ class Tranzly_Posts_Translator {
 	}
 
 	/**
-	 * Loads the taxonomy via ajax.
+	 * Loads the taxonomy via ajax.	
 	 */
 	public function load_taxonomy() {
 		check_ajax_referer( 'tranzly_process_translation', '_tranzly_nonce' );
@@ -127,7 +127,7 @@ class Tranzly_Posts_Translator {
 
 		
 			$taxonomies = isset( $_POST['tranzly_options']['taxonomy'] ) ?
-				wp_unslash( $_POST['tranzly_options']['taxonomy'] ) : array();
+			sanitize_text_field(wp_unslash( $_POST['tranzly_options']['taxonomy']) ) : array();
 			
 
 			foreach ( $taxonomies as $taxonony => $terms ) {
@@ -292,7 +292,7 @@ class Tranzly_Posts_Translator {
 
 			
 			$taxonomies = isset( $_POST['tranzly_options']['taxonomy'] ) ?
-				wp_unslash( $_POST['tranzly_options']['taxonomy'] ) : array();
+			sanitize_text_field(wp_unslash( $_POST['tranzly_options']['taxonomy'] )) : array();
 		
 
 			foreach ( $taxonomies as $taxonony => $terms ) {

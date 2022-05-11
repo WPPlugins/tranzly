@@ -105,17 +105,17 @@ class Tranzly_Meta_Box
                             ?>
 									<li>
 										<a target="_blank" href="<?php 
-                            echo  admin_url( 'post.php' ) . '?post=' . $tranzly_child_post_id ;
+                            echo  esc_url(admin_url( 'post.php' ) . '?post=' . $tranzly_child_post_id );
                             ?>&action=edit">
 											<span><?php 
                             echo  esc_html( $name ) ;
                             ?></span>
 										</a> -  <?php 
-                            echo  $post_statusArr[$tranzly_child_post->post_status] ;
+                            echo  esc_html($post_statusArr[$tranzly_child_post->post_status]) ;
                             ?>
 									</li>
 							<?php 
-                        }
+                        }   
                     
                     }
                     
@@ -151,7 +151,7 @@ class Tranzly_Meta_Box
                             if ( $tranzly_parent_post->post_status == 'publish' ) {
                                 ?>
 						 			<a target="_blank" href="<?php 
-                                echo  admin_url( 'post.php' ) . '?post=' . $tranzly_parent_post_id ;
+                                echo  esc_url(admin_url( 'post.php' ) . '?post=' . $tranzly_parent_post_id );
                                 ?>&action=edit"><span><?php 
                                 echo  esc_html( $name ) ;
                                 ?></span></a>
@@ -199,7 +199,7 @@ class Tranzly_Meta_Box
 			
 			
 				<input type="checkbox" name="deepl_translated" cn="<?php 
-        echo  $deepl_translated ;
+        echo  esc_attr($deepl_translated );
         ?>" id="deepl_translated" <?php 
         if ( $deepl_translated == 2 ) {
             echo  'checked' ;
