@@ -1,0 +1,1528 @@
+{
+    "translation-revision-date": "2026-09-30T11:22:23+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "build\/settings.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "tl",
+                "plural-forms": "nplurals=2; plural=(n != 1 && n != 2 && n != 3 && (n%10 == 4 || n%10 == 6 || n%10 == 9));"
+            },
+            "Translate in the background": [
+                "Isalin sa background"
+            ],
+            "Custom fields": [
+                "Mga custom na field"
+            ],
+            "Bulk translate the whole site": [
+                "Isalin nang maramihan ang buong site"
+            ],
+            "Review and approval": [
+                "Suriin at aprubahan"
+            ],
+            "Switch from WPML, Polylang or TranslatePress": [
+                "Lumipat mula sa WPML, Polylang o TranslatePress"
+            ],
+            "Floating switcher": [
+                "Lumulutang na switcher"
+            ],
+            "AI quality check": [
+                "Pagsusuri sa kalidad ng AI"
+            ],
+            "Workflow": [
+                "Daloy ng Trabaho"
+            ],
+            "Next": [
+                "Susunod"
+            ],
+            "Remove": [
+                "Alisin"
+            ],
+            "Open": [
+                "Buksan"
+            ],
+            "Model": [
+                "Modelo"
+            ],
+            "About": [
+                "Tungkol sa"
+            ],
+            "Done": [
+                "Tapos na"
+            ],
+            "Edit": [
+                "I-edit"
+            ],
+            "Side by side": [
+                "Magkatabi"
+            ],
+            "Translate": [
+                "Isalin"
+            ],
+            "Actions": [
+                "Mga Aksyon"
+            ],
+            "Cancelled": [
+                "Kanselahin"
+            ],
+            "Details": [
+                "Mga Detalye"
+            ],
+            "Disconnect": [
+                "Idiskonekta"
+            ],
+            "Expired": [
+                "Nag-expire na"
+            ],
+            "Free": [
+                "Libre"
+            ],
+            "Message": [
+                "Mensahe"
+            ],
+            "No": [
+                "Hindi"
+            ],
+            "Other": [
+                "Iba pa"
+            ],
+            "Sites": [
+                "Mga Site"
+            ],
+            "State": [
+                "Estado"
+            ],
+            "Type": [
+                "Uri"
+            ],
+            "Upgrade": [
+                "Mag-upgrade"
+            ],
+            "Comments and reviews": [
+                "Mga komento at rebyu"
+            ],
+            "Currency": [
+                "Pera"
+            ],
+            "Theme and plugin text": [
+                "Tema at teksto ng plugin"
+            ],
+            "Subdomains and separate domains per language are part of Tranzly Pro.": [
+                "Ang mga subdomain at hiwalay na domain bawat wika ay bahagi ng Tranzly Pro."
+            ],
+            "Language name": [
+                "Pangalan ng wika"
+            ],
+            "Language code": [
+                "Code ng wika"
+            ],
+            "Name and code": [
+                "Pangalan at code"
+            ],
+            "Show each language as": [
+                "Ipakita ang bawat wika bilang"
+            ],
+            "Show flags (a flag is a country, not a language)": [
+                "Ipakita ang mga bandila (ang bandila ay bansa, hindi wika)"
+            ],
+            "Show hidden suggestions on the Overview again": [
+                "Ipakita muli ang mga nakatagong mungkahi sa Pangkalahatang-ideya"
+            ],
+            "All": [
+                "Lahat"
+            ],
+            "%d selected": [
+                "Napili ang %d",
+                "Napili ang %d"
+            ],
+            "Nothing matches.": [
+                "Walang tumutugma."
+            ],
+            "Select all on this page": [
+                "Piliin ang lahat sa pahinang ito"
+            ],
+            "Select": [
+                "Piliin"
+            ],
+            "Pages": [
+                "Mga Pahina"
+            ],
+            "Previous": [
+                "Nakaraan"
+            ],
+            "Page %1$d of %2$d": [
+                "Pahina %1$d ng %2$d"
+            ],
+            "Set up %s in a few minutes": [
+                "I-set up ang %s sa loob ng ilang minuto"
+            ],
+            "Start setup": [
+                "Simulan ang pag-setup"
+            ],
+            "This site": [
+                "Ang site na ito"
+            ],
+            "Edition": [
+                "Edisyon"
+            ],
+            "Sites on this licence": [
+                "Mga site sa lisensyang ito"
+            ],
+            "Version": [
+                "Bersyon"
+            ],
+            "This looks like a staging or local copy, so it does not use up a site on your licence.": [
+                "Mukhang ito ay isang staging o lokal na kop \u0d05\u0d24\u0d3f\u0d28\u0d3e, kaya hindi ito gumagamit ng site sa iyong lisensya."
+            ],
+            "See what Pro adds": [
+                "Tingnan kung ano ang idinaragdag ng Pro"
+            ],
+            "Go to": [
+                "Pumunta sa"
+            ],
+            "Personal": [
+                "Personal"
+            ],
+            "Business": [
+                "Negosyo"
+            ],
+            "Agency": [
+                "Ahensya"
+            ],
+            "Any number of sites": [
+                "Anumang bilang ng mga site"
+            ],
+            "Unlimited sites": [
+                "Walang hanggang mga site"
+            ],
+            "%d site": [
+                "%d site",
+                "%d na site"
+            ],
+            "Pro": [
+                "Pro"
+            ],
+            "%s trial": [
+                "%s pagsubok"
+            ],
+            "Your trial has started. Reload the page to see every Pro feature.": [
+                "Nagsimula na ang iyong pagsubok. I-reload ang pahina upang makita ang bawat Pro feature."
+            ],
+            "The trial could not be started.": [
+                "Hindi masimulan ang pagsubok."
+            ],
+            "Feature": [
+                "Feature"
+            ],
+            "Included": [
+                "Kasama"
+            ],
+            "Not included": [
+                "Hindi kasama"
+            ],
+            "Your licence": [
+                "Ang lisensya mo"
+            ],
+            "%1$d of %2$d in use": [
+                "%1$d ng %2$d ang ginagamit"
+            ],
+            "Renews": [
+                "Nagre-renew"
+            ],
+            "Staging, test and localhost copies of a site are free and never count toward your site limit.": [
+                "Ang mga kopya ng staging, test, at localhost ng isang site ay libre at hindi kailanman ibinibilang sa limitasyon ng iyong site."
+            ],
+            "Your plan includes priority support.": [
+                "Kasama sa iyong plano ang priyoridad na suporta."
+            ],
+            "Manage your licence and billing": [
+                "Pamahalaan ang iyong lisensya at pagsingil"
+            ],
+            "Get more with Pro": [
+                "Kumuha ng higit pa sa Pro"
+            ],
+            "Start a free %d-day trial, no card needed": [
+                "Magsimula ng libreng %d-araw na pagsubok, walang kailangang kard",
+                "Magsimula ng libreng %d-araw na pagsubok, walang kailangang kard"
+            ],
+            "See plans and prices": [
+                "Tingnan ang mga plano at presyo"
+            ],
+            "Use Tranzly and Page Builder Sandwich together? The bundle includes both Pro plugins for less.": [
+                "Gamitin nang magkasama ang Tranzly at Page Builder Sandwich? Kasama sa bundle ang parehong Pro plugins sa mas mababang presyo."
+            ],
+            "Your licence has expired. Renew it to keep getting updates and Pro features.": [
+                "Nag-expire na ang iyong lisensya. I-renew ito para patuloy na makakuha ng mga update at Pro na tampok."
+            ],
+            "Renew now": [
+                "Mag-renew ngayon"
+            ],
+            "Compare the plans": [
+                "Ihambing ang mga plano"
+            ],
+            "Search features": [
+                "Maghanap ng mga feature"
+            ],
+            "Area": [
+                "Lugar"
+            ],
+            "Included in": [
+                "Kasama sa"
+            ],
+            "No feature matches.": [
+                "Walang tumutugmang feature."
+            ],
+            "Features by plan": [
+                "Mga Tampok ayon sa plano"
+            ],
+            "Hide": [
+                "Itago"
+            ],
+            "Activate it on the Plugins screen": [
+                "I-activate ito sa screen ng mga Plugin"
+            ],
+            "Install it": [
+                "I-install ito"
+            ],
+            "Overview": [
+                "Pangkalahatang-ideya"
+            ],
+            "Setup": [
+                "Pag-set up"
+            ],
+            "Plans and licence": [
+                "Mga Plano at Lisensya"
+            ],
+            "Add-ons": [
+                "Mga Add-on"
+            ],
+            "Get help": [
+                "Kumuha ng tulong"
+            ],
+            "Feedback": [
+                "Puna"
+            ],
+            "Your choice could not be saved.": [
+                "Hindi na-save ang iyong pinili."
+            ],
+            "The setup state could not be saved.": [
+                "Hindi na-save ang estado ng setup."
+            ],
+            "Match my computer": [
+                "Itugma ang aking computer"
+            ],
+            "Light": [
+                "Magaan"
+            ],
+            "Dark": [
+                "Madilim"
+            ],
+            "Colour scheme": [
+                "Scheme ng kulay"
+            ],
+            "Help": [
+                "Tulong"
+            ],
+            "Guide to this screen": [
+                "Gabay sa screen na ito"
+            ],
+            "Take the tour": [
+                "Magsimula sa tour"
+            ],
+            "Get help or report a bug": [
+                "Kumuha ng tulong o mag-ulat ng bug"
+            ],
+            "Plugin screens": [
+                "Mga screen ng plugin"
+            ],
+            "That could not be saved.": [
+                "Hindi iyon nai-save."
+            ],
+            "Before you contact support": [
+                "Bago kayo makipag-ugnayan sa suporta"
+            ],
+            "Your request is sent from this site to %s, who make this plugin. We send:": [
+                "Ang iyong kahilingan ay ipinapadala mula sa site na ito sa %s, ang gumawa ng plugin na ito. Ipinapadala namin ang:"
+            ],
+            "your e-mail address and name, so we can reply;": [
+                "ang iyong email address at pangalan, upang makatugon kami;"
+            ],
+            "the subject and message you write;": [
+                "ang paksa at mensaheng isinusulat mo;"
+            ],
+            "your licence ID, so paying customers get priority;": [
+                "ang iyong ID ng lisensya, kaya ang mga nagbabayad na customer ay nakakakuha ng prayoridad;"
+            ],
+            "only if you tick it: site details (WordPress and PHP versions, theme, plugins, an excerpt of the error log with passwords and e-mail addresses removed), which you can read before sending;": [
+                "lamang kung iyong mamarkahan: mga detalye ng site (mga bersyon ng WordPress at PHP, tema, mga plugin, isang sipi ng error log kung saan tinanggal ang mga password at e-mail address), na maaari mong basahin bago ipadala;"
+            ],
+            "only if you add them: logins for your site, stored encrypted and deleted 30 days after your request is closed.": [
+                "kung idadagdag mo lamang ang mga ito: mga login para sa iyong site, na naka-imbak nang naka-encrypt at tinatanggal 30 araw pagkatapos isara ang iyong kahilingan."
+            ],
+            "Privacy policy": [
+                "Patakaran sa privacy"
+            ],
+            "I agree, continue": [
+                "Sumasang-ayon ako, magpatuloy"
+            ],
+            "The connection could not be checked.": [
+                "Hindi nasuri ang koneksyon."
+            ],
+            "That did not work. Try again.": [
+                "Hindi iyon gumana. Subukan ulit."
+            ],
+            "Zinn Digital\u00ae support disconnected this site.": [
+                "Idiniskonekta ng Zinn Digital\u00ae support ang site na ito."
+            ],
+            "Zinn Digital\u00ae support no longer recognises this site.": [
+                "Hindi na kinikilala ng Zinn Digital\u00ae support ang site na ito."
+            ],
+            "You disconnected this site.": [
+                "Na-disconnect mo ang site na ito."
+            ],
+            "Connect this site to support": [
+                "Ikonekta ang site na ito sa suporta"
+            ],
+            "Connected. Replies go to %s.": [
+                "Konektado na. Ang mga tugon ay papunta sa %s."
+            ],
+            "Not connected. You can still send a request with your e-mail address below; connecting saves typing it each time.": [
+                "Hindi nakakonekta. Maaari ka pa ring magpadala ng kahilingan gamit ang iyong email address sa ibaba; nakatipid sa pag-type nito sa tuwing ikokonekta mo ito."
+            ],
+            "E-mail address": [
+                "Address ng E-mail"
+            ],
+            "Your name (optional)": [
+                "Ang iyong pangalan (opsyonal)"
+            ],
+            "I agree to connect this site to Zinn Digital\u00ae support. It sends this site\u2019s address, WordPress and PHP versions and the plugin version, and can be disconnected at any time from here or by Zinn Digital\u00ae.": [
+                "Sumasang-ayon akong ikonekta ang site na ito sa suporta ng Zinn Digital\u00ae. Nagpapadala ito ng address ng site na ito, mga bersyon ng WordPress at PHP, at bersyon ng plugin, at maaaring idiskonekta anumang oras mula rito o ng Zinn Digital\u00ae."
+            ],
+            "Connect": [
+                "Ikonekta"
+            ],
+            "I need help": [
+                "Kailangan ko ng tulong"
+            ],
+            "Report a bug": [
+                "Mag-ulat ng bug"
+            ],
+            "Send feedback": [
+                "Magpadala ng feedback"
+            ],
+            "Request a feature": [
+                "Humiling ng feature"
+            ],
+            "The site details could not be read.": [
+                "Hindi mabasa ang mga detalye ng site."
+            ],
+            "Your request could not be sent. Try again in a few minutes.": [
+                "Hindi naipadala ang iyong kahilingan. Subukang muli pagkalipas ng ilang minuto."
+            ],
+            "WordPress admin": [
+                "Administrador ng WordPress"
+            ],
+            "File manager": [
+                "File manager"
+            ],
+            "cPanel": [
+                "cPanel"
+            ],
+            "FTP \/ SFTP": [
+                "FTP \/ SFTP"
+            ],
+            "Feedback and feature requests": [
+                "Feedback at mga kahilingan sa feature"
+            ],
+            "Sent. Your reference is %s, and our reply will come by e-mail.": [
+                "Naipadala na. Ang inyong sanggunian ay %s, at ang aming tugon ay darating sa pamamagitan ng e-mail."
+            ],
+            "What is it about?": [
+                "Tungkol saan ito?"
+            ],
+            "Reply to (e-mail)": [
+                "Tumugon sa (e-mail)"
+            ],
+            "Subject": [
+                "Paksa"
+            ],
+            "What did you do, what did you expect, and what happened instead?": [
+                "Ano ang ginawa mo, ano ang inasahan mo, und ano ang nangyari sa halip?"
+            ],
+            "Include site details (versions, theme, plugins, error log excerpt)": [
+                "Isama ang mga detalye ng site (mga bersyon, tema, plugin, sipi ng error log)"
+            ],
+            "See exactly what is sent": [
+                "Tingnan nang eksakto kung ano ang ipinadala"
+            ],
+            "Loading\u2026": [
+                "Nagloload\u2026"
+            ],
+            "Logins for support (optional, stored encrypted)": [
+                "Mga pag-log in para sa suporta (opsyonal, nakaimbak na naka-encrypt)"
+            ],
+            "A login is only sent with its password. Leave a row out rather than half-filled.": [
+                "Ang pag-log in ay ipinapadala lamang kasama ang password nito. Mas mabuting huwag nang isama ang isang hilera kaysa sa kalahati lamang ang laman."
+            ],
+            "Login address": [
+                "Address ng pag-login"
+            ],
+            "Username": [
+                "Pangalan ng gumagamit"
+            ],
+            "Password": [
+                "Password"
+            ],
+            "Add a login": [
+                "Magdagdag ng pag-log in"
+            ],
+            "Create a temporary support login": [
+                "Lumikha ng pansamantalang pag-login para sa suporta"
+            ],
+            "A separate user for our support team, without access to users, plugins installation or code editing. It is deleted automatically when it expires, or whenever you revoke it below.": [
+                "Isang hiwalay na user para sa aming support team, na walang access sa mga user, pag-install ng plugin, o pag-edit ng code. Awtomatiko itong binubura kapag nag-expire na ito, o sa tuwing babawiin mo ito sa ibaba."
+            ],
+            "Yes, for %d day": [
+                "Oo, sa loob ng %d na araw",
+                "Oo, sa loob ng %d na araw"
+            ],
+            "Send": [
+                "Ipadala"
+            ],
+            "The list could not be loaded.": [
+                "Hindi ma-load ang listahan."
+            ],
+            "That login could not be removed.": [
+                "Hindi matanggal ang pag-login na iyon."
+            ],
+            "Temporary support logins": [
+                "Mga pansamantalang pag-login para sa suporta"
+            ],
+            "None. Support can only log in to this site if you create a login here.": [
+                "Wala. Maaari lamang mag-log in ang suporta sa site na ito kung gagawa ka ng login dito."
+            ],
+            "expired, being removed": [
+                "nag-expire, tinatanggal na"
+            ],
+            "expires %s": [
+                "mag-e-expire sa %s"
+            ],
+            "Revoke now": [
+                "Bawiin ngayon"
+            ],
+            "Step %1$d of %2$d": [
+                "Hakbang %1$d ng %2$d"
+            ],
+            "Close the tour": [
+                "Isara ang tour"
+            ],
+            "Back": [
+                "Bumalik"
+            ],
+            "Everything in one place": [
+                "Lahat sa isang lugar"
+            ],
+            "These tabs lead to every screen of the plugin: setup, settings, your licence, help and more.": [
+                "Ang mga tab na ito ay dumederetsho sa bawat screen ng plugin: setup, mga setting, ang iyong lisensya, tulong at iba pa."
+            ],
+            "Help on every screen": [
+                "Tulong sa bawat screen"
+            ],
+            "Open this menu for the guide to the screen you are on, this tour, or to ask us for help.": [
+                "Buksan ang menu na ito para sa gabay sa screen na iyong kinaroroonan, ang tour na ito, o para humingi sa amin ng tulong."
+            ],
+            "Light or dark": [
+                "Maliwanag o madilim"
+            ],
+            "Choose light, dark, or the same as your computer. Your choice is remembered for you only.": [
+                "Pumili ng maliwanag, madilim, o pareho sa iyong computer. Ang iyong pinili ayaalala para sa iyo lamang."
+            ],
+            "Welcome": [
+                "Maligayang pagdating"
+            ],
+            "This short tour shows where things are. You can leave it at any time with Escape.": [
+                "Ipinapakita ng maikling gabay na ito kung nasaan ang mga bagay. Maaari mo itong lumabas anumang oras gamit ang Escape."
+            ],
+            "Your site at a glance": [
+                "Ang iyong site sa isang tingin"
+            ],
+            "Setup progress and your plan are shown here, with the next thing worth doing.": [
+                "Ipinapakita rito ang progreso ng pag-setup at ang iyong plano, kasama ang susunod na pinakamagandang gawin."
+            ],
+            "Your plan, how many sites it covers, and whether this copy of the site counts toward that limit.": [
+                "Ang iyong plan, kung ilang mga site ang saklaw nito, at kung ang kopya na ito ng site ay binibilang sa limitasyong iyon."
+            ],
+            "Try Pro or upgrade": [
+                "Subukan ang Pro o mag-upgrade"
+            ],
+            "Start a free trial without a card, upgrade, or renew, all from here.": [
+                "Magsimula ng libreng pagsubok nang walang card, mag-upgrade, o mag-renew, lahat mula rito."
+            ],
+            "Every feature and the plan that includes it. Search for a feature or show one area at a time.": [
+                "Bawat tampok at ang planong kinabibilangan nito. Maghanap ng tampok o ipakita ang isang bahagi sa isang pagkakataon."
+            ],
+            "More from Zinn Digital\u00ae": [
+                "Higit pa mula sa Zinn Digital\u00ae"
+            ],
+            "Plugins that work with this one, and services from the same team. Cards you hid on other screens can be shown again here.": [
+                "Mga plugin na gumagana sa isang ito, at mga serbisyo mula sa parehong koponan. Ang mga card na itinago mo sa ibang mga screen ay maaaring ipakita muli dito."
+            ],
+            "Connect for faster help": [
+                "Kumonekta para sa mas mabilis na tulong"
+            ],
+            "Connecting is optional. It lets you send requests without typing your e-mail each time, and you can disconnect whenever you like.": [
+                "Opsyonal ang pagkonekta. Binibigyang-daan ka nitong magpadala ng mga kahilingan nang hindi na kinakailangang i-type ang iyong e-mail sa bawat pagkakataon, at maaari kang mag-disconnect kailan mo gusto."
+            ],
+            "Ask for help or report a bug": [
+                "Humingi ng tulong o mag-ulat ng bug"
+            ],
+            "Describe what happened. You choose whether to attach site information, and you can see exactly what it contains first.": [
+                "Ilarawan ang nangyari. Pinili mo kung maglakip ng impormasyon sa site, at makikita mo nang eksakto kung ano ang naglalaman nito muna."
+            ],
+            "Temporary support access": [
+                "Pansamantalang access sa suporta"
+            ],
+            "If support needs to look inside your site, create a temporary login here. It deletes itself when it expires, and you can remove it at any time.": [
+                "Kung kailangang tingnan ng suporta ang loob ng iyong site, lumikha ng pansamantalang pag-login dito. Kusang itong mawawala kapag nag-expire na ito, at maaari mo itong tanggalin anumang oras."
+            ],
+            "Tell us what to build": [
+                "Sabihin sa amin kung ano ang gusto mong itayo"
+            ],
+            "Send an idea, a feature request or any feedback. It goes straight to the team.": [
+                "Magpadala ng ideya, kahilingan para sa feature, o anumang feedback. Diretso ito sa koponan."
+            ],
+            "This takes a few minutes and sets up %s so it works on this site straight away. You can change everything later.": [
+                "Kumukuha ito ng ilang minuto at sine-set up ang %s para gumana ito agad sa site na ito. Maaari mong baguhin ang lahat mamaya."
+            ],
+            "You are ready. If anything does not work as expected, we are one click away.": [
+                "Handa ka na. Kung may hindi gumagana ayon sa inaasahan, isang click na lang ang layo namin."
+            ],
+            "Step %1$d of %2$d: %3$s": [
+                "Hakbang %1$d ng %2$d: %3$s"
+            ],
+            "Finish": [
+                "Tapusin"
+            ],
+            "Skip setup": [
+                "Laktawan ang pag-setup"
+            ],
+            "Built by Neil Lock, CEO of Zinn Digital\u00ae Ltd": [
+                "Binuo ni Neil Lock, CEO ng Zinn Digital\u00ae Ltd"
+            ],
+            "Version %s": [
+                "Bersyon %s"
+            ],
+            "Tranzly website": [
+                "Website ng Tranzly"
+            ],
+            "Zinn Digital\u00ae website": [
+                "Website ng Zinn Digital\u00ae"
+            ],
+            "Settings saved.": [
+                "Naka-save na ang mga setting."
+            ],
+            "See the Pro plans and pricing": [
+                "Tingnan ang mga Pro plan at pagpepresyo"
+            ],
+            "Languages": [
+                "Mga Wika"
+            ],
+            "The first language is the one your content is written in. Visitors switch with the language switcher block.": [
+                "Ang unang wika ay ang wikang kinasusulatan ng iyong nilalaman. Naglilipat ang mga bisita gamit ang block ng pagpapalit ng wika."
+            ],
+            "(default)": [
+                "(default)"
+            ],
+            "Find a language": [
+                "Maghanap ng wika"
+            ],
+            "Type its name in your language or in its own, then choose it. The code and name below fill in by themselves.": [
+                "I-type ang pangalan nito sa iyong wika o sa sarili nitong wika, pagkatapos ay piliin ito. Ang code at pangalan sa ibaba ay awtomatikong mapupunan."
+            ],
+            "Locale code": [
+                "Code ng lokale"
+            ],
+            "For example fr_FR": [
+                "Halimbawa, fr_FR"
+            ],
+            "Name (optional)": [
+                "Pangalan (opsyonal)"
+            ],
+            "For example Fran\u00e7ais": [
+                "Halimbawa Fran\u00e7ais"
+            ],
+            "Add language": [
+                "Magdagdag ng wika"
+            ],
+            "Front-end output": [
+                "Output sa front-end"
+            ],
+            "Class name prefix": [
+                "Prefix ng pangalan ng klase"
+            ],
+            "Every class name the plugin prints on your pages starts with this prefix, so the pages do not reveal which plugin built them. 1 to 8 lowercase letters or digits, starting with a letter.": [
+                "Nagsisimula sa prefix na ito ang bawat pangalan ng klase na ipi-print ng plugin sa iyong mga pahina, kaya hindi nahuhulaan ng mga pahina kung aling plugin ang gumawa sa mga ito. 1 hanggang 8 maliliit na titik o numero, na nagsisimula sa isang titik."
+            ],
+            "Beta updates": [
+                "Mga beta update"
+            ],
+            "This site receives beta versions as updates.": [
+                "Ang site na ito ay tumatanggap ng mga beta version bilang mga update."
+            ],
+            "This site receives stable versions only.": [
+                "Ang site na ito ay tumatanggap lamang ng mga matatag na bersyon."
+            ],
+            "Change this on the Account page": [
+                "Palitan ito sa pahina ng Account"
+            ],
+            "Beta versions are offered to licensed Pro installations that are connected to their account. Once connected, you can join from the Account page.": [
+                "Inaalok ang mga bersyong beta sa mga lisensyadong pag-install ng Pro na nakakonekta sa kanilang account. Kapag nakakonekta na, maaari kang sumali mula sa pahina ng Account."
+            ],
+            "Save settings": [
+                "I-save ang mga setting"
+            ],
+            "First engine that is set up": [
+                "Unang makina na naka-set up"
+            ],
+            "Key saved. It is stored encrypted and never shown again.": [
+                "Nai-save na ang key. Naka-encrypt ito kapag nakaimbak at hindi na kailanman ipapakita muli."
+            ],
+            "Engine settings saved.": [
+                "Na-save na ang mga setting ng makina."
+            ],
+            "Glossary saved.": [
+                "Na-save ang Glossary."
+            ],
+            "Your keys": [
+                "Ang iyong mga susi"
+            ],
+            "Tranzly calls the translation services with your own account. Keys are stored encrypted in your database and are only ever sent to the service they belong to. AI model keys are set in the AI settings.": [
+                "Ang Tranzly ay tumatawag sa mga serbisyo ng pagsasalin gamit ang iyong sariling account. Ang mga susi ay nakaimbak nang naka-encrypt sa iyong database at ipinapadala lamang sa serbisyo kung saan sila nabibilang. Ang mga susi ng modelo ng AI ay itinakda sa mga setting ng AI."
+            ],
+            "%s API key": [
+                "%s API key"
+            ],
+            "Saved: %s. Enter a new key to replace it, or save an empty field to remove it.": [
+                "Na-save na: %s. Maglagay ng bagong key para palitan ito, o i-save ang isang blangkong field para tanggalin ito."
+            ],
+            "No key saved.": [
+                "Walang naka-save na key."
+            ],
+            "Azure region (leave empty for a global resource)": [
+                "Rehiyon ng Azure (iwanang blangko para sa isang global na mapagkukunan)"
+            ],
+            "Save key": [
+                "I-save ang key"
+            ],
+            "Check my DeepL usage": [
+                "Suriin ang aking paggamit ng DeepL"
+            ],
+            "%1$s of %2$s characters used this billing period.": [
+                "%1$s sa %2$s na character ang nagamit sa billing period na ito."
+            ],
+            "Which engine translates": [
+                "Aling makina ang nagsasalin"
+            ],
+            "No engine is set up yet. Save a key above (or set up an AI model) to start translating.": [
+                "Wala pang nakatakdang engine. Mag-save ng key sa itaas (o mag-set up ng AI model) para simulan ang pagsasalin."
+            ],
+            "Default engine": [
+                "Default na engine"
+            ],
+            "A different engine per language, automatic fallback and monthly spending caps are Tranzly Pro features.": [
+                "Ang magkaibang engine bawat wika, awtomatikong fallback, and buwanang limitasyon sa paggastos ay mga tampok ng Tranzly Pro."
+            ],
+            "Engine for %s": [
+                "Engine para sa %s"
+            ],
+            "The default engine": [
+                "Ang default na engine"
+            ],
+            "If an engine fails or reaches a limit, try these next, in this order": [
+                "Kung ang isang engine ay mabigo o umabot sa limitasyon, subukan ang mga sumusunod, sa ganitong pagkakasunud-sunod"
+            ],
+            "Monthly spending caps": [
+                "Buwanang gastusin sa caps"
+            ],
+            "When an engine reaches its cap, nothing more is sent to it until next month and the failed-translation report says why. Leave empty for no cap.": [
+                "Kapag umabot sa limitasyon nito ang isang makina, wala nang ipinapadala rito hanggang sa susunod na buwan at ipinapakita ng ulat ng nabigong pagsasalin ang dahilan. Iwanang bakante kung walang limitasyon."
+            ],
+            "%1$s (spent this month: $%2$s)": [
+                "%1$s (nagastos ngayong buwan: $%2$s)"
+            ],
+            "Save caps": [
+                "I-save ang mga takip"
+            ],
+            "Glossary and words never translated": [
+                "Glosaryo at mga salitang hindi kailanman isinalin"
+            ],
+            "Never translate these words (one per line)": [
+                "Huwag kailanman isalin ang mga salitang ito (isa sa bawat linya)"
+            ],
+            "Brand and product names stay exactly as they are, with every engine.": [
+                "Ang mga pangalan ng brand at produkto ay nananatiling eksakto kung ano sila, sa bawat engine."
+            ],
+            "Preferred translations and tone per language are Tranzly Pro features.": [
+                "Ang mga gustong salin at tono para sa bawat wika ay mga feature ng Tranzly Pro."
+            ],
+            "Preferred translations (one per line: term = translation)": [
+                "Mga ginustong pagsasalin (isa bawat linya: term = translation)"
+            ],
+            "Formality": [
+                "Pormalidad"
+            ],
+            "Default": [
+                "Default"
+            ],
+            "Formal": [
+                "Pormal"
+            ],
+            "Informal": [
+                "Hindi pormal"
+            ],
+            "Style instructions (audience, brand voice)": [
+                "Mga tagubilin sa estilo (mga tagapakinig, boses ng brand)"
+            ],
+            "Save glossary": [
+                "I-save ang glosaryo"
+            ],
+            "Settings": [
+                "Mga Setting"
+            ],
+            "Translation engine": [
+                "Makina ng Pagsasalin"
+            ],
+            "What Tranzly translates on this site": [
+                "Ang Isinasalin ng Tranzly sa site na ito"
+            ],
+            "found, translated with your content": [
+                "natagpuan, isinalin gamit ang iyong nilalaman"
+            ],
+            "not on this site": [
+                "hindi sa site na ito"
+            ],
+            "With Tranzly Pro: Elementor, Bricks, Divi, Beaver Builder, Oxygen and WPBakery pages; everything in WooCommerce, with prices in the visitor\u2019s currency; the SEO fields of Yoast SEO, Rank Math, SEOPress and All in One SEO; ACF, Meta Box and Pods fields; forms and their e-mails; your theme\u2019s and plugins\u2019 own text; and comments and reviews.": [
+                "Gamit ang Tranzly Pro: mga pahina ng Elementor, Bricks, Divi, Beaver Builder, Oxygen at WPBakery; lahat sa WooCommerce, kasama ang mga presyo sa pera ng bisita; ang mga larangan ng SEO ng Yoast SEO, Rank Math, SEOPress at All in One SEO; mga larangan ng ACF, Meta Box at Pods; mga form at ang kanilang mga e-mail; sariling teksto ng iyong tema at mga plugin; at mga komento at pagsusuri."
+            ],
+            "Shop text and e-mails": [
+                "Teksto at mga email sa shop"
+            ],
+            "E-mail subjects and headings, payment and shipping method names, and the checkout notices. Each order\u2019s e-mails go out in the language it was placed in.": [
+                "Mga paksa at heading ng E-mail, mga pangalan ng paraan ng pagbabayad at pagpapadala, at ang mga abiso sa pag-checkout. Ang mga e-mail ng bawat order ay ipinapadala sa wika kung saan ito ginawa."
+            ],
+            "Forms and their e-mails": [
+                "Mga Form at ang kanilang mga e-mail"
+            ],
+            "Every form keeps one list of entries; its labels, buttons, messages and e-mails appear in the visitor\u2019s language.": [
+                "Ang bawat form ay nagpapanatili ng isang listahan ng mga entry; ang mga label, button, mensahe, at email nito ay lumalabas sa wika ng bisita."
+            ],
+            "Saved.": [
+                "Nai-save na."
+            ],
+            "No ACF, Meta Box or Pods fields are defined yet.": [
+                "Wala pang natutukoy na mga field ng ACF, Meta Box o Pods."
+            ],
+            "Field": [
+                "Larangan"
+            ],
+            "Where": [
+                "Saan"
+            ],
+            "In a translation": [
+                "Sa pagsasalin"
+            ],
+            "What happens to %s in a translation": [
+                "Ano ang nangyayari sa %s sa pagsasalin"
+            ],
+            "Translate it": [
+                "Isalin ito"
+            ],
+            "Copy it as it is": [
+                "Kopyahin ito nang gayon din"
+            ],
+            "Leave it empty": [
+                "Hayaang blangko"
+            ],
+            "The shop\u2019s currency": [
+                "Pera ng tindahan"
+            ],
+            "Currencies": [
+                "Mga Pera"
+            ],
+            "Show prices in other currencies (the shop\u2019s own is %s)": [
+                "Ipakita ang mga presyo sa ibang mga pera (ang sarili ng tindahan ay %s)"
+            ],
+            "Exchange rates": [
+                "Mga halaga ng palitan"
+            ],
+            "Rates last updated %s.": [
+                "Huling na-update ang mga rate noong %s."
+            ],
+            "Rates have not been fetched yet.": [
+                "Hindi pa nakukuha ang mga rate."
+            ],
+            "Update the rates now": [
+                "I-update ang mga rate ngayon"
+            ],
+            "New currency": [
+                "Bagong pera"
+            ],
+            "Choose\u2026": [
+                "Pumili\u2026"
+            ],
+            "Rate (per 1 %s)": [
+                "Rate (bawat 1 %s)"
+            ],
+            "Typing a rate keeps it: the daily update will not change it.": [
+                "Ang pag-type ng rate ay nagpapanatili nito: ang araw-araw na pag-update ay hindi ito babaguhin."
+            ],
+            "Rounding": [
+                "Pag-ikot"
+            ],
+            "None": [
+                "Wala"
+            ],
+            "Round up": [
+                "I-round up"
+            ],
+            "Round to the nearest": [
+                "Ikotan sa pinakamalapit"
+            ],
+            "Round down": [
+                "I-round down"
+            ],
+            "Round to (for example 1, 0.05 or 10)": [
+                "I-round sa (halimbawa 1, 0.05 o 10)"
+            ],
+            "Prices end in (for example 0.99)": [
+                "Nagtatapos ang mga presyo sa (halimbawa 0.99)"
+            ],
+            "Add a currency": [
+                "Magdagdag ng currency"
+            ],
+            "Which visitors see which currency": [
+                "Aling mga bisita ang makakakita sa aling pera"
+            ],
+            "By country: two-letter country code (for example CH)": [
+                "Sa pamamagitan ng bansa: dalawang titik na code ng bansa (halimbawa CH)"
+            ],
+            "Visitors from %s": [
+                "Mga bisita mula sa %s"
+            ],
+            "Let visitors choose (shortcode [tranzly_currency_switcher])": [
+                "Pumili ang mga bisita (shortcode [tranzly_currency_switcher])"
+            ],
+            "Prices now depend on a cookie or on the visitor\u2019s country: make sure your page cache varies by the \"tranzly_currency\" cookie, or excludes shop pages.": [
+                "Ang mga presyo ngayon ay nakasalalay sa isang cookie o sa bansa ng bisita: tiyaking nag-iiba ang cache ng iyong pahina ayon sa \"tranzly_currency\" cookie, o ibukod ang mga pahina ng tindahan."
+            ],
+            "Save currencies": [
+                "I-save ang mga pera"
+            ],
+            "The words your theme and plugins print themselves (buttons, labels). Read a theme or plugin once, then translate its text here; your translation wins over the plugin\u2019s own.": [
+                "Ang mga salitang ipinapakita ng iyong tema at mga plugin (mga pindutan, mga label). Basahin ang isang tema o plugin nang isang beses, pagkatapos ay isalin ang teksto nito dito; ang iyong salin ang mangingibabaw sa sarili nitong plugin."
+            ],
+            "%d texts": [
+                "%d na text"
+            ],
+            "not read yet": [
+                "hindi pa nababasa"
+            ],
+            "Read again": [
+                "Basahing muli"
+            ],
+            "Read its text": [
+                "Basahin ang teksto nito"
+            ],
+            "Job started with %d translations to do. It runs in the background: you can close this page.": [
+                "Nagsimula ang trabaho na may %d na isasalin. Tumatakbo ito sa background: maaari mong isara ang pahinang ito."
+            ],
+            "Queued again.": [
+                "Naka-queue muli."
+            ],
+            "Running": [
+                "Naka-run"
+            ],
+            "Finished": [
+                "Tapos na"
+            ],
+            "Set up a translation engine in the Engines tab first.": [
+                "Mag-set up muna ng translation engine sa Engines tab."
+            ],
+            "Translate every": [
+                "Isalin ang bawat isa"
+            ],
+            "Into": [
+                "Sa loob ng"
+            ],
+            "With": [
+                "Kasama ang"
+            ],
+            "Each language\u2019s own engine": [
+                "Sariling makina ng bawat wika"
+            ],
+            "Publish the translations (otherwise they are saved as drafts)": [
+                "I-publish ang mga isinalin (kung hindi ay mase-save ang mga ito bilang mga draft)"
+            ],
+            "Estimate the cost": [
+                "Tantihin ang halaga"
+            ],
+            "%1$d posts, %2$s characters. The price for this engine is not known in advance.": [
+                "%1$d na mga post, %2$s na mga karakter. Ang presyo para sa engine na ito ay hindi alam nang maaga."
+            ],
+            "%1$d posts, %2$s characters: about $%3$s on your own account.": [
+                "%1$d na post, %2$s na character: humigit-kumulang $%3$s sa iyong sariling account."
+            ],
+            "Start translating": [
+                "Simulan ang pagsasalin"
+            ],
+            "Jobs": [
+                "Mga Trabaho"
+            ],
+            "No translation jobs yet.": [
+                "Wala pang mga trabaho sa pagsasalin."
+            ],
+            "Job %1$d \u2014 %2$s": [
+                "Trabaho %1$d \u2014 %2$s"
+            ],
+            "%1$d of %2$d translated, %3$d failed, %4$d skipped (protected or already in that language)": [
+                "%1$d ng %2$d ang naisalin, %3$d ang nabigo, %4$d ang lumaktaw (protektado o nasa wikang iyon na)"
+            ],
+            "Stop this job": [
+                "Ihinto ang trabahong ito"
+            ],
+            "See what failed and why": [
+                "Tingnan kung ano ang nabigo at kung bakit"
+            ],
+            "Content": [
+                "Nilalaman"
+            ],
+            "Language": [
+                "Wika"
+            ],
+            "What went wrong": [
+                "Ano ang nagkamali"
+            ],
+            "Fix it": [
+                "Ayusin ito"
+            ],
+            "Retry with": [
+                "Subukan ulit gamit ang"
+            ],
+            "The same engine": [
+                "Ang parehong engine"
+            ],
+            "Retry": [
+                "Subuking muli"
+            ],
+            "Translate by hand": [
+                "Isalin nang mano-mano"
+            ],
+            "Menus saved.": [
+                "Na-save na ang mga menu."
+            ],
+            "%d texts translated.": [
+                "Na-translate na ang %d na teksto."
+            ],
+            "Saved. Your corrections are protected from machine translation.": [
+                "Nai-save na. Protektado ang iyong mga pagwawasto mula sa awtomatikong pagsasalin."
+            ],
+            "The same menu, translated": [
+                "Ang parehong menu, na isinalin"
+            ],
+            "A separate menu per language": [
+                "Isang hiwalay na menu sa bawat wika"
+            ],
+            "By default each menu is translated: its links lead to the translated pages, with their titles. Choose a menu of its own for a language here instead.": [
+                "Bilang default, isinasalin ang bawat menu: ang mga link nito ay patungo sa mga isinaling pahina, kasama ang kanilang mga titulo. Pumili ng sarili nitong menu para sa isang wika dito sa halip."
+            ],
+            "Shared text": [
+                "Nakabahaging teksto"
+            ],
+            "Which text": [
+                "Aling teksto"
+            ],
+            "Menu labels": [
+                "Mga label ng menu"
+            ],
+            "Site title, tagline and widgets": [
+                "Pamagat ng site, tagline at mga widget"
+            ],
+            "Templates, headers, footers and patterns": [
+                "Mga template, header, footer at pattern"
+            ],
+            "Translate the missing text": [
+                "Isalin ang nawawalang teksto"
+            ],
+            "There is no text to translate here.": [
+                "Walang tekstong isasalin dito."
+            ],
+            "Corrected by a person, protected": [
+                "Itinuwid ng isang tao, protektado"
+            ],
+            "Save corrections": [
+                "I-save ang mga pagwawasto"
+            ],
+            "Languages and settings": [
+                "Mga Wika at mga setting"
+            ],
+            "Engines": [
+                "Mga Engine"
+            ],
+            "Translation jobs": [
+                "Mga trabaho sa pagsasalin"
+            ],
+            "Addresses and SEO": [
+                "Mga Address at SEO"
+            ],
+            "Language switchers": [
+                "Mga pampalit ng wika"
+            ],
+            "SEO audit": [
+                "SEO audit"
+            ],
+            "Menus and shared text": [
+                "Mga Menu at nakabahaging teksto"
+            ],
+            "Translation status": [
+                "Katayuan ng pagsasalin"
+            ],
+            "Integrations": [
+                "Mga Integrasyon"
+            ],
+            "No meta description": [
+                "Walang meta description"
+            ],
+            "A language version visitors cannot open (draft, private or password)": [
+                "Isang bersyon ng wika na hindi mabuksan ng mga bisita (draft, pribado o may password)"
+            ],
+            "The address still uses the original words": [
+                "Gumagamit pa rin ang address ng mga orihinal na salita"
+            ],
+            "Still holds the original text": [
+                "Hawak pa rin ang orihinal na teksto"
+            ],
+            "The multilingual SEO audit is part of Tranzly Pro. It finds missing meta descriptions, broken hreflang, untranslated addresses and duplicate content, per language.": [
+                "Ang multilingual SEO audit ay bahagi ng Tranzly Pro. Nakakahanap ito ng mga nawawalang meta description, sira o broken na hreflang, hindi na-translate na address, at duplicate na nilalaman, bawat wika."
+            ],
+            "Language to audit": [
+                "Wikang ia-audit"
+            ],
+            "Run the audit": [
+                "Patakbuhin ang audit"
+            ],
+            "Check the next pages": [
+                "Suriin ang mga susunod na pahina"
+            ],
+            "%1$d pages checked, %2$d problems found.": [
+                "%1$d na pahina ang sinuri, %2$d na problema ang natagpuan."
+            ],
+            "The whole language has been checked.": [
+                "Nasuri na ang buong wika."
+            ],
+            "Page": [
+                "Pahina"
+            ],
+            "Problem": [
+                "Problema"
+            ],
+            "Job %1$d started: %2$d pages are being translated in the background. Follow it in Translation jobs.": [
+                "Nagsimula na ang Job %1$d: %2$d na pahina ang isinasalin sa background. Sundan ito sa Mga trabaho sa pagsasalin."
+            ],
+            "%d translations are being checked in the background. Scores appear here as they arrive.": [
+                "Sinusuri ang %d na mga pagsasalin sa background. Lalabas dito ang mga marka habang dumarating ang mga ito."
+            ],
+            "Missing": [
+                "Nawawala"
+            ],
+            "Out of date": [
+                "Luma na"
+            ],
+            "Translated": [
+                "Isinalin"
+            ],
+            "Edited by a person": [
+                "Inedit ng isang tao"
+            ],
+            "Machine translated": [
+                "Isinalin ng makina"
+            ],
+            "Waiting for review": [
+                "Naghihintay ng pagsusuri"
+            ],
+            "Needs a human look": [
+                "Kailangan ng pansin ng tao"
+            ],
+            "Everything": [
+                "Lahat"
+            ],
+            "Up to date": [
+                "Napapanahon"
+            ],
+            "Tranzly is still working out which older translations are out of date. The \"out of date\" numbers will grow while it does.": [
+                "Kasalukuyang tinutukoy ng Tranzly kung aling mga lumang pagsasalin ang lipas na. Lalaki ang mga bilang ng \"lipas na\" habang ginagawa ito."
+            ],
+            "Content type": [
+                "Uri ng nilalaman"
+            ],
+            "All content": [
+                "Lahat ng nilalaman"
+            ],
+            "Average quality": [
+                "Karaniwang kalidad"
+            ],
+            "%1$d translated (%2$d%%)": [
+                "%1$d ang isinalin (%2$d%%)"
+            ],
+            "Show": [
+                "Ipakita"
+            ],
+            "Translate everything missing": [
+                "Isalin ang lahat ng kulang"
+            ],
+            "Update everything out of date": [
+                "I-update ang lahat ng luma na"
+            ],
+            "Check the quality with AI": [
+                "Suriin ang kalidad gamit ang AI"
+            ],
+            "Translate the low-scoring pages again": [
+                "Isalin muli ang mga pahinang mababa ang marka"
+            ],
+            "Nothing here.": [
+                "Walang anuman dito."
+            ],
+            "Quality": [
+                "Kalidad"
+            ],
+            "by a person": [
+                "ng isang tao"
+            ],
+            "waiting for review": [
+                "naghihintay ng pagsusuri"
+            ],
+            "Show more": [
+                "Ipakita ang iba pa"
+            ],
+            "Bulk translate the whole site (Pro)": [
+                "Isalin nang maramihan ang buong site (Pro)"
+            ],
+            "With Tranzly Pro, choose content types and languages, see the estimate, and translate the whole site in one go.": [
+                "Sa pamamagitan ng Tranzly Pro, pumili ng mga uri ng nilalaman at wika, tingnan ang pagtatantiya, at isalin ang buong site nang sabay-sabay."
+            ],
+            "%d background jobs started, one per language. Follow them in Translation jobs.": [
+                "%d na background job ang nagsimula, isa bawat wika. Sundan ang mga ito sa mga Trabaho sa pagsasalin."
+            ],
+            "Content types": [
+                "Mga uri ng nilalaman"
+            ],
+            "What to translate": [
+                "Ano ang Isasalin"
+            ],
+            "Only what is missing": [
+                "Kung ano lamang ang kulang"
+            ],
+            "Only what is out of date": [
+                "Ang lipas na lamang sa panahon"
+            ],
+            "Everything (pages edited by a person stay as they are)": [
+                "Lahat (ang mga pahinang na-edit ng tao ay mananatili kung ano sila)"
+            ],
+            "Estimate": [
+                "Tantiyahin"
+            ],
+            "%1$d pages, %2$s characters. This engine does not publish a price.": [
+                "%1$d pahina, %2$s na karakter. Ang makina na ito ay walang inilalathalang presyo."
+            ],
+            "%1$d pages, %2$s characters, about $%3$s.": [
+                "%1$d na mga pahina, %2$s na mga karakter, mga $%3$s."
+            ],
+            "Find a text": [
+                "Maghanap ng teksto"
+            ],
+            "%d more: type in \"Find a text\" to narrow the list.": [
+                "%d pa: i-type ang \"Maghanap ng teksto\" para paliitin ang listahan."
+            ],
+            "A small button in a corner of every page, on any theme, with no set-up.": [
+                "Isang maliit na button sa isang sulok ng bawat pahina, sa anumang tema, na walang kinakailangang set-up."
+            ],
+            "Off": [
+                "Naka-off"
+            ],
+            "Bottom corner, end side": [
+                "Ibabang sulok, dulo sa tagiliran"
+            ],
+            "Bottom corner, start side": [
+                "Ibabang sulok, panimulang bahagi"
+            ],
+            "Top corner, end side": [
+                "Nangungunang sulok, dulo ng gilid"
+            ],
+            "Top corner, start side": [
+                "Ibabaw na sulok, panimulang bahagi"
+            ],
+            "Switcher around the content": [
+                "Tagapagpalit sa paligid ng nilalaman"
+            ],
+            "Add a switcher to every post and page": [
+                "Magdagdag ng switcher sa bawat post at page"
+            ],
+            "Before the content": [
+                "Bago ang nilalaman"
+            ],
+            "After the content": [
+                "Pagkatapos ng nilalaman"
+            ],
+            "Other ways to add a switcher": [
+                "Iba pang paraan para magdagdag ng switcher"
+            ],
+            "Block editor and site editor: the \u201cLanguage switcher\u201d block, with five designs.": [
+                "Block editor at site editor: ang block na \u201cLanguage switcher\u201d, na may limang disenyo."
+            ],
+            "Page Builder Sandwich: the \u201cLanguage switcher\u201d element.": [
+                "Page Builder Sandwich: ang elementong \"Language switcher\"."
+            ],
+            "Menus: Appearance \u2192 Menus \u2192 \u201cLanguage switcher\u201d box.": [
+                "Mga Menu: Hitsura \u2192 Mga Menu \u2192 Kahon ng \"Language switcher\"."
+            ],
+            "Sidebars: the \u201cLanguage switcher\u201d widget.": [
+                "Mga Sidebar: ang widget na \"Language switcher\"."
+            ],
+            "Anywhere else, the shortcode:": [
+                "Kahit saan pa, ang shortcode:"
+            ],
+            "Elementor and Bricks: the \u201cLanguage switcher\u201d widget in each builder.": [
+                "Elementor at Bricks: ang widget na \u201cLanguage switcher\u201d sa bawat builder."
+            ],
+            "Elementor and Bricks widgets are part of Tranzly Pro.": [
+                "Ang mga widget ng Elementor at Bricks ay bahagi ng Tranzly Pro."
+            ],
+            "Save": [
+                "I-save"
+            ],
+            "A folder per language: example.com\/de\/": [
+                "Isang folder bawat wika: example.com\/de\/"
+            ],
+            "A subdomain per language: de.example.com": [
+                "Isang subdomain bawat wika: de.example.com"
+            ],
+            "A separate domain per language: example.de": [
+                "Isang hiwalay na domain bawat wika: example.de"
+            ],
+            "A query parameter: example.com\/?lang=de (older sites)": [
+                "Isang parameter ng query: example.com\/?lang=de (mga lumang site)"
+            ],
+            "Category": [
+                "Kategorya"
+            ],
+            "Tag": [
+                "Tag"
+            ],
+            "Product": [
+                "Produkto"
+            ],
+            "Product category": [
+                "Kategorya ng produkto"
+            ],
+            "Product tag": [
+                "Tatak ng produkto"
+            ],
+            "Saved. Your language addresses have changed as shown below.": [
+                "Na-save na. Nagbago ang iyong mga address ng wika tulad ng ipinapakita sa ibaba."
+            ],
+            "Language in the address": [
+                "Wika sa address"
+            ],
+            "How visitors and search engines reach each language": [
+                "Paano inaabot ng mga bisita at search engine ang bawat wika"
+            ],
+            "Address word for %s": [
+                "Salita ng address para sa %s"
+            ],
+            "The default language has no word in its addresses.": [
+                "Ang default na wika ay walang salita sa mga address nito."
+            ],
+            "Domain for %s (optional)": [
+                "Domain para sa %s (opsyonal)"
+            ],
+            "Point the domain at this site first. A language with no domain uses a folder on your main domain.": [
+                "Ituro muna ang domain sa site na ito. Ang isang wika na walang domain ay gumagamit ng isang folder sa iyong pangunahing domain."
+            ],
+            "Where each language lives now": [
+                "Kung saan naroroon ang bawat wika ngayon"
+            ],
+            "Translated address words": [
+                "Isinaling mga salita ng adres"
+            ],
+            "Page and post addresses come from their translated titles. Here you translate the fixed words, so \/de\/kategorie\/ replaces \/de\/category\/.": [
+                "Ang mga address ng pahina at post ay nagmumula sa kanilang mga isinaling pamagat. Dito mo isinasalin ang mga nakapirming salita, kaya pinapalitan ng \/de\/kategorie\/ ang \/de\/category\/."
+            ],
+            "%1$s (now \u201c%2$s\u201d)": [
+                "%1$s (ngayon ay \"%2$s\")"
+            ],
+            "Search engines and visitors": [
+                "Mga search engine at bisita"
+            ],
+            "Offer visitors their own language with a small banner (never a redirect)": [
+                "Mag-alok sa mga bisita ng sarili nilang wika gamit ang isang maliit na banner (hindi kailanman isang redirect)"
+            ],
+            "Hide untranslated pages from search engines (noindex)": [
+                "Itago ang mga hindi pa naisasalin na pahina mula sa mga search engine (noindex)"
+            ],
+            "A translation that still holds the original text is kept out of search results until it is translated.": [
+                "Ang isang pagsasalin na naglalaman pa rin ng orihinal na teksto ay itinatago sa mga resulta ng paghahanap hanggang sa ito ay maisalin."
+            ],
+            "Part of Tranzly Pro.": [
+                "Bahagi ng Tranzly Pro."
+            ],
+            "Tranzly adds hreflang links (with x-default), the page language and direction, and every language to your sitemap:": [
+                "Idinaragdag ng Tranzly ang mga hreflang link (kasama ang x-default), ang wika at direksyon ng pahina, at ang bawat wika sa iyong sitemap:"
+            ],
+            "Working together with: %s.": [
+                "Nakikipagtulungan sa: %s."
+            ],
+            "Each address word is 2 to 12 lowercase letters, digits or hyphens.": [
+                "Ang bawat salita sa address ay 2 hanggang 12 na maliliit na titik, digit, o gitling."
+            ],
+            "Auto-translate on update, reviewer roles, XLIFF export for translators, switching from WPML, Polylang or TranslatePress and the AI quality check come with Tranzly Pro.": [
+                "Kasama sa Tranzly Pro ang awtomatikong pagsasalin sa pag-update, mga tungkulin ng tagasuri, pag-export ng XLIFF para sa mga tagasalin, paglipat mula sa WPML, Polylang o TranslatePress, at ang pagsusuri sa kalidad ng AI."
+            ],
+            "When an original changes": [
+                "Kapag nagbago ang orihinal"
+            ],
+            "When a page is edited": [
+                "Kapag na-edit ang isang pahina"
+            ],
+            "Mark its translations out of date": [
+                "Markaran ang mga salin nito bilang luma na"
+            ],
+            "Translate its translations again in the background": [
+                "Isalin muli ang mga pagsasalin nito sa background"
+            ],
+            "Do nothing": [
+                "Huwag gumawa ng anuman"
+            ],
+            "A translation a person edited is never overwritten; it is marked out of date instead.": [
+                "Ang pagsasalin na na-edit ng isang tao ay hindi kailanman nase-overwrite; sa halip ay minamarkahan itong luma na."
+            ],
+            "Translate new pages into every language when they are published": [
+                "Isalin ang mga bagong pahina sa bawat wika kapag na-publish na ang mga ito"
+            ],
+            "A second AI model reads each translation beside its original, scores it and names the mistakes. It uses your own AI key from the AI settings. Start a check from Translation status.": [
+                "Binabasa ng pangalawang AI na modelo ang bawat salin sa tabi ng orihinal nito, pinupuntos ito at tinutukoy ang mga mali. Ginagamit nito ang iyong sariling AI key mula sa mga setting ng AI. Magsimula ng pagsusuri mula sa Katayuan ng pagsasalin."
+            ],
+            "AI provider": [
+                "Tagapagbigay ng AI"
+            ],
+            "The AI settings\u2019 general model": [
+                "Ang pangkalahatang modelo ng mga setting ng AI"
+            ],
+            "Recommended": [
+                "Inirerekomenda"
+            ],
+            "A page needs a human look below this score": [
+                "Kailangan ng pahina ang pagsusuri ng tao sa ibaba ng markang ito"
+            ],
+            "Publish only translations a reviewer approved": [
+                "Mag-publish lamang ng mga pagsasaling inaprubahan ng isang tagasuri"
+            ],
+            "Give people the Translator role (edits translations, never the originals, cannot publish) or the Translation reviewer role (also approves). Reviewers also find everything waiting in the Posts and Pages lists under \u201cPending\u201d; publishing one there approves it.": [
+                "Bigyan ang mga tao ng tungkulin na Tagasalin (nag-e-edit ng mga pagsasalin, hinding-hindi sa mga orihinal, hindi makakapag-publish) o tungkulin na Tagasuri ng pagsasalin (nag-aapruba rin). Nakakahanap din ang mga tagasuri ng anuman na naghihintay sa mga listahan ng Mga Post at Mga Page sa ilalim ng \u201cPending\u201d; ang pag-publish sa isa roon ay nag-aapruba rito."
+            ],
+            "Manage users": [
+                "Pamahalaan ang mga user"
+            ],
+            "Nothing is waiting for review.": [
+                "Walang naghihintay para sa pagsusuri."
+            ],
+            "Note for the translator (optional)": [
+                "Paalala para sa tagasalin (opsyonal)"
+            ],
+            "Read side by side": [
+                "Basahin nang magkatabi"
+            ],
+            "Approve": [
+                "Aprubahan"
+            ],
+            "Ask for changes": [
+                "Humiling ng mga pagbabago"
+            ],
+            "%d translations imported and protected from machine translation.": [
+                "Na-import ang %d (na) mga pagsasalin at naprotektahan laban sa awtomatikong pagsasalin."
+            ],
+            "Export and import for translators": [
+                "I-export at i-import para sa mga tagasalin"
+            ],
+            "Not translated yet": [
+                "Hindi pa naisasalin"
+            ],
+            "Already translated": [
+                "Naisalin na"
+            ],
+            "Format": [
+                "Format"
+            ],
+            "XLIFF 1.2 (translation tools)": [
+                "XLIFF 1.2 (mga tool sa pagsasalin)"
+            ],
+            "CSV (spreadsheets)": [
+                "CSV (mga spreadsheet)"
+            ],
+            "Download the file": [
+                "I-download ang file"
+            ],
+            "Import a translated file": [
+                "Mag-import ng isinaling file"
+            ],
+            "Undone: %1$d links removed, %2$d imported pages deleted.": [
+                "Hindi natuloy: %1$d na link ang tinanggal, %2$d na imported na pahina ang tinanggal."
+            ],
+            "Dry run, nothing changed:": [
+                "Pagsubok lamang, walang binago:"
+            ],
+            "Imported:": [
+                "Na-import:"
+            ],
+            "%1$d languages added, %2$d translations linked, %3$d pages built, %4$d texts.": [
+                "%1$d wika ang idinagdag, %2$d salin ang iniugnay, %3$d pahina ang ginawa, %4$d teksto."
+            ],
+            "Switch the other plugin off first (its addresses and switchers would fight Tranzly). Its data stays where it is, so you can switch back; Undo removes exactly what the import added.": [
+                "Patayin muna ang kabilang plugin (magsasagupaan ang mga address at switcher nito sa Tranzly). Nananatili sa dati nitong lugar ang data nito, kaya maaari kang bumalik; inaalis nang eksakto ng Undo ang idinagdag ng pag-import."
+            ],
+            "No data from this plugin on this site.": [
+                "Walang data mula sa plugin na ito sa site na ito."
+            ],
+            "Languages: %s": [
+                "Mga Wika: %s"
+            ],
+            "still active: switch it off first.": [
+                "aktibo pa rin: i-off muna ito."
+            ],
+            "Dry run": [
+                "Dry run"
+            ],
+            "Import": [
+                "Mag-import"
+            ],
+            "Undo the import": [
+                "I-undo ang pag-import"
+            ],
+            "Comments and product reviews": [
+                "Mga komento at pagsusuri sa produkto"
+            ],
+            "Each language keeps its own": [
+                "Pinapanatili ng bawat wika ang sarili nito"
+            ],
+            "Show every language\u2019s comments on every version": [
+                "Ipakita ang mga komento ng bawat wika sa bawat bersyon"
+            ],
+            "Show them all, translated into the reader\u2019s language": [
+                "Ipakita silang lahat, na nakasalin sa wika ng mambabasa"
+            ],
+            "Translating uses your translation engine for every approved comment. Spam and comments waiting for moderation are never sent.": [
+                "Ginagamit ng pagsasalin ang iyong makina ng pagsasalin para sa bawat naaprubahang komento. Ang spam at mga komentong naghihintay ng moderasyon ay hindi kailanman ipinapadala."
+            ]
+        }
+    }
+}

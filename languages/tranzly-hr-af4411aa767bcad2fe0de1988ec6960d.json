@@ -1,0 +1,1532 @@
+{
+    "translation-revision-date": "2026-09-30T11:22:23+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "build\/settings.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "hr",
+                "plural-forms": "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+            },
+            "Translate in the background": [
+                "Prevedi u pozadini"
+            ],
+            "Custom fields": [
+                "Prilago\u0111ena polja"
+            ],
+            "Bulk translate the whole site": [
+                "Grupno prevedite cijelu web-lokaciju"
+            ],
+            "Review and approval": [
+                "Pregled i odobrenje"
+            ],
+            "Switch from WPML, Polylang or TranslatePress": [
+                "Pre\u0111ite s WPML-a, Polylanga ili TranslatePressa"
+            ],
+            "Floating switcher": [
+                "Plutaju\u0107i prebaciva\u010d"
+            ],
+            "AI quality check": [
+                "AI provjera kvalitete"
+            ],
+            "Workflow": [
+                "Tijek rada"
+            ],
+            "Next": [
+                "Sljede\u0107e"
+            ],
+            "Remove": [
+                "Ukloni"
+            ],
+            "Open": [
+                "Otvori"
+            ],
+            "Model": [
+                "Model"
+            ],
+            "About": [
+                "O programu"
+            ],
+            "Done": [
+                "Gotovo"
+            ],
+            "Edit": [
+                "Uredi"
+            ],
+            "Side by side": [
+                "Usporedno"
+            ],
+            "Translate": [
+                "Prevedi"
+            ],
+            "Actions": [
+                "Radnje"
+            ],
+            "Cancelled": [
+                "Otkazano"
+            ],
+            "Details": [
+                "Pojedinosti"
+            ],
+            "Disconnect": [
+                "Prekini vezu"
+            ],
+            "Expired": [
+                "Isteklo"
+            ],
+            "Free": [
+                "Besplatno"
+            ],
+            "Message": [
+                "Poruka"
+            ],
+            "No": [
+                "Ne"
+            ],
+            "Other": [
+                "Ostalo"
+            ],
+            "Sites": [
+                "Stranice"
+            ],
+            "State": [
+                "Dr\u017eava"
+            ],
+            "Type": [
+                "Vrsta"
+            ],
+            "Upgrade": [
+                "Nadogradite"
+            ],
+            "Comments and reviews": [
+                "Komentari i recenzije"
+            ],
+            "Currency": [
+                "Valuta"
+            ],
+            "Theme and plugin text": [
+                "Tekst teme i dodataka"
+            ],
+            "Subdomains and separate domains per language are part of Tranzly Pro.": [
+                "Poddomene i zasebne domene po jeziku dio su paketa Tranzly Pro."
+            ],
+            "Language name": [
+                "Naziv jezika"
+            ],
+            "Language code": [
+                "Jezi\u010dni kod"
+            ],
+            "Name and code": [
+                "Naziv i kod"
+            ],
+            "Show each language as": [
+                "Prika\u017ei svaki jezik kao"
+            ],
+            "Show flags (a flag is a country, not a language)": [
+                "Prika\u017ei zastave (zastava ozna\u010dava dr\u017eavu, a ne jezik)"
+            ],
+            "Show hidden suggestions on the Overview again": [
+                "Ponovno prika\u017ei skrivene prijedloge na Pregledu"
+            ],
+            "All": [
+                "Sve"
+            ],
+            "%d selected": [
+                "%d odabrano",
+                "%d odabrano",
+                "%d odabrano"
+            ],
+            "Nothing matches.": [
+                "Ni\u0161ta ne odgovara."
+            ],
+            "Select all on this page": [
+                "Odaberi sve na ovoj stranici"
+            ],
+            "Select": [
+                "Odaberi"
+            ],
+            "Pages": [
+                "Stranice"
+            ],
+            "Previous": [
+                "Prethodno"
+            ],
+            "Page %1$d of %2$d": [
+                "Stranica %1$d od %2$d"
+            ],
+            "Set up %s in a few minutes": [
+                "Postavite %s u nekoliko minuta"
+            ],
+            "Start setup": [
+                "Pokreni postavljanje"
+            ],
+            "This site": [
+                "Ova web-lokacija"
+            ],
+            "Edition": [
+                "Izdanje"
+            ],
+            "Sites on this licence": [
+                "Web-mjesta na ovoj licenci"
+            ],
+            "Version": [
+                "Verzija"
+            ],
+            "This looks like a staging or local copy, so it does not use up a site on your licence.": [
+                "Ovo izgleda kao probna ili lokalna kopija, stoga ne tro\u0161i mjesto na va\u0161oj licenci."
+            ],
+            "See what Pro adds": [
+                "Pogledajte \u0161to Pro donosi"
+            ],
+            "Go to": [
+                "Idi na"
+            ],
+            "Personal": [
+                "Osobno"
+            ],
+            "Business": [
+                "Poslovni"
+            ],
+            "Agency": [
+                "Agencija"
+            ],
+            "Any number of sites": [
+                "Bilo koji broj web-mjesta"
+            ],
+            "Unlimited sites": [
+                "Neograni\u010deno web-mjesta"
+            ],
+            "%d site": [
+                "%d web-mjesto",
+                "%d web-mjesta",
+                "%d web-mjesta"
+            ],
+            "Pro": [
+                "Pro"
+            ],
+            "%s trial": [
+                "%s probno razdoblje"
+            ],
+            "Your trial has started. Reload the page to see every Pro feature.": [
+                "Va\u0161a je probna verzija zapo\u010dela. Ponovno u\u010ditajte stranicu kako biste vidjeli svaku Pro zna\u010dajku."
+            ],
+            "The trial could not be started.": [
+                "Probno razdoblje nije mogu\u0107e pokrenuti."
+            ],
+            "Feature": [
+                "Zna\u010dajka"
+            ],
+            "Included": [
+                "Uklju\u010deno"
+            ],
+            "Not included": [
+                "Nije uklju\u010deno"
+            ],
+            "Your licence": [
+                "Va\u0161a licenca"
+            ],
+            "%1$d of %2$d in use": [
+                "%1$d od %2$d u upotrebi"
+            ],
+            "Renews": [
+                "Obnavlja se"
+            ],
+            "Staging, test and localhost copies of a site are free and never count toward your site limit.": [
+                "Staging, test i lokalne kopije web-mjesta besplatne se i nikada se ne ura\u010dunavaju u ograni\u010denje va\u0161ih web-mjesta."
+            ],
+            "Your plan includes priority support.": [
+                "Va\u0161 paket uklju\u010duje prioritetnu podr\u0161ku."
+            ],
+            "Manage your licence and billing": [
+                "Upravljajte svojom licencom i naplatom"
+            ],
+            "Get more with Pro": [
+                "Dobijte vi\u0161e uz Pro"
+            ],
+            "Start a free %d-day trial, no card needed": [
+                "Zapo\u010dnite besplatno probno razdoblje od %d dana, kartica nije potrebna",
+                "Zapo\u010dnite besplatno probno razdoblje od %d dana, kartica nije potrebna",
+                "Zapo\u010dnite besplatno probno razdoblje od %d dana, kartica nije potrebna"
+            ],
+            "See plans and prices": [
+                "Pogledajte planove i cijene"
+            ],
+            "Use Tranzly and Page Builder Sandwich together? The bundle includes both Pro plugins for less.": [
+                "\u017delite li koristiti Tranzly i Page Builder Sandwich zajedno? Paket uklju\u010duje oba Pro dodatka po ni\u017eoj cijeni."
+            ],
+            "Your licence has expired. Renew it to keep getting updates and Pro features.": [
+                "Va\u0161a licenca je istekla. Obnovite je kako biste nastavili primati a\u017euriranja i Pro zna\u010dajke."
+            ],
+            "Renew now": [
+                "Obnovite sada"
+            ],
+            "Compare the plans": [
+                "Usporedite pakete"
+            ],
+            "Search features": [
+                "Pretra\u017ei zna\u010dajke"
+            ],
+            "Area": [
+                "Podru\u010dje"
+            ],
+            "Included in": [
+                "Uklju\u010deno u"
+            ],
+            "No feature matches.": [
+                "Nema podudarnih zna\u010dajki."
+            ],
+            "Features by plan": [
+                "Zna\u010dajke po planu"
+            ],
+            "Hide": [
+                "Sakrij"
+            ],
+            "Activate it on the Plugins screen": [
+                "Aktivirajte ga na zaslonu Dodaci"
+            ],
+            "Install it": [
+                "Instaliraj ga"
+            ],
+            "Overview": [
+                "Pregled"
+            ],
+            "Setup": [
+                "Postavljanje"
+            ],
+            "Plans and licence": [
+                "Planovi i licenciranje"
+            ],
+            "Add-ons": [
+                "Dodatci"
+            ],
+            "Get help": [
+                "Potra\u017eite pomo\u0107"
+            ],
+            "Feedback": [
+                "Povratne informacije"
+            ],
+            "Your choice could not be saved.": [
+                "Va\u0161 izbor nije mogao biti spremljen."
+            ],
+            "The setup state could not be saved.": [
+                "Stanje postavljanja nije moglo biti spremljeno."
+            ],
+            "Match my computer": [
+                "Podudari s mojim ra\u010dunalom"
+            ],
+            "Light": [
+                "Svjetlo"
+            ],
+            "Dark": [
+                "Tamno"
+            ],
+            "Colour scheme": [
+                "Shema boja"
+            ],
+            "Help": [
+                "Pomo\u0107"
+            ],
+            "Guide to this screen": [
+                "Vodi\u010d za ovaj zaslon"
+            ],
+            "Take the tour": [
+                "Pogledajte prezentaciju"
+            ],
+            "Get help or report a bug": [
+                "Zatra\u017eite pomo\u0107 ili prijavite pogre\u0161ku"
+            ],
+            "Plugin screens": [
+                "Zasloni dodataka"
+            ],
+            "That could not be saved.": [
+                "To se nije moglo spremiti."
+            ],
+            "Before you contact support": [
+                "Prije nego \u0161to kontaktirate podr\u0161ku"
+            ],
+            "Your request is sent from this site to %s, who make this plugin. We send:": [
+                "Va\u0161 se zahtjev \u0161alje s ove stranice na %s, koji izra\u0111uju ovaj dodatak. \u0160aljemo:"
+            ],
+            "your e-mail address and name, so we can reply;": [
+                "va\u0161u adresu e-po\u0161te i ime kako bismo vam mogli odgovoriti;"
+            ],
+            "the subject and message you write;": [
+                "predmet i poruku koju napi\u0161ete;"
+            ],
+            "your licence ID, so paying customers get priority;": [
+                "va\u0161 ID licence, tako da korisnici koji pla\u0107aju imaju prioritet;"
+            ],
+            "only if you tick it: site details (WordPress and PHP versions, theme, plugins, an excerpt of the error log with passwords and e-mail addresses removed), which you can read before sending;": [
+                "samo ako ga ozna\u010dite: pojedinosti o web-mjestu (WordPress i PHP verzije, tema, dodaci, izvadak dnevnika pogre\u0161aka s uklonjenim lozinkama i adresama e-po\u0161te), koje mo\u017eete pro\u010ditati prije slanja;"
+            ],
+            "only if you add them: logins for your site, stored encrypted and deleted 30 days after your request is closed.": [
+                "samo ako ih dodate: podatke za prijavu na va\u0161u stranicu, pohranjene u \u0161ifriranom obliku i izbrisane 30 dana nakon \u0161to se va\u0161 zahtjev zatvori."
+            ],
+            "Privacy policy": [
+                "Pravila o privatnosti"
+            ],
+            "I agree, continue": [
+                "Sla\u017eem se, nastavi"
+            ],
+            "The connection could not be checked.": [
+                "Veze nije mogu\u0107e provjeriti."
+            ],
+            "That did not work. Try again.": [
+                "To nije uspjelo. Poku\u0161ajte ponovno."
+            ],
+            "Zinn Digital\u00ae support disconnected this site.": [
+                "Podr\u0161ka za Zinn Digital\u00ae isklju\u010dila je ovu web-lokaciju."
+            ],
+            "Zinn Digital\u00ae support no longer recognises this site.": [
+                "Zinn Digital\u00ae podr\u0161ka vi\u0161e ne prepoznaje ovu stranicu."
+            ],
+            "You disconnected this site.": [
+                "Odspojili ste ovu web-lokaciju."
+            ],
+            "Connect this site to support": [
+                "Pove\u017eite ovu web-lokaciju s podr\u0161kom"
+            ],
+            "Connected. Replies go to %s.": [
+                "Povezano. Odgovori idu na %s."
+            ],
+            "Not connected. You can still send a request with your e-mail address below; connecting saves typing it each time.": [
+                "Nije povezano. Ipak mo\u017eete poslati zahtjev sa svojom adresom e-po\u0161te u nastavku; povezivanjem \u0161tedite vrijeme jer je ne morate upisivati svaki put."
+            ],
+            "E-mail address": [
+                "Adresa e-po\u0161te"
+            ],
+            "Your name (optional)": [
+                "Va\u0161e ime (opcionalno)"
+            ],
+            "I agree to connect this site to Zinn Digital\u00ae support. It sends this site\u2019s address, WordPress and PHP versions and the plugin version, and can be disconnected at any time from here or by Zinn Digital\u00ae.": [
+                "Sla\u017eem se s povezivanjem ove web-lokacije s podr\u0161kom za Zinn Digital\u00ae. Time se \u0161alju adresa ove web-lokacije, verzije sustava WordPress i PHP-a te verzija dodatka, a veza se u bilo kojem trenutku mo\u017ee prekinuti odavde ili putem usluge Zinn Digital\u00ae."
+            ],
+            "Connect": [
+                "Pove\u017ei"
+            ],
+            "I need help": [
+                "Trebam pomo\u0107"
+            ],
+            "Report a bug": [
+                "Prijavi gre\u0161ku"
+            ],
+            "Send feedback": [
+                "Po\u0161alji povratne informacije"
+            ],
+            "Request a feature": [
+                "Zatra\u017eite zna\u010dajku"
+            ],
+            "The site details could not be read.": [
+                "Podaci o web-mjestu nisu se mogli u\u010ditati."
+            ],
+            "Your request could not be sent. Try again in a few minutes.": [
+                "Va\u0161 zahtjev nije bilo mogu\u0107e poslati. Poku\u0161ajte ponovno za nekoliko minuta."
+            ],
+            "WordPress admin": [
+                "WordPress administracija"
+            ],
+            "File manager": [
+                "Upravitelj datoteka"
+            ],
+            "cPanel": [
+                "cPanel"
+            ],
+            "FTP \/ SFTP": [
+                "FTP \/ SFTP"
+            ],
+            "Feedback and feature requests": [
+                "Povratne informacije i zahtjevi za zna\u010dajkama"
+            ],
+            "Sent. Your reference is %s, and our reply will come by e-mail.": [
+                "Poslano. Va\u0161a referenca je %s, a na\u0161 odgovor sti\u0107i \u0107e e-po\u0161tom."
+            ],
+            "What is it about?": [
+                "O \u010demu se radi?"
+            ],
+            "Reply to (e-mail)": [
+                "Odgovori na (e-po\u0161tu)"
+            ],
+            "Subject": [
+                "Predmet"
+            ],
+            "What did you do, what did you expect, and what happened instead?": [
+                "\u0160to ste u\u010dinili, \u0161to ste o\u010dekivali i \u0161to se dogodilo umjesto toga?"
+            ],
+            "Include site details (versions, theme, plugins, error log excerpt)": [
+                "Uklju\u010di pojedinosti o web-mjestu (verzije, tema, dodaci, izvadak dnevnika pogre\u0161aka)"
+            ],
+            "See exactly what is sent": [
+                "Pogledajte to\u010dno \u0161to se \u0161alje"
+            ],
+            "Loading\u2026": [
+                "U\u010ditavanje\u2026"
+            ],
+            "Logins for support (optional, stored encrypted)": [
+                "Prijava za podr\u0161ku (izborno, pohranjeno \u0161ifrirano)"
+            ],
+            "A login is only sent with its password. Leave a row out rather than half-filled.": [
+                "Prijava se \u0161alje samo s lozinkom. Radije izostavite red nego da bude polovi\u010dno ispunjen."
+            ],
+            "Login address": [
+                "Adresa za prijavu"
+            ],
+            "Username": [
+                "Korisni\u010dko ime"
+            ],
+            "Password": [
+                "Lozinka"
+            ],
+            "Add a login": [
+                "Dodaj prijavu"
+            ],
+            "Create a temporary support login": [
+                "Stvorite privremenu prijavu za podr\u0161ku"
+            ],
+            "A separate user for our support team, without access to users, plugins installation or code editing. It is deleted automatically when it expires, or whenever you revoke it below.": [
+                "Zaseban korisnik za na\u0161 tim za podr\u0161ku, bez pristupa korisnicima, instalaciji dodataka ili ure\u0111ivanju koda. Automatski se bri\u0161e kada istekne ili kad ga opozovete u nastavku."
+            ],
+            "Yes, for %d day": [
+                "Da, %d dan",
+                "Da, %d dana",
+                "Da, %d dana"
+            ],
+            "Send": [
+                "Po\u0161alji"
+            ],
+            "The list could not be loaded.": [
+                "Popis nije mogu\u0107e u\u010ditati."
+            ],
+            "That login could not be removed.": [
+                "Prijava se nije mogla ukloniti."
+            ],
+            "Temporary support logins": [
+                "Privremene prijave za podr\u0161ku"
+            ],
+            "None. Support can only log in to this site if you create a login here.": [
+                "Nijedan. Podr\u0161ka se mo\u017ee prijaviti na ovu stranicu samo ako ovdje izradite podatke za prijavu."
+            ],
+            "expired, being removed": [
+                "isteklo, uklanja se"
+            ],
+            "expires %s": [
+                "istje\u010de %s"
+            ],
+            "Revoke now": [
+                "Opozovi odmah"
+            ],
+            "Step %1$d of %2$d": [
+                "Korak %1$d od %2$d"
+            ],
+            "Close the tour": [
+                "Zatvori vodi\u010d"
+            ],
+            "Back": [
+                "Natrag"
+            ],
+            "Everything in one place": [
+                "Sve na jednom mjestu"
+            ],
+            "These tabs lead to every screen of the plugin: setup, settings, your licence, help and more.": [
+                "Ove kartice vode do svakog zaslona dodatka: postavljanje, postavke, va\u0161a licenca, pomo\u0107 i jo\u0161 mnogo toga."
+            ],
+            "Help on every screen": [
+                "Pomo\u0107 na svakom ekranu"
+            ],
+            "Open this menu for the guide to the screen you are on, this tour, or to ask us for help.": [
+                "Otvorite ovaj izbornik za vodi\u010d kroz zaslon na kojem se nalazite, ovaj obilazak ili kako biste od nas zatra\u017eili pomo\u0107."
+            ],
+            "Light or dark": [
+                "Svijetlo ili tamno"
+            ],
+            "Choose light, dark, or the same as your computer. Your choice is remembered for you only.": [
+                "Odaberite svijetlu, tamnu ili istu kao na va\u0161em ra\u010dunalu. Va\u0161 se odabir pamti samo za vas."
+            ],
+            "Welcome": [
+                "Dobrodo\u0161li"
+            ],
+            "This short tour shows where things are. You can leave it at any time with Escape.": [
+                "Ovaj kratak obilazak pokazuje gdje se \u0161to nalazi. Mo\u017eete ga napustiti u bilo kojem trenutku pritiskom na tipku Escape."
+            ],
+            "Your site at a glance": [
+                "Va\u0161a web-lokacija na prvi pogled"
+            ],
+            "Setup progress and your plan are shown here, with the next thing worth doing.": [
+                "Ovdje su prikazani napredak postavljanja i va\u0161 plan, zajedno sa sljede\u0107om korisnom radnjom."
+            ],
+            "Your plan, how many sites it covers, and whether this copy of the site counts toward that limit.": [
+                "Va\u0161 paket, broj web-lokacija koje obuhva\u0107a i ubraja li se ova kopija web-lokacije u to ograni\u010denje."
+            ],
+            "Try Pro or upgrade": [
+                "Isprobajte Pro ili nadogradite"
+            ],
+            "Start a free trial without a card, upgrade, or renew, all from here.": [
+                "Zapo\u010dnite besplatno probno razdoblje bez kartice, nadogradite ili obnovite, sve odavde."
+            ],
+            "Every feature and the plan that includes it. Search for a feature or show one area at a time.": [
+                "Svaka zna\u010dajka i paket koji je uklju\u010duje. Potra\u017eite zna\u010dajku ili prika\u017eite jedno podru\u010dje odjednom."
+            ],
+            "More from Zinn Digital\u00ae": [
+                "Vi\u0161e od tvrtke Zinn Digital\u00ae"
+            ],
+            "Plugins that work with this one, and services from the same team. Cards you hid on other screens can be shown again here.": [
+                "Dodaci koji rade s ovim i usluge istog tima. Ovdje se mogu ponovno prikazati kartice koje ste sakrili na drugim zaslonima."
+            ],
+            "Connect for faster help": [
+                "Pove\u017eite se za br\u017eu pomo\u0107"
+            ],
+            "Connecting is optional. It lets you send requests without typing your e-mail each time, and you can disconnect whenever you like.": [
+                "Povezivanje nije obavezno. Omogu\u0107uje vam slanje zahtjeva bez ponovnog upisivanja e-adrese svaki put, a vezu mo\u017eete prekinuti kad god \u017eelite."
+            ],
+            "Ask for help or report a bug": [
+                "Zatra\u017eite pomo\u0107 ili prijavite pogre\u0161ku"
+            ],
+            "Describe what happened. You choose whether to attach site information, and you can see exactly what it contains first.": [
+                "Opi\u0161ite \u0161to se dogodilo. Mo\u017eete odabrati \u017eelite li prilo\u017eiti podatke o web-mjestu, a prije toga mo\u017eete to\u010dno vidjeti \u0161to oni sadr\u017ee."
+            ],
+            "Temporary support access": [
+                "Privremeni pristup podr\u0161ci"
+            ],
+            "If support needs to look inside your site, create a temporary login here. It deletes itself when it expires, and you can remove it at any time.": [
+                "Ako podr\u0161ka treba zaviriti u va\u0161u stranicu, ovdje izradite privremenu prijavu. Ona se bri\u0161e sama kada istekne, a mo\u017eete je ukloniti u bilo kojem trenutku."
+            ],
+            "Tell us what to build": [
+                "Recite nam \u0161to da izgradimo"
+            ],
+            "Send an idea, a feature request or any feedback. It goes straight to the team.": [
+                "Po\u0161aljite ideju, zahtjev za zna\u010dajkom ili bilo kakve povratne informacije. Ide direktno timu."
+            ],
+            "This takes a few minutes and sets up %s so it works on this site straight away. You can change everything later.": [
+                "Ovo traje nekoliko minuta i postavlja %s tako da odmah radi na ovoj stranici. Sve mo\u017eete promijeniti kasnije."
+            ],
+            "You are ready. If anything does not work as expected, we are one click away.": [
+                "Spremni ste. Ako ne\u0161to ne bude radilo prema o\u010dekivanjima, udaljeni smo samo jedan klik."
+            ],
+            "Step %1$d of %2$d: %3$s": [
+                "Korak %1$d od %2$d: %3$s"
+            ],
+            "Finish": [
+                "Zavr\u0161i"
+            ],
+            "Skip setup": [
+                "Presko\u010di postavljanje"
+            ],
+            "Built by Neil Lock, CEO of Zinn Digital\u00ae Ltd": [
+                "Izradio Neil Lock, izvr\u0161ni direktor tvrtke Zinn Digital\u00ae Ltd"
+            ],
+            "Version %s": [
+                "Verzija %s"
+            ],
+            "Tranzly website": [
+                "Tranzly web-stranica"
+            ],
+            "Zinn Digital\u00ae website": [
+                "Web-mjesto za Zinn Digital\u00ae"
+            ],
+            "Settings saved.": [
+                "Postavke su spremljene."
+            ],
+            "See the Pro plans and pricing": [
+                "Pogledajte Pro planove i cijene"
+            ],
+            "Languages": [
+                "Jezici"
+            ],
+            "The first language is the one your content is written in. Visitors switch with the language switcher block.": [
+                "Prvi jezik je onaj na kojem je va\u0161 sadr\u017eaj napisan. Posjetitelji se prebacuju pomo\u0107u bloka za prebacivanje jezika."
+            ],
+            "(default)": [
+                "(zadano)"
+            ],
+            "Find a language": [
+                "Prona\u0111i jezik"
+            ],
+            "Type its name in your language or in its own, then choose it. The code and name below fill in by themselves.": [
+                "Unesite naziv na svom jeziku ili izvornom jeziku, a zatim ga odaberite. Kod i naziv u nastavku popunit \u0107e se sami."
+            ],
+            "Locale code": [
+                "Jezi\u010dni kod"
+            ],
+            "For example fr_FR": [
+                "Na primjer fr_FR"
+            ],
+            "Name (optional)": [
+                "Naziv (nije obavezno)"
+            ],
+            "For example Fran\u00e7ais": [
+                "Na primjer Fran\u00e7ais"
+            ],
+            "Add language": [
+                "Dodaj jezik"
+            ],
+            "Front-end output": [
+                "Izlaz su\u010delja"
+            ],
+            "Class name prefix": [
+                "Prefiks naziva klase"
+            ],
+            "Every class name the plugin prints on your pages starts with this prefix, so the pages do not reveal which plugin built them. 1 to 8 lowercase letters or digits, starting with a letter.": [
+                "Svaki naziv klase koji dodatak ispisuje na va\u0161im stranicama po\u010dinje s ovim prefiksom, tako da stranice ne otkrivaju koji ih je dodatak izradio. 1 do 8 malih slova ili znamenaka, s po\u010detnim slovom."
+            ],
+            "Beta updates": [
+                "Beta a\u017euriranja"
+            ],
+            "This site receives beta versions as updates.": [
+                "Ova stranica prima beta verzije kao a\u017euriranja."
+            ],
+            "This site receives stable versions only.": [
+                "Ova stranica prima samo stabilne verzije."
+            ],
+            "Change this on the Account page": [
+                "Promijenite ovo na stranici Ra\u010dun"
+            ],
+            "Beta versions are offered to licensed Pro installations that are connected to their account. Once connected, you can join from the Account page.": [
+                "Beta verzije nude se licenciranim Pro instalacijama koje su povezane s njihovim ra\u010dunom. Nakon \u0161to se pove\u017eete, mo\u017eete se pridru\u017eiti sa stranice Ra\u010dun."
+            ],
+            "Save settings": [
+                "Spremi postavke"
+            ],
+            "First engine that is set up": [
+                "Prvi uslu\u017eni program koji je postavljen"
+            ],
+            "Key saved. It is stored encrypted and never shown again.": [
+                "Klju\u010d je spremljen. Pohranjen je \u0161ifrirano i vi\u0161e se nikada ne\u0107e prikazati."
+            ],
+            "Engine settings saved.": [
+                "Postavke stroja su spremljene."
+            ],
+            "Glossary saved.": [
+                "Pojmovnik je spremljen."
+            ],
+            "Your keys": [
+                "Va\u0161i klju\u010devi"
+            ],
+            "Tranzly calls the translation services with your own account. Keys are stored encrypted in your database and are only ever sent to the service they belong to. AI model keys are set in the AI settings.": [
+                "Tranzly poziva usluge prevo\u0111enja s va\u0161im vlastitim ra\u010dunom. Klju\u010devi se pohranjuju \u0161ifrirano u va\u0161oj bazi podataka i \u0161alju se isklju\u010divo onoj usluzi kojoj pripadaju. Klju\u010devi AI modela postavljaju se u postavkama umjetne inteligencije."
+            ],
+            "%s API key": [
+                "%s API klju\u010d"
+            ],
+            "Saved: %s. Enter a new key to replace it, or save an empty field to remove it.": [
+                "Spremljeno: %s. Unesite novi klju\u010d da biste ga zamijenili ili spremite prazno polje da biste ga uklonili."
+            ],
+            "No key saved.": [
+                "Nema spremljenog klju\u010da."
+            ],
+            "Azure region (leave empty for a global resource)": [
+                "Azure regija (ostavite prazno za globalni resurs)"
+            ],
+            "Save key": [
+                "Spremi klju\u010d"
+            ],
+            "Check my DeepL usage": [
+                "Provjeri moju upotrebu DeepL"
+            ],
+            "%1$s of %2$s characters used this billing period.": [
+                "Iskori\u0161teno je %1$s od %2$s znakova u ovom obra\u010dunskom razdoblju."
+            ],
+            "Which engine translates": [
+                "Koji pokreta\u010d prevodi"
+            ],
+            "No engine is set up yet. Save a key above (or set up an AI model) to start translating.": [
+                "Jo\u0161 nije postavljen nijedan mehanizam. Spremite klju\u010d iznad (ili postavite AI model) kako biste zapo\u010deli prevo\u0111enje."
+            ],
+            "Default engine": [
+                "Zadani mehanizam"
+            ],
+            "A different engine per language, automatic fallback and monthly spending caps are Tranzly Pro features.": [
+                "Zaseban mehanizam po jeziku, automatska rezervna opcija i mjese\u010dna ograni\u010denja potro\u0161nje zna\u010dajke su su paketa Tranzly Pro."
+            ],
+            "Engine for %s": [
+                "Pogon za %s"
+            ],
+            "The default engine": [
+                "Zadani pogon"
+            ],
+            "If an engine fails or reaches a limit, try these next, in this order": [
+                "Ako motor otka\u017ee ili dosegne ograni\u010denje, poku\u0161ajte sljede\u0107e, ovim redoslijedom"
+            ],
+            "Monthly spending caps": [
+                "Mjese\u010dni limit potro\u0161nje"
+            ],
+            "When an engine reaches its cap, nothing more is sent to it until next month and the failed-translation report says why. Leave empty for no cap.": [
+                "Kada mehanizam dostigne svoje ograni\u010denje, ni\u0161ta mu se vi\u0161e ne \u0161alje do sljede\u0107eg mjeseca, a izvje\u0161\u0107e o neuspjelom prevo\u0111enju navodi razlog. Ostavite prazno za bez ograni\u010denja."
+            ],
+            "%1$s (spent this month: $%2$s)": [
+                "%1$s (potro\u0161eno ovog mjeseca: $%2$s)"
+            ],
+            "Save caps": [
+                "Spremi velika slova"
+            ],
+            "Glossary and words never translated": [
+                "Rje\u010dnik i rije\u010di koje se nikada ne prevode"
+            ],
+            "Never translate these words (one per line)": [
+                "Nikada nemoj prevoditi ove rije\u010di"
+            ],
+            "Brand and product names stay exactly as they are, with every engine.": [
+                "Imena brendova i proizvoda ostaju to\u010dno kakva jesu, kod svakog mehanizma."
+            ],
+            "Preferred translations and tone per language are Tranzly Pro features.": [
+                "\u017deljeni prijevodi i ton po jeziku zna\u010dajke su su Tranzly Pro."
+            ],
+            "Preferred translations (one per line: term = translation)": [
+                "Preferirani prijevodi (jedan po retku: termin = prijevod)"
+            ],
+            "Formality": [
+                "Formalnost"
+            ],
+            "Default": [
+                "Zadano"
+            ],
+            "Formal": [
+                "Formalan"
+            ],
+            "Informal": [
+                "Neformalno"
+            ],
+            "Style instructions (audience, brand voice)": [
+                "Upute za stil (publika, glas brenda)"
+            ],
+            "Save glossary": [
+                "Spremi rje\u010dnik"
+            ],
+            "Settings": [
+                "Postavke"
+            ],
+            "Translation engine": [
+                "Stroj za prevo\u0111enje"
+            ],
+            "What Tranzly translates on this site": [
+                "\u0160to Tranzly prevodi na ovoj web-lokaciji"
+            ],
+            "found, translated with your content": [
+                "prona\u0111eno, prevedeno s va\u0161im sadr\u017eajem"
+            ],
+            "not on this site": [
+                "nije na ovoj lokaciji"
+            ],
+            "With Tranzly Pro: Elementor, Bricks, Divi, Beaver Builder, Oxygen and WPBakery pages; everything in WooCommerce, with prices in the visitor\u2019s currency; the SEO fields of Yoast SEO, Rank Math, SEOPress and All in One SEO; ACF, Meta Box and Pods fields; forms and their e-mails; your theme\u2019s and plugins\u2019 own text; and comments and reviews.": [
+                "Uz Tranzly Pro: stranice stvorene pomo\u0107u alata Elementor, Bricks, Divi, Beaver Builder, Oxygen i WPBakery; sve u WooCommerce sustavu, s cijenama u valuti posjetitelja; SEO polja za Yoast SEO, Rank Math, SEOPress i All in One SEO; polja za ACF, Meta Box i Pods; obrasce i njihove e-poruke; vlastiti tekst va\u0161e teme i dodataka; te komentare i recenzije."
+            ],
+            "Shop text and e-mails": [
+                "Tekst trgovine i e-poruke"
+            ],
+            "E-mail subjects and headings, payment and shipping method names, and the checkout notices. Each order\u2019s e-mails go out in the language it was placed in.": [
+                "Predmeti i naslovi e-po\u0161te, nazivi na\u010dina pla\u0107anja i dostave te obavijesti o naplati. E-poruke za svaku narud\u017ebu \u0161alju se na jeziku na kojem je narud\u017eba napravljena."
+            ],
+            "Forms and their e-mails": [
+                "Obrasci i njihove e-poruke"
+            ],
+            "Every form keeps one list of entries; its labels, buttons, messages and e-mails appear in the visitor\u2019s language.": [
+                "Svaki obrazac sadr\u017ei jedan popis unosa; njegove oznake, gumbi, poruke i e-poruke prikazuju se na jeziku posjetitelja."
+            ],
+            "Saved.": [
+                "Spremljeno."
+            ],
+            "No ACF, Meta Box or Pods fields are defined yet.": [
+                "Nisu definirana nikakva ACF, Meta Box ili Pods polja."
+            ],
+            "Field": [
+                "Polje"
+            ],
+            "Where": [
+                "Gdje"
+            ],
+            "In a translation": [
+                "U prijevodu"
+            ],
+            "What happens to %s in a translation": [
+                "\u0160to se doga\u0111a s %s u prijevodu"
+            ],
+            "Translate it": [
+                "Prevedi"
+            ],
+            "Copy it as it is": [
+                "Kopirajte ga kakav jest"
+            ],
+            "Leave it empty": [
+                "Ostavite prazno"
+            ],
+            "The shop\u2019s currency": [
+                "Valuta trgovine"
+            ],
+            "Currencies": [
+                "Valute"
+            ],
+            "Show prices in other currencies (the shop\u2019s own is %s)": [
+                "Prika\u017ei cijene u drugim valutama (vlastita valuta trgovine je %s)"
+            ],
+            "Exchange rates": [
+                "Te\u010dajevi"
+            ],
+            "Rates last updated %s.": [
+                "Te\u010dajevi posljednji put a\u017eurirani %s."
+            ],
+            "Rates have not been fetched yet.": [
+                "Te\u010dajevi jo\u0161 nisu dohva\u0107eni."
+            ],
+            "Update the rates now": [
+                "A\u017eurirajte tarife sada"
+            ],
+            "New currency": [
+                "Nova valuta"
+            ],
+            "Choose\u2026": [
+                "Odaberi\u2026"
+            ],
+            "Rate (per 1 %s)": [
+                "Cijena (po 1 %s)"
+            ],
+            "Typing a rate keeps it: the daily update will not change it.": [
+                "Unosom stope ona se zadr\u017eava: dnevno a\u017euriranje je ne\u0107e promijeniti."
+            ],
+            "Rounding": [
+                "Zaokru\u017eivanje"
+            ],
+            "None": [
+                "Ni\u0161ta"
+            ],
+            "Round up": [
+                "Zaokru\u017ei"
+            ],
+            "Round to the nearest": [
+                "Zaokru\u017ei na najbli\u017ee"
+            ],
+            "Round down": [
+                "Zaokru\u017ei na ni\u017ee"
+            ],
+            "Round to (for example 1, 0.05 or 10)": [
+                "Zaokru\u017ei na (na primjer 1, 0.05 ili 10)"
+            ],
+            "Prices end in (for example 0.99)": [
+                "Cijene zavr\u0161avaju na (na primjer 0.99)"
+            ],
+            "Add a currency": [
+                "Dodaj valutu"
+            ],
+            "Which visitors see which currency": [
+                "Koji posjetitelji vide koju valutu"
+            ],
+            "By country: two-letter country code (for example CH)": [
+                "Po dr\u017eavama: dvoslovni kod dr\u017eave (na primjer CH)"
+            ],
+            "Visitors from %s": [
+                "Posjetitelji iz %s"
+            ],
+            "Let visitors choose (shortcode [tranzly_currency_switcher])": [
+                "Neka posjetitelji biraju (shortcode [tranzly_currency_switcher])"
+            ],
+            "Prices now depend on a cookie or on the visitor\u2019s country: make sure your page cache varies by the \"tranzly_currency\" cookie, or excludes shop pages.": [
+                "Cijene sada ovisno o kola\u010di\u0107u ili dr\u017eavi posjetitelja: pobrinite se da se predmemorija va\u0161e stranice razlikuje ovisno o kola\u010di\u0107u \"tranzly_currency\" ili isklju\u010duje stranice trgovine."
+            ],
+            "Save currencies": [
+                "Spremi valute"
+            ],
+            "The words your theme and plugins print themselves (buttons, labels). Read a theme or plugin once, then translate its text here; your translation wins over the plugin\u2019s own.": [
+                "Rije\u010di koje va\u0161a tema i dodaci sami ispisuju (gumbi, oznake). Pro\u010ditajte temu ili dodatak jednom, zatim ovdje prevedite njegov tekst; va\u0161 prijevod ima prednost nad izvornim prijevodom dodataka."
+            ],
+            "%d texts": [
+                "%d tekstova"
+            ],
+            "not read yet": [
+                "jo\u0161 nije pro\u010ditano"
+            ],
+            "Read again": [
+                "Ponovno pro\u010ditaj"
+            ],
+            "Read its text": [
+                "Pro\u010ditajte tekst"
+            ],
+            "Job started with %d translations to do. It runs in the background: you can close this page.": [
+                "Posao je zapo\u010det s %d prijevoda za obradu. Izvr\u0161ava se u pozadini: mo\u017eete zatvoriti ovu stranicu."
+            ],
+            "Queued again.": [
+                "Ponovno u redu \u010dekanja."
+            ],
+            "Running": [
+                "Pokretanje"
+            ],
+            "Finished": [
+                "Zavr\u0161eno"
+            ],
+            "Set up a translation engine in the Engines tab first.": [
+                "Najprije postavite ma\u0161inu za prevo\u0111enje na kartici Ma\u0161ine."
+            ],
+            "Translate every": [
+                "Prevedi sve"
+            ],
+            "Into": [
+                "U"
+            ],
+            "With": [
+                "Sa"
+            ],
+            "Each language\u2019s own engine": [
+                "Vlastiti mehanizam svakog jezika"
+            ],
+            "Publish the translations (otherwise they are saved as drafts)": [
+                "Objavite prijevode (ina\u010de se spremaju kao skice)"
+            ],
+            "Estimate the cost": [
+                "Izra\u010dunaj tro\u0161ak"
+            ],
+            "%1$d posts, %2$s characters. The price for this engine is not known in advance.": [
+                "%1$d objava, %2$s znakova. Cijena za ovaj mehanizam nije poznata unaprijed."
+            ],
+            "%1$d posts, %2$s characters: about $%3$s on your own account.": [
+                "%1$d objavljenih \u010dlanaka, %2$s znakova: otprilike $%3$s na va\u0161em vlastitom ra\u010dunu."
+            ],
+            "Start translating": [
+                "Zapo\u010dni prevo\u0111enje"
+            ],
+            "Jobs": [
+                "Zadaci"
+            ],
+            "No translation jobs yet.": [
+                "Jo\u0161 nema poslova prevo\u0111enja."
+            ],
+            "Job %1$d \u2014 %2$s": [
+                "Posao %1$d \u2014 %2$s"
+            ],
+            "%1$d of %2$d translated, %3$d failed, %4$d skipped (protected or already in that language)": [
+                "%1$d od %2$d prevedeno, %3$d nije uspjelo, %4$d presko\u010deno (za\u0161ti\u0107eno ili ve\u0107 na tom jeziku)"
+            ],
+            "Stop this job": [
+                "Zaustavi ovaj zadatak"
+            ],
+            "See what failed and why": [
+                "Pogledajte \u0161to nije uspjelo i za\u0161to"
+            ],
+            "Content": [
+                "Sadr\u017eaj"
+            ],
+            "Language": [
+                "Jezik"
+            ],
+            "What went wrong": [
+                "\u0160to je po\u0161lo po zlu"
+            ],
+            "Fix it": [
+                "Popravi to"
+            ],
+            "Retry with": [
+                "Ponovno poku\u0161aj s"
+            ],
+            "The same engine": [
+                "Isti pogon"
+            ],
+            "Retry": [
+                "Poku\u0161aj ponovno"
+            ],
+            "Translate by hand": [
+                "Prevedi ru\u010dno"
+            ],
+            "Menus saved.": [
+                "Izbornici su spremljeni."
+            ],
+            "%d texts translated.": [
+                "%d prevedenih tekstova."
+            ],
+            "Saved. Your corrections are protected from machine translation.": [
+                "Spremljeno. Va\u0161e su ispravke za\u0161ti\u0107ene od strojnog prevo\u0111enja."
+            ],
+            "The same menu, translated": [
+                "Isti izbornik, prevedeno"
+            ],
+            "A separate menu per language": [
+                "Zaseban izbornik za svaki jezik"
+            ],
+            "By default each menu is translated: its links lead to the translated pages, with their titles. Choose a menu of its own for a language here instead.": [
+                "Prema zadanim postavkama svaki je izbornik preveden: njegove poveznice vode na prevedene stranice, zajedno s njihovim naslovima. Ovdje umjesto toga odaberite zaseban izbornik za pojedini jezik."
+            ],
+            "Shared text": [
+                "Zajedni\u010dki tekst"
+            ],
+            "Which text": [
+                "Koji tekst"
+            ],
+            "Menu labels": [
+                "Oznake izbornika"
+            ],
+            "Site title, tagline and widgets": [
+                "Naslov web-mjesta, slogan i widgeti"
+            ],
+            "Templates, headers, footers and patterns": [
+                "Predlo\u0161ci, zaglavlja, podno\u017eja i uzorci"
+            ],
+            "Translate the missing text": [
+                "Prevedi tekst koji nedostaje"
+            ],
+            "There is no text to translate here.": [
+                "Ovdje nema teksta za prevo\u0111enje."
+            ],
+            "Corrected by a person, protected": [
+                "Ispravila osoba, za\u0161ti\u0107eno"
+            ],
+            "Save corrections": [
+                "Spremi ispravke"
+            ],
+            "Languages and settings": [
+                "Jezici i postavke"
+            ],
+            "Engines": [
+                "Mehanizmi"
+            ],
+            "Translation jobs": [
+                "Poslovi prevo\u0111enja"
+            ],
+            "Addresses and SEO": [
+                "Adrese i SEO"
+            ],
+            "Language switchers": [
+                "Jezici"
+            ],
+            "SEO audit": [
+                "SEO revizija"
+            ],
+            "Menus and shared text": [
+                "Izbornici i zajedni\u010dki tekst"
+            ],
+            "Translation status": [
+                "Status prijevoda"
+            ],
+            "Integrations": [
+                "Integracije"
+            ],
+            "No meta description": [
+                "Nema meta opisa"
+            ],
+            "A language version visitors cannot open (draft, private or password)": [
+                "Jezi\u010dna verzija koju posjetitelji ne mogu otvoriti (skica, privatno ili lozinka)"
+            ],
+            "The address still uses the original words": [
+                "Adresa jo\u0161 uvijek koristi izvorne rije\u010di"
+            ],
+            "Still holds the original text": [
+                "Jo\u0161 uvijek sadr\u017ei izvorni tekst"
+            ],
+            "The multilingual SEO audit is part of Tranzly Pro. It finds missing meta descriptions, broken hreflang, untranslated addresses and duplicate content, per language.": [
+                "Jezi\u010dna SEO revizija dio je paketa Tranzly Pro. Ona pronalazi nedostaju\u0107e meta opise, neispravne hreflang oznake, neprevedene adrese i dvostruki sadr\u017eaj, po jeziku."
+            ],
+            "Language to audit": [
+                "Jezik za reviziju"
+            ],
+            "Run the audit": [
+                "Pokreni reviziju"
+            ],
+            "Check the next pages": [
+                "Provjerite sljede\u0107e stranice"
+            ],
+            "%1$d pages checked, %2$d problems found.": [
+                "%1$d stranica provjereno, %2$d problema prona\u0111eno."
+            ],
+            "The whole language has been checked.": [
+                "Cijeli jezik je provjeren."
+            ],
+            "Page": [
+                "Stranica"
+            ],
+            "Problem": [
+                "Problem"
+            ],
+            "Job %1$d started: %2$d pages are being translated in the background. Follow it in Translation jobs.": [
+                "Zadatak %1$d je zapo\u010deo: %2$d stranica se prevodi u pozadini. Pratite ga u Poslovima prevo\u0111enja."
+            ],
+            "%d translations are being checked in the background. Scores appear here as they arrive.": [
+                "%d prijevoda se provjerava u pozadini. Rezultati se prikazuju ovdje kako pristi\u017eu."
+            ],
+            "Missing": [
+                "Nedostaje"
+            ],
+            "Out of date": [
+                "Zastarjelo"
+            ],
+            "Translated": [
+                "Prevedeno"
+            ],
+            "Edited by a person": [
+                "Uredila osoba"
+            ],
+            "Machine translated": [
+                "Strojno prevedeno"
+            ],
+            "Waiting for review": [
+                "\u010ceka se pregled"
+            ],
+            "Needs a human look": [
+                "Potrebna ljudska provjera"
+            ],
+            "Everything": [
+                "Sve"
+            ],
+            "Up to date": [
+                "A\u017eurirano"
+            ],
+            "Tranzly is still working out which older translations are out of date. The \"out of date\" numbers will grow while it does.": [
+                "Tranzly jo\u0161 uvijek utvr\u0111uje koje su starije prijevodi zastarjeli. Brojke \"zastarjelih\" rast \u0107e dok to radi."
+            ],
+            "Content type": [
+                "Vrsta sadr\u017eaja"
+            ],
+            "All content": [
+                "Sav sadr\u017eaj"
+            ],
+            "Average quality": [
+                "Prosje\u010dna kvaliteta"
+            ],
+            "%1$d translated (%2$d%%)": [
+                "%1$d prevedeno (%2$d%%)"
+            ],
+            "Show": [
+                "Prika\u017ei"
+            ],
+            "Translate everything missing": [
+                "Prevedi sve \u0161to nedostaje"
+            ],
+            "Update everything out of date": [
+                "A\u017eurirajte sve \u0161to je zastarjelo"
+            ],
+            "Check the quality with AI": [
+                "Provjerite kvalitetu pomo\u0107u umjetne inteligencije"
+            ],
+            "Translate the low-scoring pages again": [
+                "Ponovno prevedite stranice s niskim rezultatom"
+            ],
+            "Nothing here.": [
+                "Ni\u0161ta ovdje."
+            ],
+            "Quality": [
+                "Kvaliteta"
+            ],
+            "by a person": [
+                "od osobe"
+            ],
+            "waiting for review": [
+                "\u010deka se pregled"
+            ],
+            "Show more": [
+                "Prika\u017ei vi\u0161e"
+            ],
+            "Bulk translate the whole site (Pro)": [
+                "Grupno prevedite cijelu web-lokaciju (Pro)"
+            ],
+            "With Tranzly Pro, choose content types and languages, see the estimate, and translate the whole site in one go.": [
+                "Uz Tranzly Pro odaberite vrste sadr\u017eaja i jezike, pregledajte procjenu i prevedite cijelu web-lokaciju u jednom potezu."
+            ],
+            "%d background jobs started, one per language. Follow them in Translation jobs.": [
+                "Pokrenuto je %d pozadinskih zadataka, po jedan za svaki jezik. Pratite ih u odjeljku Zadaci prevo\u0111enja."
+            ],
+            "Content types": [
+                "Vrste sadr\u017eaja"
+            ],
+            "What to translate": [
+                "\u0160to prevesti"
+            ],
+            "Only what is missing": [
+                "Samo ono \u0161to nedostaje"
+            ],
+            "Only what is out of date": [
+                "Samo ono \u0161to je zastarjelo"
+            ],
+            "Everything (pages edited by a person stay as they are)": [
+                "Sve (stranice koje je uredila osoba ostaju kakve jesu)"
+            ],
+            "Estimate": [
+                "Procijeni"
+            ],
+            "%1$d pages, %2$s characters. This engine does not publish a price.": [
+                "%1$d stranica, %2$s znakova. Ovaj mehanizam ne objavljuje cijenu."
+            ],
+            "%1$d pages, %2$s characters, about $%3$s.": [
+                "%1$d stranica, %2$s znakova, oko $%3$s."
+            ],
+            "Find a text": [
+                "Prona\u0111i tekst"
+            ],
+            "%d more: type in \"Find a text\" to narrow the list.": [
+                "Jo\u0161 %d: unesite \u201eProna\u0111i tekst\u201d da suzite popis."
+            ],
+            "A small button in a corner of every page, on any theme, with no set-up.": [
+                "Mali gumb u kutu svake stranice, na bilo kojoj temi, bez postavljanja."
+            ],
+            "Off": [
+                "Isklju\u010deno"
+            ],
+            "Bottom corner, end side": [
+                "Donji kut, krajnja strana"
+            ],
+            "Bottom corner, start side": [
+                "Donji kut, po\u010detna strana"
+            ],
+            "Top corner, end side": [
+                "Gornji kut, krajnja strana"
+            ],
+            "Top corner, start side": [
+                "Gornji kut, po\u010detna strana"
+            ],
+            "Switcher around the content": [
+                "Prebaciva\u010d oko sadr\u017eaja"
+            ],
+            "Add a switcher to every post and page": [
+                "Dodajte prebaciva\u010d na svaku objavu i stranicu"
+            ],
+            "Before the content": [
+                "Prije sadr\u017eaja"
+            ],
+            "After the content": [
+                "Nakon sadr\u017eaja"
+            ],
+            "Other ways to add a switcher": [
+                "Drugi na\u010dini dodavanja preklopnika"
+            ],
+            "Block editor and site editor: the \u201cLanguage switcher\u201d block, with five designs.": [
+                "Blok-ure\u0111iva\u010d i ure\u0111iva\u010d web-mjesta: blok \u201ePrebaciva\u010d jezika\u201d, s pet dizajna."
+            ],
+            "Page Builder Sandwich: the \u201cLanguage switcher\u201d element.": [
+                "Page Builder Sandwich: element \"Jezi\u010dni preklopnik\"."
+            ],
+            "Menus: Appearance \u2192 Menus \u2192 \u201cLanguage switcher\u201d box.": [
+                "Izgled: Izgled \u2192 Izbornici \u2192 okvir \u201ePrebaciva\u010d jezika\u201d."
+            ],
+            "Sidebars: the \u201cLanguage switcher\u201d widget.": [
+                "Bo\u010dne trake: widget \u201ePrebaciva\u010d jezika\u201d."
+            ],
+            "Anywhere else, the shortcode:": [
+                "Bilo gdje drugdje, kratki k\u00f4d:"
+            ],
+            "Elementor and Bricks: the \u201cLanguage switcher\u201d widget in each builder.": [
+                "Elementor i Bricks: widget \u201eJezi\u010dni preklopnik\u201d u svakom graditelju."
+            ],
+            "Elementor and Bricks widgets are part of Tranzly Pro.": [
+                "Elementor i Bricks widgeti dio su paketa Tranzly Pro."
+            ],
+            "Save": [
+                "Spremi"
+            ],
+            "A folder per language: example.com\/de\/": [
+                "Mapa po jeziku: example.com\/de\/"
+            ],
+            "A subdomain per language: de.example.com": [
+                "Poddomena po jeziku: de.example.com"
+            ],
+            "A separate domain per language: example.de": [
+                "Zasebna domena po jeziku: example.de"
+            ],
+            "A query parameter: example.com\/?lang=de (older sites)": [
+                "Parametar upita: example.com\/?lang=de (starije web-lokacije)"
+            ],
+            "Category": [
+                "Kategorija"
+            ],
+            "Tag": [
+                "Oznaka"
+            ],
+            "Product": [
+                "Proizvod"
+            ],
+            "Product category": [
+                "Kategorija proizvoda"
+            ],
+            "Product tag": [
+                "Oznaka proizvoda"
+            ],
+            "Saved. Your language addresses have changed as shown below.": [
+                "Spremljeno. Va\u0161e jezi\u010dne adrese promijenjene su kako je prikazano u nastavku."
+            ],
+            "Language in the address": [
+                "Jezik u adresi"
+            ],
+            "How visitors and search engines reach each language": [
+                "Kako posjetitelji i tra\u017eilice dolaze do pojedinog jezika"
+            ],
+            "Address word for %s": [
+                "Adresna rije\u010d za %s"
+            ],
+            "The default language has no word in its addresses.": [
+                "Zadani jezik nema rije\u010d u svojim adresama."
+            ],
+            "Domain for %s (optional)": [
+                "Domena za %s (neobavezno)"
+            ],
+            "Point the domain at this site first. A language with no domain uses a folder on your main domain.": [
+                "Najprije usmjerite domenu na ovu stranicu. Jezik bez domene koristi mapu na va\u0161oj glavnoj domeni."
+            ],
+            "Where each language lives now": [
+                "Gdje svaki jezik sada \u017eivi"
+            ],
+            "Translated address words": [
+                "Prevedene rije\u010di adrese"
+            ],
+            "Page and post addresses come from their translated titles. Here you translate the fixed words, so \/de\/kategorie\/ replaces \/de\/category\/.": [
+                "Adrese stranica i objava dolaze iz njihovih prevedenih naslova. Ovdje prevodite fiksne rije\u010di, tako da \/de\/kategorie\/ zamjenjuje \/de\/category\/."
+            ],
+            "%1$s (now \u201c%2$s\u201d)": [
+                "%1$s (sada \u201e%2$s\u201d)"
+            ],
+            "Search engines and visitors": [
+                "Pretra\u017eiva\u010di i posjetitelji"
+            ],
+            "Offer visitors their own language with a small banner (never a redirect)": [
+                "Ponu\u0111ite posjetiteljima njihov vlastiti jezik s malim natpisom (nikada preusmjeravanjem)"
+            ],
+            "Hide untranslated pages from search engines (noindex)": [
+                "Sakrij neprevedene stranice od tra\u017eilica (noindex)"
+            ],
+            "A translation that still holds the original text is kept out of search results until it is translated.": [
+                "Prijevod koji jo\u0161 uvijek sadr\u017ei izvorni tekst dr\u017ei se izvan rezultata pretra\u017eivanja sve dok se ne prevede."
+            ],
+            "Part of Tranzly Pro.": [
+                "Dio paketa Tranzly Pro."
+            ],
+            "Tranzly adds hreflang links (with x-default), the page language and direction, and every language to your sitemap:": [
+                "Tranzly dodaje hreflang veze (s x-default), jezik i smjer stranice te svaki jezik na va\u0161u sitemap datoteku:"
+            ],
+            "Working together with: %s.": [
+                "Sura\u0111uje s: %s."
+            ],
+            "Each address word is 2 to 12 lowercase letters, digits or hyphens.": [
+                "Svaka rije\u010d adrese sadr\u017ei od 2 do 12 malih slova, znamenki ili crtica."
+            ],
+            "Auto-translate on update, reviewer roles, XLIFF export for translators, switching from WPML, Polylang or TranslatePress and the AI quality check come with Tranzly Pro.": [
+                "Automatsko prevo\u0111enje pri a\u017euriranju, uloge recenzenata, XLIFF izvoz za prevoditelje, prelazak s WPML, Polylang ili TranslatePress te AI provjera kvalitete dolaze uz Tranzly Pro."
+            ],
+            "When an original changes": [
+                "Kada se izvornik promijeni"
+            ],
+            "When a page is edited": [
+                "Kada se stranica ure\u0111uje"
+            ],
+            "Mark its translations out of date": [
+                "Ozna\u010di njegove prijevode zastarjelima"
+            ],
+            "Translate its translations again in the background": [
+                "Ponovno prevedite njegove prijevode u pozadini"
+            ],
+            "Do nothing": [
+                "Ne poduzimaj ni\u0161ta"
+            ],
+            "A translation a person edited is never overwritten; it is marked out of date instead.": [
+                "Prijevod koji je uredila osoba nikada se ne prepisuje; umjesto toga ozna\u010dava se kao zastario."
+            ],
+            "Translate new pages into every language when they are published": [
+                "Prevedite nove stranice na svaki jezik kada budu objavljene"
+            ],
+            "A second AI model reads each translation beside its original, scores it and names the mistakes. It uses your own AI key from the AI settings. Start a check from Translation status.": [
+                "Drugi AI model \u010dita svaki prijevod pored izvornika, ocjenjuje ga i imenuje pogre\u0161ke. Koristi va\u0161 vlastiti AI klju\u010d iz AI postavki. Pokrenite provjeru iz Statusa prijevoda."
+            ],
+            "AI provider": [
+                "AI pru\u017eatelj usluga"
+            ],
+            "The AI settings\u2019 general model": [
+                "Op\u0107i model postavki umjetne inteligencije"
+            ],
+            "Recommended": [
+                "Preporu\u010deno"
+            ],
+            "A page needs a human look below this score": [
+                "Stranica treba ljudski pregled ispod ovog rezultata"
+            ],
+            "Publish only translations a reviewer approved": [
+                "Objavite samo prijevode koje je recenzent odobrio"
+            ],
+            "Give people the Translator role (edits translations, never the originals, cannot publish) or the Translation reviewer role (also approves). Reviewers also find everything waiting in the Posts and Pages lists under \u201cPending\u201d; publishing one there approves it.": [
+                "Dodajte korisnicima ulogu prevoditelja (ure\u0111uje prijevode, nikad originalne, ne mo\u017ee objavljivati) ili ulogu recenzenta prijevoda (tako\u0111er odobrava). Recenzenti tako\u0111er pronalaze sve \u0161to \u010deka na popisima Objava i Stranica pod \u201eNa \u010dekanju\u201d; objavljivanjem jedne od njih odobravate je."
+            ],
+            "Manage users": [
+                "Upravljanje korisnicima"
+            ],
+            "Nothing is waiting for review.": [
+                "Ni\u0161ta ne \u010deka na pregled."
+            ],
+            "Note for the translator (optional)": [
+                "Napomena za prevoditelja (neobavezno)"
+            ],
+            "Read side by side": [
+                "\u010citaj usporedno"
+            ],
+            "Approve": [
+                "Odobri"
+            ],
+            "Ask for changes": [
+                "Zatra\u017eite promjene"
+            ],
+            "%d translations imported and protected from machine translation.": [
+                "%d prijevoda je uvezeno i za\u0161ti\u0107eno od strojniog prevo\u0111enja."
+            ],
+            "Export and import for translators": [
+                "Izvoz i uvoz za prevoditelje"
+            ],
+            "Not translated yet": [
+                "Jo\u0161 nije prevedeno"
+            ],
+            "Already translated": [
+                "Ve\u0107 prevedeno"
+            ],
+            "Format": [
+                "Formatiranje"
+            ],
+            "XLIFF 1.2 (translation tools)": [
+                "XLIFF 1.2 (alati za prevo\u0111enje)"
+            ],
+            "CSV (spreadsheets)": [
+                "CSV (prora\u010dunske tablice)"
+            ],
+            "Download the file": [
+                "Preuzmi datoteku"
+            ],
+            "Import a translated file": [
+                "Uvezi prevedenu datoteku"
+            ],
+            "Undone: %1$d links removed, %2$d imported pages deleted.": [
+                "Poni\u0161teno: uklonjeno je %1$d veza, izbrisano je %2$d uvezenih stranica."
+            ],
+            "Dry run, nothing changed:": [
+                "Simulacija, ni\u0161ta nije promijenjeno:"
+            ],
+            "Imported:": [
+                "Uvezeno:"
+            ],
+            "%1$d languages added, %2$d translations linked, %3$d pages built, %4$d texts.": [
+                "%1$d jezika dodano, %2$d prijevoda povezano, %3$d stranica izgra\u0111eno, %4$d tekstova."
+            ],
+            "Switch the other plugin off first (its addresses and switchers would fight Tranzly). Its data stays where it is, so you can switch back; Undo removes exactly what the import added.": [
+                "Prvo isklju\u010dite drugi dodatak (njegove adrese i preklopnici bi bili u sukobu s Tranzly). Njegovi podaci ostaju na svom mjestu, tako da se mo\u017eete vratiti; Poni\u0161ti uklanja upravo ono \u0161to je uvoz dodao."
+            ],
+            "No data from this plugin on this site.": [
+                "Nema podataka s ovog dodatka na ovoj stranici."
+            ],
+            "Languages: %s": [
+                "Jezici: %s"
+            ],
+            "still active: switch it off first.": [
+                "jo\u0161 uvijek aktivan: prvo ga isklju\u010dite."
+            ],
+            "Dry run": [
+                "Probni rad"
+            ],
+            "Import": [
+                "Uvoz"
+            ],
+            "Undo the import": [
+                "Poni\u0161ti uvoz"
+            ],
+            "Comments and product reviews": [
+                "Komentari i recenzije proizvoda"
+            ],
+            "Each language keeps its own": [
+                "Svaki jezik zadr\u017eava svoj vlastiti"
+            ],
+            "Show every language\u2019s comments on every version": [
+                "Prika\u017ei komentare svakog jezika za svaku verziju"
+            ],
+            "Show them all, translated into the reader\u2019s language": [
+                "Prika\u017ei ih sve, prevedene na jezik \u010ditatelja"
+            ],
+            "Translating uses your translation engine for every approved comment. Spam and comments waiting for moderation are never sent.": [
+                "Prevo\u0111enje koristi va\u0161 prevodila\u010dki mehanizam za svaki odobreni komentar. Spam i komentari koji \u010dekaju moderaciju se nikada ne \u0161alju."
+            ]
+        }
+    }
+}

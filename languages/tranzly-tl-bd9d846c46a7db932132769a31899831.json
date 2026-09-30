@@ -1,0 +1,157 @@
+{
+    "translation-revision-date": "2026-09-30T11:22:23+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "build\/editor.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "tl",
+                "plural-forms": "nplurals=2; plural=(n != 1 && n != 2 && n != 3 && (n%10 == 4 || n%10 == 6 || n%10 == 9));"
+            },
+            "Translations": [
+                "Mga Salin"
+            ],
+            "Save this post first, then translate it here.": [
+                "I-save muna ang post na ito, pagkatapos ay isalin ito rito."
+            ],
+            "Edit": [
+                "I-edit"
+            ],
+            "Side by side": [
+                "Magkatabi"
+            ],
+            "%s: translated.": [
+                "%s: isinalin."
+            ],
+            "Language name": [
+                "Pangalan ng wika"
+            ],
+            "Language code": [
+                "Code ng wika"
+            ],
+            "Name and code": [
+                "Pangalan at code"
+            ],
+            "Design": [
+                "Disenyo"
+            ],
+            "Show each language as": [
+                "Ipakita ang bawat wika bilang"
+            ],
+            "List": [
+                "Ilista"
+            ],
+            "Pills": [
+                "Mga Pill"
+            ],
+            "Buttons": [
+                "Mga Button"
+            ],
+            "Dropdown": [
+                "Dropdown"
+            ],
+            "Language codes": [
+                "Mga code ng wika"
+            ],
+            "Flags": [
+                "Mga Bandera"
+            ],
+            "Include the current language": [
+                "Isama ang kasalukuyang wika"
+            ],
+            "Hide languages this page is not translated into": [
+                "Itago ang mga wikang hindi nakasalin ang pahinang ito"
+            ],
+            "Stack vertically": [
+                "I-stack nang patayo"
+            ],
+            "Accessible label": [
+                "Madalas na label"
+            ],
+            "Text": [
+                "Teksto"
+            ],
+            "Background": [
+                "Background"
+            ],
+            "Current language text": [
+                "Kasalukuyang wika ng teksto"
+            ],
+            "Current language background": [
+                "Kasalukuyang background ng wika"
+            ],
+            "Switcher": [
+                "Tagapag-lipat"
+            ],
+            "Languages": [
+                "Mga Wika"
+            ],
+            "Machine translated": [
+                "Isinalin ng makina"
+            ],
+            "Add a second language under Tranzly in the admin menu, and the switcher appears here.": [
+                "Magdagdag ng pangalawang wika sa ilalim ng Tranzly sa admin menu, at lalabas dito ang switcher."
+            ],
+            "Off by default: a flag is a country, not a language.": [
+                "Naka-off bilang default: ang bandera ay bansa, hindi wika."
+            ],
+            "What screen readers announce, for example \u201cChoose a language\u201d.": [
+                "Ang inaanunsyo ng mga screen reader, halimbawa ay \u201cPumili ng wika\u201d."
+            ],
+            "Colours": [
+                "Mga Kulay"
+            ],
+            "Not translated": [
+                "Hindi pa naisasalin"
+            ],
+            "Original": [
+                "Orihinal"
+            ],
+            "Published": [
+                "Naka-publish"
+            ],
+            "Draft": [
+                "Borador"
+            ],
+            "Checked by a person, protected": [
+                "Sinuri ng isang tao, protektado"
+            ],
+            "Imported, protected": [
+                "Imported, protected"
+            ],
+            "Not translated yet (a copy)": [
+                "Hindi pa naisasalin (isang kopya)"
+            ],
+            "View": [
+                "Tingnan"
+            ],
+            "Unlock so it can be translated again": [
+                "I-unlock upang maisalin itong muli"
+            ],
+            "Protect": [
+                "Protektahan"
+            ],
+            "Publish the translations": [
+                "I-publish ang mga pagsasalin"
+            ],
+            "Translate into %d language": [
+                "Isalin sa %d (na) wika",
+                "Isalin sa %d (na) wika"
+            ],
+            "Show this block": [
+                "Ipakita ang bloke na ito"
+            ],
+            "In every language": [
+                "Sa bawat wika"
+            ],
+            "Only in the languages ticked": [
+                "Sa mga naka-tsek lamang na wika"
+            ],
+            "In every language except those ticked": [
+                "Sa bawat wika maliban sa mga may tsek"
+            ]
+        }
+    }
+}

@@ -1,0 +1,157 @@
+{
+    "translation-revision-date": "2026-09-30T11:22:23+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "build\/editor.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "uz_UZ",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Translations": [
+                "Tarjimalar"
+            ],
+            "Save this post first, then translate it here.": [
+                "Avval bu xabarni saqlang, keyin uni bu yerda tarjima qiling."
+            ],
+            "Edit": [
+                "Tahrirlash"
+            ],
+            "Side by side": [
+                "Yonma-yon"
+            ],
+            "%s: translated.": [
+                "%s: tarjima qilindi."
+            ],
+            "Language name": [
+                "Til nomi"
+            ],
+            "Language code": [
+                "Til kodi"
+            ],
+            "Name and code": [
+                "Nomi va kodi"
+            ],
+            "Design": [
+                "Dizayn"
+            ],
+            "Show each language as": [
+                "Har bir tilni quyidagicha ko'rsatish:"
+            ],
+            "List": [
+                "Ro'yxat"
+            ],
+            "Pills": [
+                "Tugmalar"
+            ],
+            "Buttons": [
+                "Tugmalar"
+            ],
+            "Dropdown": [
+                "Ochiladigan menyu"
+            ],
+            "Language codes": [
+                "Til kodlari"
+            ],
+            "Flags": [
+                "Bayroqchalar"
+            ],
+            "Include the current language": [
+                "Joriy tilni kiritish"
+            ],
+            "Hide languages this page is not translated into": [
+                "Ushbu sahifa tarjima qilinmagan tillarni yashirish"
+            ],
+            "Stack vertically": [
+                "Vertikal ravishda joylashtirish"
+            ],
+            "Accessible label": [
+                "Ochiq yorliq"
+            ],
+            "Text": [
+                "Matn"
+            ],
+            "Background": [
+                "Fon"
+            ],
+            "Current language text": [
+                "Joriy til matni"
+            ],
+            "Current language background": [
+                "Joriy til muhiti"
+            ],
+            "Switcher": [
+                "Almashtirgich"
+            ],
+            "Languages": [
+                "Tillar"
+            ],
+            "Machine translated": [
+                "Avtomatik tarjima qilingan"
+            ],
+            "Add a second language under Tranzly in the admin menu, and the switcher appears here.": [
+                "Boshqaruv menyusida Tranzly ostida ikkinchi tilni qo'shing va o'tkazgich shu yerda paydo bo'ladi."
+            ],
+            "Off by default: a flag is a country, not a language.": [
+                "Standart bo'yicha o'chirilgan: bayroq bu til emas, balki mamlakat."
+            ],
+            "What screen readers announce, for example \u201cChoose a language\u201d.": [
+                "Ekran o'quvchilari nima e'lon qilishi, masalan, \"Tilni tanlang\"."
+            ],
+            "Colours": [
+                "Rang\u043b\u0430\u0440"
+            ],
+            "Not translated": [
+                "Tarjima qilinmagan"
+            ],
+            "Original": [
+                "Asl nusxa"
+            ],
+            "Published": [
+                "Nashr qilingan"
+            ],
+            "Draft": [
+                "Qoralama"
+            ],
+            "Checked by a person, protected": [
+                "Odam tomonidan tekshirilgan, himoyalangan"
+            ],
+            "Imported, protected": [
+                "Import qilingan, himoyalangan"
+            ],
+            "Not translated yet (a copy)": [
+                "Hali tarjima qilinmagan (nusxasi)"
+            ],
+            "View": [
+                "Ko\u2018rish"
+            ],
+            "Unlock so it can be translated again": [
+                "Qaytadan tarjima qilinishi uchun qulfdan chiqaring"
+            ],
+            "Protect": [
+                "Himoyalash"
+            ],
+            "Publish the translations": [
+                "Tarjimalarni nashr qilish"
+            ],
+            "Translate into %d language": [
+                "%d ta tilga tarjima qilish",
+                "%d ta tilga tarjima qilish"
+            ],
+            "Show this block": [
+                "Ushbu blokni ko'rsatish"
+            ],
+            "In every language": [
+                "Har bir tilda"
+            ],
+            "Only in the languages ticked": [
+                "Faqat belgilangan tillarda"
+            ],
+            "In every language except those ticked": [
+                "Belgilanganlardan tashqari har bir tilda"
+            ]
+        }
+    }
+}

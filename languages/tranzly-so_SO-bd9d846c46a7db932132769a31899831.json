@@ -1,0 +1,157 @@
+{
+    "translation-revision-date": "2026-09-30T11:22:23+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "build\/editor.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "so_SO",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Translations": [
+                "Turjubaanada"
+            ],
+            "Save this post first, then translate it here.": [
+                "Markabkan horta kaydi, kadibna halkan ku turjun."
+            ],
+            "Edit": [
+                "Wax ka beddel"
+            ],
+            "Side by side": [
+                "Isbarbar dhig"
+            ],
+            "%s: translated.": [
+                "%s: la turjumay."
+            ],
+            "Language name": [
+                "Magaca luqadda"
+            ],
+            "Language code": [
+                "Aamadda luqadda"
+            ],
+            "Name and code": [
+                "Magaca iyo koodka"
+            ],
+            "Design": [
+                "Naqshadeyn"
+            ],
+            "Show each language as": [
+                "Mid kasta oo ka mid ah luqadaha u muuji sida"
+            ],
+            "List": [
+                "Liiska"
+            ],
+            "Pills": [
+                "Kiniiniyada"
+            ],
+            "Buttons": [
+                "Badhamada"
+            ],
+            "Dropdown": [
+                "Liiska hoos-u-dhaca"
+            ],
+            "Language codes": [
+                "Codes of the language"
+            ],
+            "Flags": [
+                "Calanmadaha"
+            ],
+            "Include the current language": [
+                "Ku dar luuqadda hadda jirta"
+            ],
+            "Hide languages this page is not translated into": [
+                "Qari luuqadaha aan boggan lagu tarjumin"
+            ],
+            "Stack vertically": [
+                "Ku dheji taagan"
+            ],
+            "Accessible label": [
+                "Calaamadda la heli karo"
+            ],
+            "Text": [
+                "Qoraal"
+            ],
+            "Background": [
+                "Asalka"
+            ],
+            "Current language text": [
+                "Luqadda hadda taagan"
+            ],
+            "Current language background": [
+                "Asalka luqadda ee hadda jira"
+            ],
+            "Switcher": [
+                "Beddelaha"
+            ],
+            "Languages": [
+                "Luqadaha"
+            ],
+            "Machine translated": [
+                "Turjumidda mashiinka"
+            ],
+            "Add a second language under Tranzly in the admin menu, and the switcher appears here.": [
+                "Ku dar luqad labaad hoos yimaada Tranzly oo ku taal menu-ga maamulka, beddelaha ayaana halkan ka muuqan doona."
+            ],
+            "Off by default: a flag is a country, not a language.": [
+                "Way ku xiran yahay asal ahaan: calanka waa waddan, ee ma aha luqad."
+            ],
+            "What screen readers announce, for example \u201cChoose a language\u201d.": [
+                "Waxa ay akhristayaasha shaashaduhu ku dhawaaqaan, tusaale ahaan \u201cDooro luqad\u201d."
+            ],
+            "Colours": [
+                "Midabada"
+            ],
+            "Not translated": [
+                "A aan turjumin"
+            ],
+            "Original": [
+                "Asalka"
+            ],
+            "Published": [
+                "La daabacay"
+            ],
+            "Draft": [
+                "Qabyo"
+            ],
+            "Checked by a person, protected": [
+                "Qof ayaa hubiyay, waa la ilaaliyay"
+            ],
+            "Imported, protected": [
+                "La soo dejiyay, waa la ilaalinayaa"
+            ],
+            "Not translated yet (a copy)": [
+                "Weli lama turjumin (koobiy)"
+            ],
+            "View": [
+                "Eeg"
+            ],
+            "Unlock so it can be translated again": [
+                "Fur si loogu turjumi karo mar kale"
+            ],
+            "Protect": [
+                "Ilaali"
+            ],
+            "Publish the translations": [
+                "Daabac turjumaadaha"
+            ],
+            "Translate into %d language": [
+                "U tur %d luqad",
+                "U turjumin %d luqadood"
+            ],
+            "Show this block": [
+                "Muuji balooggan"
+            ],
+            "In every language": [
+                "Luqad kasta"
+            ],
+            "Only in the languages ticked": [
+                "Kaliya luuqadaha la calaamadiyay"
+            ],
+            "In every language except those ticked": [
+                "Dhammaan luqadaha marka laga reebo kuwa la saxaaqay"
+            ]
+        }
+    }
+}

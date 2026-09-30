@@ -1,0 +1,1524 @@
+{
+    "translation-revision-date": "2026-09-30T11:22:23+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "build\/settings.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "ms_MY",
+                "plural-forms": "nplurals=1; plural=0;"
+            },
+            "Translate in the background": [
+                "Terjemah di latar belakang"
+            ],
+            "Custom fields": [
+                "Medan tersuai"
+            ],
+            "Bulk translate the whole site": [
+                "Terjemah pukal seluruh tapak"
+            ],
+            "Review and approval": [
+                "Semakan dan kelulusan"
+            ],
+            "Switch from WPML, Polylang or TranslatePress": [
+                "Beralih daripada WPML, Polylang atau TranslatePress"
+            ],
+            "Floating switcher": [
+                "Penukar terapung"
+            ],
+            "AI quality check": [
+                "Pemeriksaan kualiti AI"
+            ],
+            "Workflow": [
+                "Aliran kerja"
+            ],
+            "Next": [
+                "Seterusnya"
+            ],
+            "Remove": [
+                "Buang"
+            ],
+            "Open": [
+                "Buka"
+            ],
+            "Model": [
+                "Model"
+            ],
+            "About": [
+                "Mengenai"
+            ],
+            "Done": [
+                "Selesai"
+            ],
+            "Edit": [
+                "Sunting"
+            ],
+            "Side by side": [
+                "Sebelah menyebelah"
+            ],
+            "Translate": [
+                "Terjemah"
+            ],
+            "Actions": [
+                "Tindakan"
+            ],
+            "Cancelled": [
+                "Dibatalkan"
+            ],
+            "Details": [
+                "Butiran"
+            ],
+            "Disconnect": [
+                "Putuskan sambungan"
+            ],
+            "Expired": [
+                "Tamat tempoh"
+            ],
+            "Free": [
+                "Percuma"
+            ],
+            "Message": [
+                "Mesej"
+            ],
+            "No": [
+                "Tidak"
+            ],
+            "Other": [
+                "Lain-lain"
+            ],
+            "Sites": [
+                "Laman web"
+            ],
+            "State": [
+                "Negeri"
+            ],
+            "Type": [
+                "Jenis"
+            ],
+            "Upgrade": [
+                "Naik taraf"
+            ],
+            "Comments and reviews": [
+                "Komen dan ulasan"
+            ],
+            "Currency": [
+                "Mata wang"
+            ],
+            "Theme and plugin text": [
+                "Teks tema dan palam masuk"
+            ],
+            "Subdomains and separate domains per language are part of Tranzly Pro.": [
+                "Subdomain dan domain berasingan bagi setiap bahasa adalah sebahagian daripada Tranzly Pro."
+            ],
+            "Language name": [
+                "Nama bahasa"
+            ],
+            "Language code": [
+                "Kod bahasa"
+            ],
+            "Name and code": [
+                "Nama dan kod"
+            ],
+            "Show each language as": [
+                "Tunjukkan setiap bahasa sebagai"
+            ],
+            "Show flags (a flag is a country, not a language)": [
+                "Tunjukkan bendera (bendera adalah negara, bukan bahasa)"
+            ],
+            "Show hidden suggestions on the Overview again": [
+                "Tunjukkan semula cadangan tersembunyi pada Gambaran Keseluruhan"
+            ],
+            "All": [
+                "Semua"
+            ],
+            "%d selected": [
+                "%d dipilih"
+            ],
+            "Nothing matches.": [
+                "Tiada sepadan."
+            ],
+            "Select all on this page": [
+                "Pilih semua pada halaman ini"
+            ],
+            "Select": [
+                "Pilih"
+            ],
+            "Pages": [
+                "Halaman"
+            ],
+            "Previous": [
+                "Sebelumnya"
+            ],
+            "Page %1$d of %2$d": [
+                "Halaman %1$d daripada %2$d"
+            ],
+            "Set up %s in a few minutes": [
+                "Sediakan %s dalam masa beberapa minit"
+            ],
+            "Start setup": [
+                "Mula persediaan"
+            ],
+            "This site": [
+                "Tapak ini"
+            ],
+            "Edition": [
+                "Edisi"
+            ],
+            "Sites on this licence": [
+                "Tapak pada lesen ini"
+            ],
+            "Version": [
+                "Versi"
+            ],
+            "This looks like a staging or local copy, so it does not use up a site on your licence.": [
+                "Ini kelihatan seperti salinan pementasan atau tempatan, jadi ia tidak menggunakan tapak pada lesen anda."
+            ],
+            "See what Pro adds": [
+                "Lihat penambahan ciri Pro"
+            ],
+            "Go to": [
+                "Pergi ke"
+            ],
+            "Personal": [
+                "Peribadi"
+            ],
+            "Business": [
+                "Perniagaan"
+            ],
+            "Agency": [
+                "Agensi"
+            ],
+            "Any number of sites": [
+                "Sebarang bilangan tapak"
+            ],
+            "Unlimited sites": [
+                "Tapak web tanpa had"
+            ],
+            "%d site": [
+                "%d tapak"
+            ],
+            "Pro": [
+                "Pro"
+            ],
+            "%s trial": [
+                "percubaan %s"
+            ],
+            "Your trial has started. Reload the page to see every Pro feature.": [
+                "Percubaan anda telah bermula. Muat semula halaman untuk melihat setiap ciri Pro."
+            ],
+            "The trial could not be started.": [
+                "Percubaan tersebut tidak dapat dimulakan."
+            ],
+            "Feature": [
+                "Ciri"
+            ],
+            "Included": [
+                "Termasuk"
+            ],
+            "Not included": [
+                "Tidak disertakan"
+            ],
+            "Your licence": [
+                "Lesen anda"
+            ],
+            "%1$d of %2$d in use": [
+                "%1$d daripada %2$d sedang digunakan"
+            ],
+            "Renews": [
+                "Diperbaharui"
+            ],
+            "Staging, test and localhost copies of a site are free and never count toward your site limit.": [
+                "Salinan pementasan, ujian dan localhost untuk sesebuah tapak adalah percuma dan tidak pernah diambil kira dalam had tapak anda."
+            ],
+            "Your plan includes priority support.": [
+                "Pelan anda termasuk sokongan keutamaan."
+            ],
+            "Manage your licence and billing": [
+                "Urus lesen dan pengebilan anda"
+            ],
+            "Get more with Pro": [
+                "Dapatkan lebih banyak dengan Pro"
+            ],
+            "Start a free %d-day trial, no card needed": [
+                "Mulakan percubaan percuma %d hari, tiada kad diperlukan"
+            ],
+            "See plans and prices": [
+                "Lihat pelan dan harga"
+            ],
+            "Use Tranzly and Page Builder Sandwich together? The bundle includes both Pro plugins for less.": [
+                "Gunakan Tranzly dan Page Builder Sandwich bersama-sama? Pakej ini merangkumi kedua-dua plugin Pro dengan harga yang lebih rendah."
+            ],
+            "Your licence has expired. Renew it to keep getting updates and Pro features.": [
+                "Lesen anda telah tamat tempoh. Perbaharuinya untuk terus mendapatkan kemas kini dan ciri Pro."
+            ],
+            "Renew now": [
+                "Perbaharui sekarang"
+            ],
+            "Compare the plans": [
+                "Bandingkan pelan"
+            ],
+            "Search features": [
+                "Cari ciri"
+            ],
+            "Area": [
+                "Kawasan"
+            ],
+            "Included in": [
+                "Termasuk dalam"
+            ],
+            "No feature matches.": [
+                "Tiada ciri yang sepadan."
+            ],
+            "Features by plan": [
+                "Ciri mengikut pelan"
+            ],
+            "Hide": [
+                "Sembunyi"
+            ],
+            "Activate it on the Plugins screen": [
+                "Aktifkannya pada skrin Palam Masuk"
+            ],
+            "Install it": [
+                "Pasang ia"
+            ],
+            "Overview": [
+                "Gambaran Keseluruhan"
+            ],
+            "Setup": [
+                "Persiapan"
+            ],
+            "Plans and licence": [
+                "Pelan dan lesen"
+            ],
+            "Add-ons": [
+                "Tambahan"
+            ],
+            "Get help": [
+                "Dapatkan bantuan"
+            ],
+            "Feedback": [
+                "Maklum balas"
+            ],
+            "Your choice could not be saved.": [
+                "Pilihan anda tidak dapat disimpan."
+            ],
+            "The setup state could not be saved.": [
+                "Keadaan persediaan tidak dapat disimpan."
+            ],
+            "Match my computer": [
+                "Padankan dengan komputer saya"
+            ],
+            "Light": [
+                "Cerah"
+            ],
+            "Dark": [
+                "Gelap"
+            ],
+            "Colour scheme": [
+                "Skema warna"
+            ],
+            "Help": [
+                "Bantuan"
+            ],
+            "Guide to this screen": [
+                "Panduan ke skrin ini"
+            ],
+            "Take the tour": [
+                "Ikuti jelajah"
+            ],
+            "Get help or report a bug": [
+                "Dapatkan bantuan atau laporkan pepijat"
+            ],
+            "Plugin screens": [
+                "Skrin palam"
+            ],
+            "That could not be saved.": [
+                "Itu tidak dapat disimpan."
+            ],
+            "Before you contact support": [
+                "Sebelum anda menghubungi sokongan"
+            ],
+            "Your request is sent from this site to %s, who make this plugin. We send:": [
+                "Permintaan anda dihantar dari tapak ini kepada %s, yang membina palam ini. Kami menghantar:"
+            ],
+            "your e-mail address and name, so we can reply;": [
+                "alamat e-mel dan nama anda, supaya kami boleh membalas;"
+            ],
+            "the subject and message you write;": [
+                "subjek dan mesej yang anda tulis;"
+            ],
+            "your licence ID, so paying customers get priority;": [
+                "ID lesen anda, supaya pelanggan yang membayar mendapat keutamaan;"
+            ],
+            "only if you tick it: site details (WordPress and PHP versions, theme, plugins, an excerpt of the error log with passwords and e-mail addresses removed), which you can read before sending;": [
+                "hanya jika anda menandakannya: butiran tapak (versi WordPress dan PHP, tema, palam masuk, petikan log ralat dengan kata laluan dan alamat e-mel dialih keluar), yang boleh anda baca sebelum menghantar;"
+            ],
+            "only if you add them: logins for your site, stored encrypted and deleted 30 days after your request is closed.": [
+                "hanya jika anda menambahkannya: log masuk untuk tapak anda, disimpan secara disulitkan dan dipadamkan 30 hari selepas permintaan anda ditutup."
+            ],
+            "Privacy policy": [
+                "Dasar privasi"
+            ],
+            "I agree, continue": [
+                "Saya bersetuju, teruskan"
+            ],
+            "The connection could not be checked.": [
+                "Sambungan tidak dapat disemak."
+            ],
+            "That did not work. Try again.": [
+                "Itu tidak berjaya. Cuba lagi."
+            ],
+            "Zinn Digital\u00ae support disconnected this site.": [
+                "Sokongan Zinn Digital\u00ae telah memutuskan sambungan tapak ini."
+            ],
+            "Zinn Digital\u00ae support no longer recognises this site.": [
+                "Sokongan Zinn Digital\u00ae tidak lagi mengenali tapak ini."
+            ],
+            "You disconnected this site.": [
+                "Anda telah memutuskan sambungan tapak web ini."
+            ],
+            "Connect this site to support": [
+                "Sambungkan tapak ini ke sokongan"
+            ],
+            "Connected. Replies go to %s.": [
+                "Disambungkan. Balasan dihantar kepada %s."
+            ],
+            "Not connected. You can still send a request with your e-mail address below; connecting saves typing it each time.": [
+                "Tidak disambungkan. Anda masih boleh menghantar permintaan dengan alamat e-mel anda di bawah; menyambung menjimatkan masa daripada menaipnya setiap kali."
+            ],
+            "E-mail address": [
+                "Alamat e-mel"
+            ],
+            "Your name (optional)": [
+                "Nama anda (pilihan)"
+            ],
+            "I agree to connect this site to Zinn Digital\u00ae support. It sends this site\u2019s address, WordPress and PHP versions and the plugin version, and can be disconnected at any time from here or by Zinn Digital\u00ae.": [
+                "Saya bersetuju untuk menyambungkan tapak ini kepada sokongan Zinn Digital\u00ae. Ia menghantar alamat tapak ini, versi WordPress dan PHP serta versi palam, dan boleh diputuskan sambungannya pada bila-bila masa dari sini atau oleh Zinn Digital\u00ae."
+            ],
+            "Connect": [
+                "Sambung"
+            ],
+            "I need help": [
+                "Saya perlukan bantuan"
+            ],
+            "Report a bug": [
+                "Laporkan pepijat"
+            ],
+            "Send feedback": [
+                "Hantar maklum balas"
+            ],
+            "Request a feature": [
+                "Mohon ciri"
+            ],
+            "The site details could not be read.": [
+                "Butiran tapak tidak dapat dibaca."
+            ],
+            "Your request could not be sent. Try again in a few minutes.": [
+                "Permintaan anda tidak dapat dihantar. Cuba lagi dalam beberapa minit."
+            ],
+            "WordPress admin": [
+                "Pentadbir WordPress"
+            ],
+            "File manager": [
+                "Pengurus fail"
+            ],
+            "cPanel": [
+                "cPanel"
+            ],
+            "FTP \/ SFTP": [
+                "FTP \/ SFTP"
+            ],
+            "Feedback and feature requests": [
+                "Maklum balas dan permintaan ciri"
+            ],
+            "Sent. Your reference is %s, and our reply will come by e-mail.": [
+                "Hantar. Rujukan anda ialah %s, dan jawapan kami akan dihantar melalui e-mel."
+            ],
+            "What is it about?": [
+                "Apakah tentangnya?"
+            ],
+            "Reply to (e-mail)": [
+                "Balas kepada (e-mel)"
+            ],
+            "Subject": [
+                "Subjek"
+            ],
+            "What did you do, what did you expect, and what happened instead?": [
+                "Apakah yang anda lakukan, apakah yang anda jangkakan, dan apakah yang berlaku sebaliknya?"
+            ],
+            "Include site details (versions, theme, plugins, error log excerpt)": [
+                "Sertakan butiran tapak (versi, tema, plugin, petikan log ralat)"
+            ],
+            "See exactly what is sent": [
+                "Lihat dengan tepat apa yang dihantar"
+            ],
+            "Loading\u2026": [
+                "Memuatkan\u2026"
+            ],
+            "Logins for support (optional, stored encrypted)": [
+                "Log masuk untuk sokongan (pilihan, disimpan secara disulitkan)"
+            ],
+            "A login is only sent with its password. Leave a row out rather than half-filled.": [
+                "Log masuk hanya dihantar dengan kata laluanya. Biarkan satu baris kosong daripada separuh terisi."
+            ],
+            "Login address": [
+                "Alamat log masuk"
+            ],
+            "Username": [
+                "Nama Pengguna"
+            ],
+            "Password": [
+                "Kata laluan"
+            ],
+            "Add a login": [
+                "Tambah log masuk"
+            ],
+            "Create a temporary support login": [
+                "Cipta log masuk sokongan sementara"
+            ],
+            "A separate user for our support team, without access to users, plugins installation or code editing. It is deleted automatically when it expires, or whenever you revoke it below.": [
+                "Pengguna berasingan untuk pasukan sokongan kami, tanpa akses kepada pengguna, pemasangan palam indera atau penyuntingan kod. Ia dipadamkan secara automatik apabila ia tamat tempoh, atau apabila anda membatalkannya di bawah."
+            ],
+            "Yes, for %d day": [
+                "Ya, untuk %d hari"
+            ],
+            "Send": [
+                "Hantar"
+            ],
+            "The list could not be loaded.": [
+                "Senarai tidak dapat dimuatkan."
+            ],
+            "That login could not be removed.": [
+                "Log masuk itu tidak dapat dialih keluar."
+            ],
+            "Temporary support logins": [
+                "Log masuk sokongan sementara"
+            ],
+            "None. Support can only log in to this site if you create a login here.": [
+                "Tiada. Sokongan hanya boleh log masuk ke tapak ini jika anda membuat log masuk di sini."
+            ],
+            "expired, being removed": [
+                "tamat tempoh, sedang dibuang"
+            ],
+            "expires %s": [
+                "tamat tempoh %s"
+            ],
+            "Revoke now": [
+                "Batalkan sekarang"
+            ],
+            "Step %1$d of %2$d": [
+                "Langkah %1$d daripada %2$d"
+            ],
+            "Close the tour": [
+                "Tutup lawatan"
+            ],
+            "Back": [
+                "Kembali"
+            ],
+            "Everything in one place": [
+                "Semuanya di satu tempat"
+            ],
+            "These tabs lead to every screen of the plugin: setup, settings, your licence, help and more.": [
+                "Tab ini membawa ke setiap skrin palam masuk: persediaan, tetapan, lesen anda, bantuan dan banyak lagi."
+            ],
+            "Help on every screen": [
+                "Bantuan pada setiap skrin"
+            ],
+            "Open this menu for the guide to the screen you are on, this tour, or to ask us for help.": [
+                "Buka menu ini untuk panduan skrin yang anda sedang lihat, jelajah ini, atau untuk meminta bantuan daripada kami."
+            ],
+            "Light or dark": [
+                "Cerah atau gelap"
+            ],
+            "Choose light, dark, or the same as your computer. Your choice is remembered for you only.": [
+                "Pilih cerah, gelap, atau sama seperti komputer anda. Pilihan anda diingati untuk anda sahaja."
+            ],
+            "Welcome": [
+                "Selamat datang"
+            ],
+            "This short tour shows where things are. You can leave it at any time with Escape.": [
+                "Lawatan singkat ini menunjukkan kedudukan setiap perkara. Anda boleh meninggalkannya pada bila-bila masa dengan menekan Escape."
+            ],
+            "Your site at a glance": [
+                "Tapak anda sekilas pandang"
+            ],
+            "Setup progress and your plan are shown here, with the next thing worth doing.": [
+                "Kemajuan persediaan dan pelan anda ditunjukkan di sini, berserta langkah seterusnya yang wajar dilakukan."
+            ],
+            "Your plan, how many sites it covers, and whether this copy of the site counts toward that limit.": [
+                "Pelan anda, bilangan tapak yang dilindunginya, dan sama ada salinan tapak ini dikira dalam had tersebut."
+            ],
+            "Try Pro or upgrade": [
+                "Cuba Pro atau taraf naik"
+            ],
+            "Start a free trial without a card, upgrade, or renew, all from here.": [
+                "Mulakan percubaan percuma tanpa kad, naik taraf atau perbaharui, semuanya dari sini."
+            ],
+            "Every feature and the plan that includes it. Search for a feature or show one area at a time.": [
+                "Setiap ciri dan pelan yang menyertakannya. Cari ciri atau paparkan satu bahagian pada satu masa."
+            ],
+            "More from Zinn Digital\u00ae": [
+                "Lebih lagi daripada Zinn Digital\u00ae"
+            ],
+            "Plugins that work with this one, and services from the same team. Cards you hid on other screens can be shown again here.": [
+                "Plugin yang berfungsi dengan yang ini, dan perkhidmatan daripada pasukan yang sama. Kad yang anda sembunyikan pada skrin lain boleh ditunjukkan semula di sini."
+            ],
+            "Connect for faster help": [
+                "Sambung untuk bantuan yang lebih pantas"
+            ],
+            "Connecting is optional. It lets you send requests without typing your e-mail each time, and you can disconnect whenever you like.": [
+                "Menyambung adalah pilihan. Ia membolehkan anda menghantar permintaan tanpa memasukkan e-mel anda setiap kali, dan anda boleh memutuskan sambungan pada bila-bila masa anda suka."
+            ],
+            "Ask for help or report a bug": [
+                "Minta bantuan atau laporkan pepijat"
+            ],
+            "Describe what happened. You choose whether to attach site information, and you can see exactly what it contains first.": [
+                "Terangkan perkara yang berlaku. Anda boleh memilih sama ada mahu melampirkan maklumat tapak, dan anda boleh melihat kandungannya terlebih dahulu."
+            ],
+            "Temporary support access": [
+                "Akses sokongan sementara"
+            ],
+            "If support needs to look inside your site, create a temporary login here. It deletes itself when it expires, and you can remove it at any time.": [
+                "Jika pihak sokongan perlu melihat ke dalam tapak web anda, buat log masuk sementara di sini. Ia akan dipadamkan sendiri apabila tamat tempoh, dan anda boleh mengalih keluarnya pada bila-bila masa."
+            ],
+            "Tell us what to build": [
+                "Beritahu kami apa yang perlu dibina"
+            ],
+            "Send an idea, a feature request or any feedback. It goes straight to the team.": [
+                "Hantarkan idea, permintaan ciri atau sebarang maklum balas. Ia pergi terus kepada pasukan."
+            ],
+            "This takes a few minutes and sets up %s so it works on this site straight away. You can change everything later.": [
+                "Ini mengambil masa beberapa minit dan menyediakan %s supaya ia berfungsi pada tapak ini serta-merta. Anda boleh mengubah segala-galanya kemudian."
+            ],
+            "You are ready. If anything does not work as expected, we are one click away.": [
+                "Anda sudah bersedia. Jika ada apa-apa yang tidak berfungsi seperti yang dijangkakan, kami hanya tinggal satu klik sahaja lagi."
+            ],
+            "Step %1$d of %2$d: %3$s": [
+                "Langkah %1$d daripada %2$d: %3$s"
+            ],
+            "Finish": [
+                "Selesai"
+            ],
+            "Skip setup": [
+                "Langkau persediaan"
+            ],
+            "Built by Neil Lock, CEO of Zinn Digital\u00ae Ltd": [
+                "Dibina oleh Neil Lock, Ketua Pegawai Eksekutif Zinn Digital\u00ae Ltd"
+            ],
+            "Version %s": [
+                "Versi %s"
+            ],
+            "Tranzly website": [
+                "Laman web Tranzly"
+            ],
+            "Zinn Digital\u00ae website": [
+                "laman web Zinn Digital\u00ae"
+            ],
+            "Settings saved.": [
+                "Tetapan disimpan."
+            ],
+            "See the Pro plans and pricing": [
+                "Lihat pelan dan harga Pro"
+            ],
+            "Languages": [
+                "Bahasa"
+            ],
+            "The first language is the one your content is written in. Visitors switch with the language switcher block.": [
+                "Bahasa pertama ialah bahasa yang digunakan untuk kandungan anda. Pengunjung boleh bertukar menggunakan blok penukar bahasa."
+            ],
+            "(default)": [
+                "(lalai)"
+            ],
+            "Find a language": [
+                "Cari bahasa"
+            ],
+            "Type its name in your language or in its own, then choose it. The code and name below fill in by themselves.": [
+                "Taip namanya dalam bahasa anda atau dalam bahasa asalnya, kemudian pilihnya. Kod dan nama di bawah diisi secara sendiri."
+            ],
+            "Locale code": [
+                "Kod lokapos"
+            ],
+            "For example fr_FR": [
+                "Contohnya fr_FR"
+            ],
+            "Name (optional)": [
+                "Nama (pilihan)"
+            ],
+            "For example Fran\u00e7ais": [
+                "Contohnya Fran\u00e7ais"
+            ],
+            "Add language": [
+                "Tambah bahasa"
+            ],
+            "Front-end output": [
+                "Keluaran bahagian hadapan"
+            ],
+            "Class name prefix": [
+                "Prefiks nama kelas"
+            ],
+            "Every class name the plugin prints on your pages starts with this prefix, so the pages do not reveal which plugin built them. 1 to 8 lowercase letters or digits, starting with a letter.": [
+                "Setiap nama kelas yang dicetak oleh palam masuk pada halaman anda bermula dengan awalan ini, supaya halaman tidak mendedahkan palam masuk yang membina halaman tersebut. 1 hingga 8 huruf kecil atau digit, bermula dengan huruf."
+            ],
+            "Beta updates": [
+                "Kemas kini beta"
+            ],
+            "This site receives beta versions as updates.": [
+                "Tapak ini menerima versi beta sebagai kemas kini."
+            ],
+            "This site receives stable versions only.": [
+                "Laman web ini hanya menerima versi stabil."
+            ],
+            "Change this on the Account page": [
+                "Tukar ini pada halaman Akaun"
+            ],
+            "Beta versions are offered to licensed Pro installations that are connected to their account. Once connected, you can join from the Account page.": [
+                "Versi beta ditawarkan kepada pemasangan Pro berlesen yang disambungkan ke akaun mereka. Setelah disambungkan, anda boleh menyertai dari halaman Akaun."
+            ],
+            "Save settings": [
+                "Simpan tetapan"
+            ],
+            "First engine that is set up": [
+                "Enjin pertama yang disediakan"
+            ],
+            "Key saved. It is stored encrypted and never shown again.": [
+                "Kunci disimpan. Ia disimpan secara disulitkan dan tidak akan ditunjukkan lagi."
+            ],
+            "Engine settings saved.": [
+                "Tetapan enjin berjaya disimpan."
+            ],
+            "Glossary saved.": [
+                "Glosari disimpan."
+            ],
+            "Your keys": [
+                "Kunci anda"
+            ],
+            "Tranzly calls the translation services with your own account. Keys are stored encrypted in your database and are only ever sent to the service they belong to. AI model keys are set in the AI settings.": [
+                "Tranzly memanggil perkhidmatan terjemahan menggunakan akaun anda sendiri. Kunci disimpan secara disulitkan dalam pangkalan data anda dan hanya dihantar kepada perkhidmatan yang berkenaan sahaja. Kunci model AI ditetapkan dalam tetapan AI."
+            ],
+            "%s API key": [
+                "Kunci API %s"
+            ],
+            "Saved: %s. Enter a new key to replace it, or save an empty field to remove it.": [
+                "Disimpan: %s. Masukkan kekunci baharu untuk menggantikannya, atau simpan medan kosong untuk mengeluarkannya."
+            ],
+            "No key saved.": [
+                "Tiada kekunci disimpan."
+            ],
+            "Azure region (leave empty for a global resource)": [
+                "Wilayah Azure (biarkan kosong untuk sumber global)"
+            ],
+            "Save key": [
+                "Simpan kunci"
+            ],
+            "Check my DeepL usage": [
+                "Semak penggunaan DeepL saya"
+            ],
+            "%1$s of %2$s characters used this billing period.": [
+                "%1$s daripada %2$s aksara digunakan untuk tempoh pengebilan ini."
+            ],
+            "Which engine translates": [
+                "Enjin manakah yang menterjemah"
+            ],
+            "No engine is set up yet. Save a key above (or set up an AI model) to start translating.": [
+                "Tiada enjin yang disediakan lagi. Simpan kekunci di atas (atau sediakan model AI) untuk mula menterjemah."
+            ],
+            "Default engine": [
+                "Enjin lalai"
+            ],
+            "A different engine per language, automatic fallback and monthly spending caps are Tranzly Pro features.": [
+                "Enjin yang berbeza bagi setiap bahasa, sandaran automatik dan had perbelanjaan bulanan ialah ciri Tranzly Pro."
+            ],
+            "Engine for %s": [
+                "Enjin untuk %s"
+            ],
+            "The default engine": [
+                "Enjin lalai"
+            ],
+            "If an engine fails or reaches a limit, try these next, in this order": [
+                "Jika enjin gagal atau mencapai had, cuba langkah berikut mengikut tertib ini"
+            ],
+            "Monthly spending caps": [
+                "Had \u062a\u062e\u0635\u064a\u0635 perbelanjaan bulanan"
+            ],
+            "When an engine reaches its cap, nothing more is sent to it until next month and the failed-translation report says why. Leave empty for no cap.": [
+                "Apabila enjin mencapai hadnya, tiada lagi yang dihantar kepadanya sehingga bulan depan dan laporan terjemahan yang gagal menyatakan sebabnya. Biarkan kosong jika tiada had."
+            ],
+            "%1$s (spent this month: $%2$s)": [
+                "%1$s (telah dibelanjakan bulan ini: $%2$s)"
+            ],
+            "Save caps": [
+                "Simpan had"
+            ],
+            "Glossary and words never translated": [
+                "Glosari dan perkataan yang tidak pernah diterjemahkan"
+            ],
+            "Never translate these words (one per line)": [
+                "Jangan sekali-kali terjemahkan perkataan ini"
+            ],
+            "Brand and product names stay exactly as they are, with every engine.": [
+                "Nama jenama dan produk kekal seperti sediakala, dengan setiap enjin."
+            ],
+            "Preferred translations and tone per language are Tranzly Pro features.": [
+                "Terjemahan pilihan dan nada mengikut bahasa ialah ciri Tranzly Pro."
+            ],
+            "Preferred translations (one per line: term = translation)": [
+                "Terjemahan pilihan (satu setiap baris: terma = terjemahan)"
+            ],
+            "Formality": [
+                "Kekomiran"
+            ],
+            "Default": [
+                "Lalai"
+            ],
+            "Formal": [
+                "Rasmi"
+            ],
+            "Informal": [
+                "Tidak Rasmi"
+            ],
+            "Style instructions (audience, brand voice)": [
+                "Arahan gaya (kandungan, nada jenama)"
+            ],
+            "Save glossary": [
+                "Simpan glosari"
+            ],
+            "Settings": [
+                "Tetapan"
+            ],
+            "Translation engine": [
+                "Enjin terjemahan"
+            ],
+            "What Tranzly translates on this site": [
+                "Perkara yang diterjemahkan oleh Tranzly pada tapak web ini"
+            ],
+            "found, translated with your content": [
+                "ditemui, diterjemahkan dengan kandungan anda"
+            ],
+            "not on this site": [
+                "bukan di tapak ini"
+            ],
+            "With Tranzly Pro: Elementor, Bricks, Divi, Beaver Builder, Oxygen and WPBakery pages; everything in WooCommerce, with prices in the visitor\u2019s currency; the SEO fields of Yoast SEO, Rank Math, SEOPress and All in One SEO; ACF, Meta Box and Pods fields; forms and their e-mails; your theme\u2019s and plugins\u2019 own text; and comments and reviews.": [
+                "Dengan Tranzly Pro: halaman Elementor, Bricks, Divi, Beaver Builder, Oxygen dan WPBakery; segala-galanya dalam WooCommerce, dengan harga dalam mata wang pelawat; medan SEO Yoast SEO, Rank Math, SEOPress dan All in One SEO; medan ACF, Meta Box dan Pods; borang dan e-melnya; teks tema dan palam anda sendiri; serta ulasan dan penilaian."
+            ],
+            "Shop text and e-mails": [
+                "Teks dan e-mel kedai"
+            ],
+            "E-mail subjects and headings, payment and shipping method names, and the checkout notices. Each order\u2019s e-mails go out in the language it was placed in.": [
+                "Subjek dan tajuk e-mel, nama kaedah pembayaran dan penghantaran, serta notis pembayaran keluar. E-mel setiap pesanan dihantar dalam bahasa tempat ia dibuat."
+            ],
+            "Forms and their e-mails": [
+                "Borang dan e-melnya"
+            ],
+            "Every form keeps one list of entries; its labels, buttons, messages and e-mails appear in the visitor\u2019s language.": [
+                "Setiap borang menyimpan satu senarai entri; label, butang, mesej, dan e-melnya dipaparkan dalam bahasa pelawat."
+            ],
+            "Saved.": [
+                "Disimpan."
+            ],
+            "No ACF, Meta Box or Pods fields are defined yet.": [
+                "Tiada medan ACF, Meta Box atau Pods yang ditakrifkan lagi."
+            ],
+            "Field": [
+                "Medan"
+            ],
+            "Where": [
+                "Di mana"
+            ],
+            "In a translation": [
+                "Dalam terjemahan"
+            ],
+            "What happens to %s in a translation": [
+                "Apakah yang berlaku kepada %s dalam terjemahan"
+            ],
+            "Translate it": [
+                "Terjemahkannya"
+            ],
+            "Copy it as it is": [
+                "Salin seperti sedemikian"
+            ],
+            "Leave it empty": [
+                "Biarkan kosong"
+            ],
+            "The shop\u2019s currency": [
+                "Mata wang kedai"
+            ],
+            "Currencies": [
+                "Mata wang"
+            ],
+            "Show prices in other currencies (the shop\u2019s own is %s)": [
+                "Tunjukkan harga dalam mata wang lain (mata wang asal kedai ialah %s)"
+            ],
+            "Exchange rates": [
+                "Kadar pertukaran"
+            ],
+            "Rates last updated %s.": [
+                "Kadar dikemas kini terakhir pada %s."
+            ],
+            "Rates have not been fetched yet.": [
+                "Kadar belum diambil lagi."
+            ],
+            "Update the rates now": [
+                "Kemas kini kadar sekarang"
+            ],
+            "New currency": [
+                "Mata wang baharu"
+            ],
+            "Choose\u2026": [
+                "Pilih\u2026"
+            ],
+            "Rate (per 1 %s)": [
+                "Kadar (setiap 1 %s)"
+            ],
+            "Typing a rate keeps it: the daily update will not change it.": [
+                "Menaip kadar mengekalkannya: kemas kini harian tidak akan mengubahnya."
+            ],
+            "Rounding": [
+                "Pembundaran"
+            ],
+            "None": [
+                "Tiada"
+            ],
+            "Round up": [
+                "Bundarkan"
+            ],
+            "Round to the nearest": [
+                "Bundarkan kepada yang terdekat"
+            ],
+            "Round down": [
+                "Bundar ke bawah"
+            ],
+            "Round to (for example 1, 0.05 or 10)": [
+                "Bundar kepada (contohnya 1, 0.05 atau 10)"
+            ],
+            "Prices end in (for example 0.99)": [
+                "Harga berakhir dengan (contohnya 0.99)"
+            ],
+            "Add a currency": [
+                "Tambah mata wang"
+            ],
+            "Which visitors see which currency": [
+                "Pelawat yang manakah melihat mata wang yang mana"
+            ],
+            "By country: two-letter country code (for example CH)": [
+                "Mengikut negara: kod negara dua huruf (contohnya CH)"
+            ],
+            "Visitors from %s": [
+                "Pelawat dari %s"
+            ],
+            "Let visitors choose (shortcode [tranzly_currency_switcher])": [
+                "Biar pelawat memilih (shortcode [tranzly_currency_switcher])"
+            ],
+            "Prices now depend on a cookie or on the visitor\u2019s country: make sure your page cache varies by the \"tranzly_currency\" cookie, or excludes shop pages.": [
+                "Harga kini bergantung pada kuki atau negara pelawat: pastikan cache halaman anda berbeza mengikut kuki \"tranzly_currency\", atau mengecualikan halaman kedai."
+            ],
+            "Save currencies": [
+                "Simpan mata wang"
+            ],
+            "The words your theme and plugins print themselves (buttons, labels). Read a theme or plugin once, then translate its text here; your translation wins over the plugin\u2019s own.": [
+                "Perkataan yang dicetak oleh tema dan plugin anda sendiri (butang, label). Baca tema atau plugin sekali, kemudian terjemahkan teksnya di sini; terjemahan anda mengatasi terjemahan plugin itu sendiri."
+            ],
+            "%d texts": [
+                "%d teks"
+            ],
+            "not read yet": [
+                "belum dibaca"
+            ],
+            "Read again": [
+                "Baca semula"
+            ],
+            "Read its text": [
+                "Baca teksnya"
+            ],
+            "Job started with %d translations to do. It runs in the background: you can close this page.": [
+                "Kerja dimulakan dengan %d terjemahan untuk dilakukan. Ia berjalan di latar belakang: anda boleh menutup halaman ini."
+            ],
+            "Queued again.": [
+                "Dimasukkan ke baris gilir semula."
+            ],
+            "Running": [
+                "Sedang berjalan"
+            ],
+            "Finished": [
+                "Selesai"
+            ],
+            "Set up a translation engine in the Engines tab first.": [
+                "Sediakan enjin terjemahan dalam tab Enjin terlebih dahulu."
+            ],
+            "Translate every": [
+                "Terjemah setiap"
+            ],
+            "Into": [
+                "Ke dalam"
+            ],
+            "With": [
+                "Dengan"
+            ],
+            "Each language\u2019s own engine": [
+                "Enjin setiap bahasa tersendiri"
+            ],
+            "Publish the translations (otherwise they are saved as drafts)": [
+                "Terbitkan terjemahan tersebut (jika tidak, ia akan disimpan sebagai draf)"
+            ],
+            "Estimate the cost": [
+                "Anggarkan kos"
+            ],
+            "%1$d posts, %2$s characters. The price for this engine is not known in advance.": [
+                "%1$d hantaran, %2$s aksara. Harga untuk enjin ini tidak diketahui lebih awal."
+            ],
+            "%1$d posts, %2$s characters: about $%3$s on your own account.": [
+                "%1$d hantaran, %2$s aksara: kira-kira $%3$s pada akaun anda sendiri."
+            ],
+            "Start translating": [
+                "Mula menterjemah"
+            ],
+            "Jobs": [
+                "Kerja"
+            ],
+            "No translation jobs yet.": [
+                "Tiada tugasan terjemahan lagi."
+            ],
+            "Job %1$d \u2014 %2$s": [
+                "Pekerjaan %1$d \u2014 %2$s"
+            ],
+            "%1$d of %2$d translated, %3$d failed, %4$d skipped (protected or already in that language)": [
+                "%1$d daripada %2$d diterjemahkan, %3$d gagal, %4$d dilangkau (dilindungi atau sudah dalam bahasa tersebut)"
+            ],
+            "Stop this job": [
+                "Hentikan tugasan ini"
+            ],
+            "See what failed and why": [
+                "Lihat perkara yang gagal dan sebabnya"
+            ],
+            "Content": [
+                "Kandungan"
+            ],
+            "Language": [
+                "Bahasa"
+            ],
+            "What went wrong": [
+                "Apa yang tidak kena"
+            ],
+            "Fix it": [
+                "Betulkan"
+            ],
+            "Retry with": [
+                "Cuba semula dengan"
+            ],
+            "The same engine": [
+                "Enjin yang sama"
+            ],
+            "Retry": [
+                "Cuba semula"
+            ],
+            "Translate by hand": [
+                "Terjemah secara manual"
+            ],
+            "Menus saved.": [
+                "Menu disimpan."
+            ],
+            "%d texts translated.": [
+                "%d teks diterjemahkan."
+            ],
+            "Saved. Your corrections are protected from machine translation.": [
+                "Disimpan. Pembetulan anda dilindungi daripada terjemahan mesin."
+            ],
+            "The same menu, translated": [
+                "Menu yang sama, diterjemahkan"
+            ],
+            "A separate menu per language": [
+                "Menu yang berasingan bagi setiap bahasa"
+            ],
+            "By default each menu is translated: its links lead to the translated pages, with their titles. Choose a menu of its own for a language here instead.": [
+                "Secara lalai setiap menu diterjemahkan: pautan menunjuk ke halaman yang diterjemahkan, berserta tajuknya. Pilih menu tersendiri untuk bahasa di sini sebagai ganti."
+            ],
+            "Shared text": [
+                "Teks dikongsi"
+            ],
+            "Which text": [
+                "Teks yang mana"
+            ],
+            "Menu labels": [
+                "Label menu"
+            ],
+            "Site title, tagline and widgets": [
+                "Tajuk tapak, slogan dan widget"
+            ],
+            "Templates, headers, footers and patterns": [
+                "Templat, pengepala, pengaki dan corak"
+            ],
+            "Translate the missing text": [
+                "Terjemah teks yang hilang"
+            ],
+            "There is no text to translate here.": [
+                "Tiada teks untuk diterjemahkan di sini."
+            ],
+            "Corrected by a person, protected": [
+                "Dibetulkan oleh individu, dilindungi"
+            ],
+            "Save corrections": [
+                "Simpan pembetulan"
+            ],
+            "Languages and settings": [
+                "Bahasa dan tetapan"
+            ],
+            "Engines": [
+                "Enjin"
+            ],
+            "Translation jobs": [
+                "Terjemahan kerja"
+            ],
+            "Addresses and SEO": [
+                "Alamat dan SEO"
+            ],
+            "Language switchers": [
+                "Pemilih bahasa"
+            ],
+            "SEO audit": [
+                "Audit SEO"
+            ],
+            "Menus and shared text": [
+                "Menu dan teks dikongsi"
+            ],
+            "Translation status": [
+                "Status terjemahan"
+            ],
+            "Integrations": [
+                "Integrasi"
+            ],
+            "No meta description": [
+                "Tiada penerangan meta"
+            ],
+            "A language version visitors cannot open (draft, private or password)": [
+                "Versi bahasa yang pelawat tidak boleh buka (draf, peribadi atau kata laluan)"
+            ],
+            "The address still uses the original words": [
+                "Alamat tersebut masih menggunakan perkataan asal"
+            ],
+            "Still holds the original text": [
+                "Masih mengekalkan teks asal"
+            ],
+            "The multilingual SEO audit is part of Tranzly Pro. It finds missing meta descriptions, broken hreflang, untranslated addresses and duplicate content, per language.": [
+                "Audit SEO berbilang bahasa adalah sebahagian daripada Tranzly Pro. Ia mencari penerangan meta yang hilang, hreflang yang rosak, alamat yang tidak diterjemahkan dan kandungan duplikasi, mengikut bahasa."
+            ],
+            "Language to audit": [
+                "Bahasa untuk diaudit"
+            ],
+            "Run the audit": [
+                "Jalankan audit"
+            ],
+            "Check the next pages": [
+                "Semak halaman seterusnya"
+            ],
+            "%1$d pages checked, %2$d problems found.": [
+                "%1$d halaman diperiksa, %2$d masalah ditemui."
+            ],
+            "The whole language has been checked.": [
+                "Seluruh bahasa telah disemak."
+            ],
+            "Page": [
+                "Halaman"
+            ],
+            "Problem": [
+                "Masalah"
+            ],
+            "Job %1$d started: %2$d pages are being translated in the background. Follow it in Translation jobs.": [
+                "Tugasan %1$d dimulakan: %2$d halaman sedang diterjemahkan di latar belakang. Ikuti perkembangannya dalam Tugasan terjemahan."
+            ],
+            "%d translations are being checked in the background. Scores appear here as they arrive.": [
+                "%d terjemahan sedang disemak di latar belakang. Skor akan dipaparkan di sini apabila ia diterima."
+            ],
+            "Missing": [
+                "Hilang"
+            ],
+            "Out of date": [
+                "Tamat tempoh"
+            ],
+            "Translated": [
+                "Diterjemah"
+            ],
+            "Edited by a person": [
+                "Diedit oleh seseorang"
+            ],
+            "Machine translated": [
+                "Diterjemahkan oleh mesin"
+            ],
+            "Waiting for review": [
+                "Menunggu ulasan"
+            ],
+            "Needs a human look": [
+                "Memerlukan semakan manusia"
+            ],
+            "Everything": [
+                "Semua"
+            ],
+            "Up to date": [
+                "Terkini"
+            ],
+            "Tranzly is still working out which older translations are out of date. The \"out of date\" numbers will grow while it does.": [
+                "Tranzly masih mengkaji terjemahan lama yang mana sudah lapuk. Nombor \"lapuk\" akan meningkat semasa ia berbuat demikian."
+            ],
+            "Content type": [
+                "Jenis kandungan"
+            ],
+            "All content": [
+                "Semua kandungan"
+            ],
+            "Average quality": [
+                "Kualiti purata"
+            ],
+            "%1$d translated (%2$d%%)": [
+                "%1$d diterjemahkan (%2$d%%)"
+            ],
+            "Show": [
+                "Papar"
+            ],
+            "Translate everything missing": [
+                "Terjemah semua yang hilang"
+            ],
+            "Update everything out of date": [
+                "Kemas kini semua yang sudah lapuk"
+            ],
+            "Check the quality with AI": [
+                "Semak kualiti dengan AI"
+            ],
+            "Translate the low-scoring pages again": [
+                "Terjemahkan semula halaman yang mendapat markah rendah"
+            ],
+            "Nothing here.": [
+                "Tiada apa-apa di sini."
+            ],
+            "Quality": [
+                "Kualiti"
+            ],
+            "by a person": [
+                "oleh seseorang"
+            ],
+            "waiting for review": [
+                "menunggu semakan"
+            ],
+            "Show more": [
+                "Tunjuk lagi"
+            ],
+            "Bulk translate the whole site (Pro)": [
+                "Terjemah keseluruhan tapak secara pukal (Pro)"
+            ],
+            "With Tranzly Pro, choose content types and languages, see the estimate, and translate the whole site in one go.": [
+                "Dengan Tranzly Pro, pilih jenis kandungan dan bahasa, lihat anggaran, dan terjemahkan keseluruhan tapak web serentak."
+            ],
+            "%d background jobs started, one per language. Follow them in Translation jobs.": [
+                "%d tugasan latar belakang dimulakan, satu untuk setiap bahasa. Ikuti perkembangannya dalam Tugasan terjemahan."
+            ],
+            "Content types": [
+                "Jenis kandungan"
+            ],
+            "What to translate": [
+                "Apa untuk diterjemahkan"
+            ],
+            "Only what is missing": [
+                "Hanya yang tiada"
+            ],
+            "Only what is out of date": [
+                "Hanya yang sudah luput masa"
+            ],
+            "Everything (pages edited by a person stay as they are)": [
+                "Segala-galanya (halaman yang disunting oleh seseorang kekal seperti sediakala)"
+            ],
+            "Estimate": [
+                "Anggaran"
+            ],
+            "%1$d pages, %2$s characters. This engine does not publish a price.": [
+                "%1$d halaman, %2$s aksara. Enjin ini tidak menerbitkan harga."
+            ],
+            "%1$d pages, %2$s characters, about $%3$s.": [
+                "%1$d halaman, %2$s aksara, kira-kira $%3$s."
+            ],
+            "Find a text": [
+                "Cari teks"
+            ],
+            "%d more: type in \"Find a text\" to narrow the list.": [
+                "%d lagi: taip dalam \"Cari teks\" untuk mengecilkan senarai."
+            ],
+            "A small button in a corner of every page, on any theme, with no set-up.": [
+                "Butang kecil di penjuru setiap halaman, pada sebarang tema, tanpa persediaan."
+            ],
+            "Off": [
+                "Tutup"
+            ],
+            "Bottom corner, end side": [
+                "Penjuru bawah, sisi hujung"
+            ],
+            "Bottom corner, start side": [
+                "Sudut bawah, sebelah mula"
+            ],
+            "Top corner, end side": [
+                "Penjuru atas, sebelah hujung"
+            ],
+            "Top corner, start side": [
+                "Penjuru atas, sebelah mula"
+            ],
+            "Switcher around the content": [
+                "Penukar di sekeliling kandungan"
+            ],
+            "Add a switcher to every post and page": [
+                "Tambah penukar pada setiap siaran dan halaman"
+            ],
+            "Before the content": [
+                "Sebelum kandungan"
+            ],
+            "After the content": [
+                "Selepas kandungan"
+            ],
+            "Other ways to add a switcher": [
+                "Cara lain untuk menambah penukar"
+            ],
+            "Block editor and site editor: the \u201cLanguage switcher\u201d block, with five designs.": [
+                "Editor blok dan editor tapak: blok \"Penyalin bahasa\", dengan lima reka bentuk."
+            ],
+            "Page Builder Sandwich: the \u201cLanguage switcher\u201d element.": [
+                "Page Builder Sandwich: elemen \u201cLanguage switcher\u201d."
+            ],
+            "Menus: Appearance \u2192 Menus \u2192 \u201cLanguage switcher\u201d box.": [
+                "Menu: Penampilan \u2192 Menu \u2192 Kotak \u201cLanguage switcher\u201d."
+            ],
+            "Sidebars: the \u201cLanguage switcher\u201d widget.": [
+                "Bar sisi: widget \u201cPenyuap bahasa\u201d."
+            ],
+            "Anywhere else, the shortcode:": [
+                "Di tempat lain, kod pendek:"
+            ],
+            "Elementor and Bricks: the \u201cLanguage switcher\u201d widget in each builder.": [
+                "Elementor dan Bricks: widget \u201cLanguage switcher\u201d dalam setiap pembina."
+            ],
+            "Elementor and Bricks widgets are part of Tranzly Pro.": [
+                "Widget Elementor dan Bricks adalah sebahagian daripada Tranzly Pro."
+            ],
+            "Save": [
+                "Simpan"
+            ],
+            "A folder per language: example.com\/de\/": [
+                "Satu folder setiap bahasa: example.com\/de\/"
+            ],
+            "A subdomain per language: de.example.com": [
+                "Satu subdomain bagi setiap bahasa: de.example.com"
+            ],
+            "A separate domain per language: example.de": [
+                "Domain yang berasingan untuk setiap bahasa: example.de"
+            ],
+            "A query parameter: example.com\/?lang=de (older sites)": [
+                "Parameter pertanyaan: example.com\/?lang=de (laman web lebih lama)"
+            ],
+            "Category": [
+                "Kategori"
+            ],
+            "Tag": [
+                "Tag"
+            ],
+            "Product": [
+                "Produk"
+            ],
+            "Product category": [
+                "Kategori produk"
+            ],
+            "Product tag": [
+                "Tag produk"
+            ],
+            "Saved. Your language addresses have changed as shown below.": [
+                "Disimpan. Alamat bahasa anda telah berubah seperti yang ditunjukkan di bawah."
+            ],
+            "Language in the address": [
+                "Bahasa dalam alamat"
+            ],
+            "How visitors and search engines reach each language": [
+                "Bagaimana pelawat dan enjin carian mencapai setiap bahasa"
+            ],
+            "Address word for %s": [
+                "Perkataan alamat untuk %s"
+            ],
+            "The default language has no word in its addresses.": [
+                "Bahasa lalai tidak mempunyai perkataan dalam alamatnya."
+            ],
+            "Domain for %s (optional)": [
+                "Domain untuk %s (pilihan)"
+            ],
+            "Point the domain at this site first. A language with no domain uses a folder on your main domain.": [
+                "Halakan domain kepada tapak ini terlebih dahulu. Bahasa tanpa domain menggunakan folder pada domain utama anda."
+            ],
+            "Where each language lives now": [
+                "Di mana setiap bahasa ditempatkan sekarang"
+            ],
+            "Translated address words": [
+                "Perkataan alamat yang diterjemahkan"
+            ],
+            "Page and post addresses come from their translated titles. Here you translate the fixed words, so \/de\/kategorie\/ replaces \/de\/category\/.": [
+                "Alamat halaman dan hantaran terhasil daripada tajuk yang diterjemahkan. Di sini anda menterjemahkan perkataan tetap, jadi \/de\/kategorie\/ menggantikan \/de\/category\/."
+            ],
+            "%1$s (now \u201c%2$s\u201d)": [
+                "%1$s (kini \"%2$s\")"
+            ],
+            "Search engines and visitors": [
+                "Enjin carian dan pelawat"
+            ],
+            "Offer visitors their own language with a small banner (never a redirect)": [
+                "Tawarkan kepada pelawat bahasa mereka sendiri dengan sepanduk kecil (bukan pengalihan semula)"
+            ],
+            "Hide untranslated pages from search engines (noindex)": [
+                "Sembunyikan halaman yang belum diterjemahkan daripada enjin carian (noindex)"
+            ],
+            "A translation that still holds the original text is kept out of search results until it is translated.": [
+                "Terjemahan yang masih mengandungi teks asal akan dikecualikan daripada hasil carian sehingga ia diterjemahkan."
+            ],
+            "Part of Tranzly Pro.": [
+                "Sebahagian daripada Tranzly Pro."
+            ],
+            "Tranzly adds hreflang links (with x-default), the page language and direction, and every language to your sitemap:": [
+                "Tranzly menambah pautan hreflang (bersama x-default), bahasa dan arah halaman, serta setiap bahasa pada peta tapak anda:"
+            ],
+            "Working together with: %s.": [
+                "Bekerjasama dengan: %s."
+            ],
+            "Each address word is 2 to 12 lowercase letters, digits or hyphens.": [
+                "Setiap perkataan alamat mengandungi 2 hingga 12 huruf kecil, digit, atau tanda sempang."
+            ],
+            "Auto-translate on update, reviewer roles, XLIFF export for translators, switching from WPML, Polylang or TranslatePress and the AI quality check come with Tranzly Pro.": [
+                "Terjemahan auto apabila dikemas kini, peranan penyemak, eksport XLIFF untuk penterjemah, beralih daripada WPML, Polylang atau TranslatePress dan semakan kualiti AI disertakan dengan Tranzly Pro."
+            ],
+            "When an original changes": [
+                "Apabila yang asal berubah"
+            ],
+            "When a page is edited": [
+                "Apabila halaman diedit"
+            ],
+            "Mark its translations out of date": [
+                "Tandakan terjemahannya sebagai sudah lapuk"
+            ],
+            "Translate its translations again in the background": [
+                "Terjemah semula terjemahannya di latar belakang"
+            ],
+            "Do nothing": [
+                "Jangan lakukan apa-apa"
+            ],
+            "A translation a person edited is never overwritten; it is marked out of date instead.": [
+                "Terjemahan yang telah disunting oleh seseorang tidak akan sekali-kali ditimpa; ia ditandakan sebagai sudah lapuk."
+            ],
+            "Translate new pages into every language when they are published": [
+                "Terjemahkan halaman baharu ke dalam setiap bahasa apabila ia diterbitkan"
+            ],
+            "A second AI model reads each translation beside its original, scores it and names the mistakes. It uses your own AI key from the AI settings. Start a check from Translation status.": [
+                "Model AI kedua membaca setiap terjemahan di sebelah yang asal, memberikan markah dan menyenaraikan kesilapan. Ia menggunakan kunci AI anda sendiri daripada tetapan AI. Mulakan semakan dari Status terjemahan."
+            ],
+            "AI provider": [
+                "Penyedia AI"
+            ],
+            "The AI settings\u2019 general model": [
+                "Model umum tetapan AI"
+            ],
+            "Recommended": [
+                "Disyorkan"
+            ],
+            "A page needs a human look below this score": [
+                "Halaman memerlukan sentuhan manusia di bawah skor ini"
+            ],
+            "Publish only translations a reviewer approved": [
+                "Terbitkan hanya terjemahan yang diluluskan oleh pengulas"
+            ],
+            "Give people the Translator role (edits translations, never the originals, cannot publish) or the Translation reviewer role (also approves). Reviewers also find everything waiting in the Posts and Pages lists under \u201cPending\u201d; publishing one there approves it.": [
+                "Berikan orang peranan Penterjemah (mengedit terjemahan, bukan yang asal, tidak boleh menerbitkan) atau peranan Penyemak terjemahan (juga meluluskan). Penyemak juga mendapati semua yang menunggu dalam senarai Hantaran dan Halaman di bawah \"Pending\"; menerbitkan satu di sana akan meluluskannya."
+            ],
+            "Manage users": [
+                "Urus pengguna"
+            ],
+            "Nothing is waiting for review.": [
+                "Tiada apa yang menunggu untuk semakan."
+            ],
+            "Note for the translator (optional)": [
+                "Nota untuk penterjemah (pilihan)"
+            ],
+            "Read side by side": [
+                "Baca sebelah menyebelah"
+            ],
+            "Approve": [
+                "Luluskan"
+            ],
+            "Ask for changes": [
+                "Minta perubahan"
+            ],
+            "%d translations imported and protected from machine translation.": [
+                "%d terjemahan diimport dan dilindungi daripada terjemahan mesin."
+            ],
+            "Export and import for translators": [
+                "Eksport dan import untuk penterjemah"
+            ],
+            "Not translated yet": [
+                "Belum diterjemahkan lagi"
+            ],
+            "Already translated": [
+                "Sudah diterjemah"
+            ],
+            "Format": [
+                "Format"
+            ],
+            "XLIFF 1.2 (translation tools)": [
+                "XLIFF 1.2 (alat terjemahan)"
+            ],
+            "CSV (spreadsheets)": [
+                "CSV (helaian hampar)"
+            ],
+            "Download the file": [
+                "Muat turun fail"
+            ],
+            "Import a translated file": [
+                "Import fail yang diterjemahkan"
+            ],
+            "Undone: %1$d links removed, %2$d imported pages deleted.": [
+                "Belum dilakukan: %1$d pautan dibuang, %2$d halaman diimport dipadam."
+            ],
+            "Dry run, nothing changed:": [
+                "Percubaan kering, tiada yang berubah:"
+            ],
+            "Imported:": [
+                "Diimport:"
+            ],
+            "%1$d languages added, %2$d translations linked, %3$d pages built, %4$d texts.": [
+                "%1$d bahasa ditambah, %2$d terjemahan dipautkan, %3$d halaman dibina, %4$d teks."
+            ],
+            "Switch the other plugin off first (its addresses and switchers would fight Tranzly). Its data stays where it is, so you can switch back; Undo removes exactly what the import added.": [
+                "Matikan palam masuk yang satu lagi terlebih dahulu (alamat dan penukar alamatnya akan bercanggah dengan Tranzly). Datanya kekal di tempat asalnya, jadi anda boleh menukarnya semula; Buat Asal mengalih keluar tepat apa yang ditambah oleh import."
+            ],
+            "No data from this plugin on this site.": [
+                "Tiada data daripada palam ini pada tapak ini."
+            ],
+            "Languages: %s": [
+                "Bahasa: %s"
+            ],
+            "still active: switch it off first.": [
+                "masih aktif: matikannya dahulu."
+            ],
+            "Dry run": [
+                "Percubaan kering"
+            ],
+            "Import": [
+                "Import"
+            ],
+            "Undo the import": [
+                "Buat asal import"
+            ],
+            "Comments and product reviews": [
+                "Komen dan ulasan produk"
+            ],
+            "Each language keeps its own": [
+                "Setiap bahasa mengekalkan bahasanya sendiri"
+            ],
+            "Show every language\u2019s comments on every version": [
+                "Tunjukkan komen setiap bahasa pada setiap versi"
+            ],
+            "Show them all, translated into the reader\u2019s language": [
+                "Tunjukkan kesemuanya, diterjemahkan ke dalam bahasa pembaca"
+            ],
+            "Translating uses your translation engine for every approved comment. Spam and comments waiting for moderation are never sent.": [
+                "Penterjemahan menggunakan enjin terjemahan anda untuk setiap komen yang diluluskan. Spam dan komen yang menunggu pengesahan tidak akan dihantar sama sekali."
+            ]
+        }
+    }
+}

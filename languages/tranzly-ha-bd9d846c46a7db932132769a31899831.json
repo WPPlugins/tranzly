@@ -1,0 +1,157 @@
+{
+    "translation-revision-date": "2026-09-30T11:22:23+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "build\/editor.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "ha",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Translations": [
+                "Fassarori"
+            ],
+            "Save this post first, then translate it here.": [
+                "Ajiye wannan rubutun tukuna, sannan ka fassara shi anan."
+            ],
+            "Edit": [
+                "Gyara"
+            ],
+            "Side by side": [
+                "Gefe da gefe"
+            ],
+            "%s: translated.": [
+                "%s: an fassara."
+            ],
+            "Language name": [
+                "Sunan harshe"
+            ],
+            "Language code": [
+                "Lamba harshe"
+            ],
+            "Name and code": [
+                "Sunan da lamba"
+            ],
+            "Design": [
+                "Zane"
+            ],
+            "Show each language as": [
+                "Nuna kowane harshe a matsayin"
+            ],
+            "List": [
+                "Jereni"
+            ],
+            "Pills": [
+                "Kwamfina"
+            ],
+            "Buttons": [
+                "Ma\u0253allai"
+            ],
+            "Dropdown": [
+                "Firam \u0257aga-da-kafa"
+            ],
+            "Language codes": [
+                "Lambar Harsuna"
+            ],
+            "Flags": [
+                "Tuta"
+            ],
+            "Include the current language": [
+                "Ha\u0257a harshen da ake ciki yanzu"
+            ],
+            "Hide languages this page is not translated into": [
+                "Boye da harsunan da ba a fassara wannan shafin zuwa gare su ba"
+            ],
+            "Stack vertically": [
+                "Yi tari a tsaye"
+            ],
+            "Accessible label": [
+                "Alamar da za a iya karantawa"
+            ],
+            "Text": [
+                "Rubutu"
+            ],
+            "Background": [
+                "Bango"
+            ],
+            "Current language text": [
+                "Harshen da ake ciki yanzu"
+            ],
+            "Current language background": [
+                "Bayanin yaren da ake ciki yanzu"
+            ],
+            "Switcher": [
+                "Mai sauyawa"
+            ],
+            "Languages": [
+                "Harsuna"
+            ],
+            "Machine translated": [
+                "An fassara da inji"
+            ],
+            "Add a second language under Tranzly in the admin menu, and the switcher appears here.": [
+                "\u0198ara harshe na biyu a \u0199ar\u0199ashin Tranzly a cikin menu na gudanarwa, kuma maballin canzawa zai bayyana a nan."
+            ],
+            "Off by default: a flag is a country, not a language.": [
+                "A kashe tun da asali: tuta kasa ce, ba harshe ba."
+            ],
+            "What screen readers announce, for example \u201cChoose a language\u201d.": [
+                "Abin da masu karanta allo ke sanarwa, alal misali \u201cZa\u0253i harshe\u201d."
+            ],
+            "Colours": [
+                "Launi"
+            ],
+            "Not translated": [
+                "Ba a fassara shi ba"
+            ],
+            "Original": [
+                "Asalin"
+            ],
+            "Published": [
+                "An buga"
+            ],
+            "Draft": [
+                "Kira'a"
+            ],
+            "Checked by a person, protected": [
+                "Wanda mutum ya bincika, kuma kariya ce"
+            ],
+            "Imported, protected": [
+                "An shigo da su, an kiyaye"
+            ],
+            "Not translated yet (a copy)": [
+                "Ba a fassara shi ba tukuna (kwafi)"
+            ],
+            "View": [
+                "Dubawa"
+            ],
+            "Unlock so it can be translated again": [
+                "Bu\u0257e don a sake fassara shi"
+            ],
+            "Protect": [
+                "Kiyaye"
+            ],
+            "Publish the translations": [
+                "Bugaj fassarorin"
+            ],
+            "Translate into %d language": [
+                "Fassara zuwa harsuna %d",
+                "Fassara zuwa harsuna %d"
+            ],
+            "Show this block": [
+                "Nuna wannan tubalin"
+            ],
+            "In every language": [
+                "A cikin kowane harshe"
+            ],
+            "Only in the languages ticked": [
+                "Aikin kawai a cikin harsunan da aka yi musu alama"
+            ],
+            "In every language except those ticked": [
+                "A cikin duk harsuna sai wa\u0257anda aka yi wa alama"
+            ]
+        }
+    }
+}

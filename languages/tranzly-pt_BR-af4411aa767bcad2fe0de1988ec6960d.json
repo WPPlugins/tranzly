@@ -1,0 +1,1532 @@
+{
+    "translation-revision-date": "2026-09-30T11:22:23+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "build\/settings.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "pt_BR",
+                "plural-forms": "nplurals=3; plural=(((((((0 == 0)) && ((((n == 0)) == 0))) && (((n % 1000000) == 0))) && ((0 == 0))) || ((((0 >= 0 && 0 <= 5)) == 0))) ? 1 : ((n >= 0 && n <= 1)) ? 0 : 2);"
+            },
+            "Translate in the background": [
+                "Traduzir em segundo plano"
+            ],
+            "Custom fields": [
+                "Campos personalizados"
+            ],
+            "Bulk translate the whole site": [
+                "Traduzir o site inteiro em massa"
+            ],
+            "Review and approval": [
+                "Revis\u00e3o e aprova\u00e7\u00e3o"
+            ],
+            "Switch from WPML, Polylang or TranslatePress": [
+                "Migre do WPML, Polylang ou TranslatePress"
+            ],
+            "Floating switcher": [
+                "Chave flutuante"
+            ],
+            "AI quality check": [
+                "Verifica\u00e7\u00e3o de qualidade de IA"
+            ],
+            "Workflow": [
+                "Fluxo de trabalho"
+            ],
+            "Next": [
+                "Pr\u00f3ximo"
+            ],
+            "Remove": [
+                "Remover"
+            ],
+            "Open": [
+                "Abrir"
+            ],
+            "Model": [
+                "Modelo"
+            ],
+            "About": [
+                "Sobre"
+            ],
+            "Done": [
+                "Conclu\u00eddo"
+            ],
+            "Edit": [
+                "Editar"
+            ],
+            "Side by side": [
+                "Lado a lado"
+            ],
+            "Translate": [
+                "Traduzir"
+            ],
+            "Actions": [
+                "A\u00e7\u00f5es"
+            ],
+            "Cancelled": [
+                "Cancelado"
+            ],
+            "Details": [
+                "Detalhes"
+            ],
+            "Disconnect": [
+                "Desconectar"
+            ],
+            "Expired": [
+                "Expirado"
+            ],
+            "Free": [
+                "Gratuito"
+            ],
+            "Message": [
+                "Mensagem"
+            ],
+            "No": [
+                "N\u00e3o"
+            ],
+            "Other": [
+                "Outros"
+            ],
+            "Sites": [
+                "Sites"
+            ],
+            "State": [
+                "Estado"
+            ],
+            "Type": [
+                "Tipo"
+            ],
+            "Upgrade": [
+                "Atualizar"
+            ],
+            "Comments and reviews": [
+                "Coment\u00e1rios e avalia\u00e7\u00f5es"
+            ],
+            "Currency": [
+                "Moeda"
+            ],
+            "Theme and plugin text": [
+                "Texto de tema e plug-in"
+            ],
+            "Subdomains and separate domains per language are part of Tranzly Pro.": [
+                "Subdom\u00ednios e dom\u00ednios separados por idioma fazem parte do Tranzly Pro."
+            ],
+            "Language name": [
+                "Nome do idioma"
+            ],
+            "Language code": [
+                "C\u00f3digo do idioma"
+            ],
+            "Name and code": [
+                "Nome e c\u00f3digo"
+            ],
+            "Show each language as": [
+                "Exibir cada idioma como"
+            ],
+            "Show flags (a flag is a country, not a language)": [
+                "Exibir bandeiras (uma bandeira \u00e9 um pa\u00eds, n\u00e3o um idioma)"
+            ],
+            "Show hidden suggestions on the Overview again": [
+                "Mostrar as sugest\u00f5es ocultas na Vis\u00e3o Geral novamente"
+            ],
+            "All": [
+                "Todos"
+            ],
+            "%d selected": [
+                "%d selecionado(s)",
+                "%d selecionado(s)",
+                "%d selecionado(s)"
+            ],
+            "Nothing matches.": [
+                "Nenhum resultado encontrado."
+            ],
+            "Select all on this page": [
+                "Selecionar tudo nesta p\u00e1gina"
+            ],
+            "Select": [
+                "Selecionar"
+            ],
+            "Pages": [
+                "P\u00e1ginas"
+            ],
+            "Previous": [
+                "Anterior"
+            ],
+            "Page %1$d of %2$d": [
+                "P\u00e1gina %1$d de %2$d"
+            ],
+            "Set up %s in a few minutes": [
+                "Configure o %s em poucos minutos"
+            ],
+            "Start setup": [
+                "Iniciar configura\u00e7\u00e3o"
+            ],
+            "This site": [
+                "Este site"
+            ],
+            "Edition": [
+                "Edi\u00e7\u00e3o"
+            ],
+            "Sites on this licence": [
+                "Sites nesta licen\u00e7a"
+            ],
+            "Version": [
+                "Vers\u00e3o"
+            ],
+            "This looks like a staging or local copy, so it does not use up a site on your licence.": [
+                "Isso parece ser uma c\u00f3pia de homologa\u00e7\u00e3o ou local, portanto n\u00e3o consome um site da sua licen\u00e7a."
+            ],
+            "See what Pro adds": [
+                "Veja o que o Pro adiciona"
+            ],
+            "Go to": [
+                "Ir para"
+            ],
+            "Personal": [
+                "Pessoal"
+            ],
+            "Business": [
+                "Empresa"
+            ],
+            "Agency": [
+                "Ag\u00eancia"
+            ],
+            "Any number of sites": [
+                "Qualquer n\u00famero de sites"
+            ],
+            "Unlimited sites": [
+                "Sites ilimitados"
+            ],
+            "%d site": [
+                "%d site",
+                "%d sites",
+                "%d sites"
+            ],
+            "Pro": [
+                "Pro"
+            ],
+            "%s trial": [
+                "avalia\u00e7\u00e3o de %s"
+            ],
+            "Your trial has started. Reload the page to see every Pro feature.": [
+                "Seu teste come\u00e7ou. Recarregue a p\u00e1gina para ver todos os recursos Pro."
+            ],
+            "The trial could not be started.": [
+                "N\u00e3o foi poss\u00edvel iniciar o per\u00edodo de teste."
+            ],
+            "Feature": [
+                "Recurso"
+            ],
+            "Included": [
+                "Inclu\u00eddo"
+            ],
+            "Not included": [
+                "N\u00e3o inclu\u00eddo"
+            ],
+            "Your licence": [
+                "Sua licen\u00e7a"
+            ],
+            "%1$d of %2$d in use": [
+                "%1$d de %2$d em uso"
+            ],
+            "Renews": [
+                "Renova"
+            ],
+            "Staging, test and localhost copies of a site are free and never count toward your site limit.": [
+                "C\u00f3pias de homologa\u00e7\u00e3o, de teste e localhost de um site s\u00e3o gratuitas e nunca contam para o seu limite de sites."
+            ],
+            "Your plan includes priority support.": [
+                "O seu plano inclui suporte priorit\u00e1rio."
+            ],
+            "Manage your licence and billing": [
+                "Gerenciar sua licen\u00e7a e cobran\u00e7a"
+            ],
+            "Get more with Pro": [
+                "Obtenha mais com o Pro"
+            ],
+            "Start a free %d-day trial, no card needed": [
+                "Comece um teste gratuito de %d dias, sem necessidade de cart\u00e3o",
+                "Comece um teste gratuito de %d dias, sem necessidade de cart\u00e3o",
+                "Comece um teste gratuito de %d dias, sem necessidade de cart\u00e3o"
+            ],
+            "See plans and prices": [
+                "Ver planos e pre\u00e7os"
+            ],
+            "Use Tranzly and Page Builder Sandwich together? The bundle includes both Pro plugins for less.": [
+                "Quer usar Tranzly e Page Builder Sandwich juntos? O pacote inclui ambos os plugins Pro por um pre\u00e7o menor."
+            ],
+            "Your licence has expired. Renew it to keep getting updates and Pro features.": [
+                "Sua licen\u00e7a expirou. Renove-a para continuar recebendo atualiza\u00e7\u00f5es e recursos Pro."
+            ],
+            "Renew now": [
+                "Renovar agora"
+            ],
+            "Compare the plans": [
+                "Comparar os planos"
+            ],
+            "Search features": [
+                "Pesquisar recursos"
+            ],
+            "Area": [
+                "\u00c1rea"
+            ],
+            "Included in": [
+                "Inclu\u00eddo em"
+            ],
+            "No feature matches.": [
+                "Nenhum recurso corresponde."
+            ],
+            "Features by plan": [
+                "Recursos por plano"
+            ],
+            "Hide": [
+                "Ocultar"
+            ],
+            "Activate it on the Plugins screen": [
+                "Ative-o na tela de Plugins"
+            ],
+            "Install it": [
+                "Instalar"
+            ],
+            "Overview": [
+                "Vis\u00e3o geral"
+            ],
+            "Setup": [
+                "Configura\u00e7\u00e3o"
+            ],
+            "Plans and licence": [
+                "Planos e licen\u00e7a"
+            ],
+            "Add-ons": [
+                "Complementos"
+            ],
+            "Get help": [
+                "Obter ajuda"
+            ],
+            "Feedback": [
+                "Feedback"
+            ],
+            "Your choice could not be saved.": [
+                "Sua escolha n\u00e3o p\u00f4de ser salva."
+            ],
+            "The setup state could not be saved.": [
+                "N\u00e3o foi poss\u00edvel salvar o estado de configura\u00e7\u00e3o."
+            ],
+            "Match my computer": [
+                "Sincronizar com meu computador"
+            ],
+            "Light": [
+                "Claro"
+            ],
+            "Dark": [
+                "Escuro"
+            ],
+            "Colour scheme": [
+                "Esquema de cores"
+            ],
+            "Help": [
+                "Ajuda"
+            ],
+            "Guide to this screen": [
+                "Guia desta tela"
+            ],
+            "Take the tour": [
+                "Fa\u00e7a o tour"
+            ],
+            "Get help or report a bug": [
+                "Obtenha ajuda ou relate um bug"
+            ],
+            "Plugin screens": [
+                "Telas de plugins"
+            ],
+            "That could not be saved.": [
+                "N\u00e3o foi poss\u00edvel salvar."
+            ],
+            "Before you contact support": [
+                "Antes de entrar em contato com o suporte"
+            ],
+            "Your request is sent from this site to %s, who make this plugin. We send:": [
+                "Sua solicita\u00e7\u00e3o \u00e9 enviada deste site para %s, criadores deste plugin. N\u00f3s enviamos:"
+            ],
+            "your e-mail address and name, so we can reply;": [
+                "seu endere\u00e7o de e-mail e nome, para que possamos responder;"
+            ],
+            "the subject and message you write;": [
+                "o assunto e a mensagem que voc\u00ea escreve;"
+            ],
+            "your licence ID, so paying customers get priority;": [
+                "seu ID de licen\u00e7a, para que os clientes pagantes tenham prioridade;"
+            ],
+            "only if you tick it: site details (WordPress and PHP versions, theme, plugins, an excerpt of the error log with passwords and e-mail addresses removed), which you can read before sending;": [
+                "apenas se voc\u00ea marcar: detalhes do site (vers\u00f5es do WordPress e do PHP, tema, plugins, um trecho do log de erros com senhas e endere\u00e7os de e-mail removidos), que voc\u00ea pode ler antes de enviar;"
+            ],
+            "only if you add them: logins for your site, stored encrypted and deleted 30 days after your request is closed.": [
+                "apenas se voc\u00ea os adicionar: logins para o seu site, armazenados de forma criptografada e exclu\u00eddos 30 dias ap\u00f3s o encerramento da sua solicita\u00e7\u00e3o."
+            ],
+            "Privacy policy": [
+                "Pol\u00edtica de privacidade"
+            ],
+            "I agree, continue": [
+                "Concordo, continuar"
+            ],
+            "The connection could not be checked.": [
+                "N\u00e3o foi poss\u00edvel verificar a conex\u00e3o."
+            ],
+            "That did not work. Try again.": [
+                "Isso n\u00e3o funcionou. Tente novamente."
+            ],
+            "Zinn Digital\u00ae support disconnected this site.": [
+                "O suporte da Zinn Digital\u00ae desconectou este site."
+            ],
+            "Zinn Digital\u00ae support no longer recognises this site.": [
+                "O suporte do Zinn Digital\u00ae n\u00e3o reconhece mais este site."
+            ],
+            "You disconnected this site.": [
+                "Voc\u00ea desconectou este site."
+            ],
+            "Connect this site to support": [
+                "Conectar este site ao suporte"
+            ],
+            "Connected. Replies go to %s.": [
+                "Conectado. As respostas v\u00e3o para %s."
+            ],
+            "Not connected. You can still send a request with your e-mail address below; connecting saves typing it each time.": [
+                "Desconectado. Voc\u00ea ainda pode enviar uma solicita\u00e7\u00e3o com seu endere\u00e7o de e-mail abaixo; conectar-se evita ter que digit\u00e1-lo todas as vezes."
+            ],
+            "E-mail address": [
+                "Endere\u00e7o de e-mail"
+            ],
+            "Your name (optional)": [
+                "Seu nome (opcional)"
+            ],
+            "I agree to connect this site to Zinn Digital\u00ae support. It sends this site\u2019s address, WordPress and PHP versions and the plugin version, and can be disconnected at any time from here or by Zinn Digital\u00ae.": [
+                "Concordo em conectar este site ao suporte do Zinn Digital\u00ae. Isso envia o endere\u00e7o deste site, as vers\u00f5es do WordPress e do PHP e a vers\u00e3o do plugin, e a conex\u00e3o pode ser desativada a qualquer momento aqui ou pelo Zinn Digital\u00ae."
+            ],
+            "Connect": [
+                "Conectar"
+            ],
+            "I need help": [
+                "Preciso de ajuda"
+            ],
+            "Report a bug": [
+                "Relatar um erro"
+            ],
+            "Send feedback": [
+                "Enviar feedback"
+            ],
+            "Request a feature": [
+                "Solicitar um recurso"
+            ],
+            "The site details could not be read.": [
+                "N\u00e3o foi poss\u00edvel ler os detalhes do site."
+            ],
+            "Your request could not be sent. Try again in a few minutes.": [
+                "N\u00e3o foi poss\u00edvel enviar o seu pedido. Tente novamente daqui a alguns minutos."
+            ],
+            "WordPress admin": [
+                "Administra\u00e7\u00e3o do WordPress"
+            ],
+            "File manager": [
+                "Gerenciador de arquivos"
+            ],
+            "cPanel": [
+                "cPanel"
+            ],
+            "FTP \/ SFTP": [
+                "FTP \/ SFTP"
+            ],
+            "Feedback and feature requests": [
+                "Feedback e solicita\u00e7\u00f5es de recursos"
+            ],
+            "Sent. Your reference is %s, and our reply will come by e-mail.": [
+                "Enviado. Sua refer\u00eancia \u00e9 %s, e nossa resposta ser\u00e1 enviada por e-mail."
+            ],
+            "What is it about?": [
+                "Do que se trata?"
+            ],
+            "Reply to (e-mail)": [
+                "Responder a (e-mail)"
+            ],
+            "Subject": [
+                "Assunto"
+            ],
+            "What did you do, what did you expect, and what happened instead?": [
+                "O que voc\u00ea fez, o que esperava que acontecesse e o que aconteceu em vez disso?"
+            ],
+            "Include site details (versions, theme, plugins, error log excerpt)": [
+                "Incluir detalhes do site (vers\u00f5es, tema, plug-ins, trecho do log de erros)"
+            ],
+            "See exactly what is sent": [
+                "Veja exatamente o que \u00e9 enviado"
+            ],
+            "Loading\u2026": [
+                "Carregando\u2026"
+            ],
+            "Logins for support (optional, stored encrypted)": [
+                "Logins para suporte (opcional, armazenados de forma criptografada)"
+            ],
+            "A login is only sent with its password. Leave a row out rather than half-filled.": [
+                "Um login s\u00f3 \u00e9 enviado com sua senha. Deixe uma linha de fora em vez de preench\u00ea-la pela metade."
+            ],
+            "Login address": [
+                "Endere\u00e7o de login"
+            ],
+            "Username": [
+                "Nome de usu\u00e1rio"
+            ],
+            "Password": [
+                "Senha"
+            ],
+            "Add a login": [
+                "Adicionar um login"
+            ],
+            "Create a temporary support login": [
+                "Criar um login de suporte tempor\u00e1rio"
+            ],
+            "A separate user for our support team, without access to users, plugins installation or code editing. It is deleted automatically when it expires, or whenever you revoke it below.": [
+                "Um usu\u00e1rio separado para a nossa equipe de suporte, sem acesso a usu\u00e1rios, instala\u00e7\u00e3o de plugins ou edi\u00e7\u00e3o de c\u00f3digo. Ele \u00e9 exclu\u00eddo automaticamente quando expira ou sempre que voc\u00ea o revoga abaixo."
+            ],
+            "Yes, for %d day": [
+                "Sim, por %d dia",
+                "Sim, por %d dias",
+                "Sim, por %d dias"
+            ],
+            "Send": [
+                "Enviar"
+            ],
+            "The list could not be loaded.": [
+                "N\u00e3o foi poss\u00edvel carregar a lista."
+            ],
+            "That login could not be removed.": [
+                "Esse login n\u00e3o p\u00f4de ser removido."
+            ],
+            "Temporary support logins": [
+                "Logins de suporte tempor\u00e1rios"
+            ],
+            "None. Support can only log in to this site if you create a login here.": [
+                "Nenhum. O suporte s\u00f3 pode acessar este site se voc\u00ea criar um login aqui."
+            ],
+            "expired, being removed": [
+                "expirado, sendo removido"
+            ],
+            "expires %s": [
+                "expira em %s"
+            ],
+            "Revoke now": [
+                "Revogar agora"
+            ],
+            "Step %1$d of %2$d": [
+                "Etapa %1$d de %2$d"
+            ],
+            "Close the tour": [
+                "Fechar o tour"
+            ],
+            "Back": [
+                "Voltar"
+            ],
+            "Everything in one place": [
+                "Tudo em um s\u00f3 lugar"
+            ],
+            "These tabs lead to every screen of the plugin: setup, settings, your licence, help and more.": [
+                "Essas abas levam a todas as telas do plugin: configura\u00e7\u00e3o, defini\u00e7\u00f5es, sua licen\u00e7a, ajuda e muito mais."
+            ],
+            "Help on every screen": [
+                "Ajuda em todas as telas"
+            ],
+            "Open this menu for the guide to the screen you are on, this tour, or to ask us for help.": [
+                "Abra este menu para ver o guia da tela em que voc\u00ea est\u00e1, este tour ou para pedir ajuda."
+            ],
+            "Light or dark": [
+                "Claro ou escuro"
+            ],
+            "Choose light, dark, or the same as your computer. Your choice is remembered for you only.": [
+                "Escolha o modo claro, o escuro ou o mesmo do seu computador. Sua escolha \u00e9 lembrada apenas para voc\u00ea."
+            ],
+            "Welcome": [
+                "Bem-vindo"
+            ],
+            "This short tour shows where things are. You can leave it at any time with Escape.": [
+                "Este breve tour mostra onde cada coisa est\u00e1. Voc\u00ea pode encerr\u00e1-lo a qualquer momento pressionando Escape."
+            ],
+            "Your site at a glance": [
+                "Seu site em resumo"
+            ],
+            "Setup progress and your plan are shown here, with the next thing worth doing.": [
+                "O progresso da configura\u00e7\u00e3o e o seu plano s\u00e3o mostrados aqui, com a pr\u00f3xima a\u00e7\u00e3o recomendada."
+            ],
+            "Your plan, how many sites it covers, and whether this copy of the site counts toward that limit.": [
+                "Seu plano, quantos sites ele cobre e se esta c\u00f3pia do site conta para esse limite."
+            ],
+            "Try Pro or upgrade": [
+                "Experimentar o Pro ou fazer upgrade"
+            ],
+            "Start a free trial without a card, upgrade, or renew, all from here.": [
+                "Inicie um teste gratuito sem cart\u00e3o, atualize ou renove, tudo a partir daqui."
+            ],
+            "Every feature and the plan that includes it. Search for a feature or show one area at a time.": [
+                "Cada recurso e o plano que o inclui. Pesquise por um recurso ou exiba uma \u00e1rea de cada vez."
+            ],
+            "More from Zinn Digital\u00ae": [
+                "Mais da Zinn Digital\u00ae"
+            ],
+            "Plugins that work with this one, and services from the same team. Cards you hid on other screens can be shown again here.": [
+                "Plugins que funcionam com este e servi\u00e7os da mesma equipe. Os cart\u00f5es que voc\u00ea ocultou em outras telas podem ser exibidos novamente aqui."
+            ],
+            "Connect for faster help": [
+                "Conectar para obter ajuda mais r\u00e1pida"
+            ],
+            "Connecting is optional. It lets you send requests without typing your e-mail each time, and you can disconnect whenever you like.": [
+                "A conex\u00e3o \u00e9 opcional. Ela permite que voc\u00ea envie solicita\u00e7\u00f5es sem digitar seu e-mail todas as vezes, e voc\u00ea pode se desconectar quando quiser."
+            ],
+            "Ask for help or report a bug": [
+                "Pedir ajuda ou relatar um bug"
+            ],
+            "Describe what happened. You choose whether to attach site information, and you can see exactly what it contains first.": [
+                "Descreva o que aconteceu. Voc\u00ea escolhe se deseja anexar informa\u00e7\u00f5es do site e pode ver exatamente o que elas cont\u00eam primeiro."
+            ],
+            "Temporary support access": [
+                "Acesso tempor\u00e1rio ao suporte"
+            ],
+            "If support needs to look inside your site, create a temporary login here. It deletes itself when it expires, and you can remove it at any time.": [
+                "Se o suporte precisar acessar o seu site, crie um login tempor\u00e1rio aqui. Ele \u00e9 exclu\u00eddo automaticamente quando expira, e voc\u00ea pode remov\u00ea-lo a qualquer momento."
+            ],
+            "Tell us what to build": [
+                "Conte-nos o que construir"
+            ],
+            "Send an idea, a feature request or any feedback. It goes straight to the team.": [
+                "Envie uma ideia, uma solicita\u00e7\u00e3o de recurso ou qualquer feedback. Isso vai direto para a equipe."
+            ],
+            "This takes a few minutes and sets up %s so it works on this site straight away. You can change everything later.": [
+                "Isso leva alguns minutos e configura o %s para que funcione neste site imediatamente. Voc\u00ea pode alterar tudo depois."
+            ],
+            "You are ready. If anything does not work as expected, we are one click away.": [
+                "Voc\u00ea est\u00e1 pronto. Se algo n\u00e3o funcionar como esperado, estamos a um clique de dist\u00e2ncia."
+            ],
+            "Step %1$d of %2$d: %3$s": [
+                "Etapa %1$d de %2$d: %3$s"
+            ],
+            "Finish": [
+                "Concluir"
+            ],
+            "Skip setup": [
+                "Ignorar configura\u00e7\u00e3o"
+            ],
+            "Built by Neil Lock, CEO of Zinn Digital\u00ae Ltd": [
+                "Criado por Neil Lock, CEO da Zinn Digital\u00ae Ltd"
+            ],
+            "Version %s": [
+                "Vers\u00e3o %s"
+            ],
+            "Tranzly website": [
+                "Site do Tranzly"
+            ],
+            "Zinn Digital\u00ae website": [
+                "site da Zinn Digital\u00ae"
+            ],
+            "Settings saved.": [
+                "Configura\u00e7\u00f5es salvas."
+            ],
+            "See the Pro plans and pricing": [
+                "Conhe\u00e7a os planos e pre\u00e7os do Pro"
+            ],
+            "Languages": [
+                "Idiomas"
+            ],
+            "The first language is the one your content is written in. Visitors switch with the language switcher block.": [
+                "O primeiro idioma \u00e9 aquele em que o seu conte\u00fado est\u00e1 escrito. Os visitantes alternam com o bloco seletor de idiomas."
+            ],
+            "(default)": [
+                "(padr\u00e3o)"
+            ],
+            "Find a language": [
+                "Localizar um idioma"
+            ],
+            "Type its name in your language or in its own, then choose it. The code and name below fill in by themselves.": [
+                "Digite o nome dele no seu idioma ou no pr\u00f3prio idioma dele e, em seguida, escolha-o. O c\u00f3digo e o nome abaixo s\u00e3o preenchidos automaticamente."
+            ],
+            "Locale code": [
+                "C\u00f3digo de localidade"
+            ],
+            "For example fr_FR": [
+                "Por exemplo fr_FR"
+            ],
+            "Name (optional)": [
+                "Nome (opcional)"
+            ],
+            "For example Fran\u00e7ais": [
+                "Por exemplo Fran\u00e7ais"
+            ],
+            "Add language": [
+                "Adicionar idioma"
+            ],
+            "Front-end output": [
+                "Sa\u00edda de front-end"
+            ],
+            "Class name prefix": [
+                "Prefixo do nome da classe"
+            ],
+            "Every class name the plugin prints on your pages starts with this prefix, so the pages do not reveal which plugin built them. 1 to 8 lowercase letters or digits, starting with a letter.": [
+                "Cada nome de classe que o plugin imprime em suas p\u00e1ginas come\u00e7a com este prefixo, para que as p\u00e1ginas n\u00e3o revelem qual plugin as construiu. De 1 a 8 letras min\u00fasculas ou d\u00edgitos, come\u00e7ando com uma letra."
+            ],
+            "Beta updates": [
+                "Atualiza\u00e7\u00f5es beta"
+            ],
+            "This site receives beta versions as updates.": [
+                "Este site recebe vers\u00f5es beta como atualiza\u00e7\u00f5es."
+            ],
+            "This site receives stable versions only.": [
+                "Este site recebe apenas vers\u00f5es est\u00e1veis."
+            ],
+            "Change this on the Account page": [
+                "Altere isso na p\u00e1gina da Conta"
+            ],
+            "Beta versions are offered to licensed Pro installations that are connected to their account. Once connected, you can join from the Account page.": [
+                "As vers\u00f5es Beta s\u00e3o oferecidas para instala\u00e7\u00f5es Pro licenciadas que est\u00e3o conectadas \u00e0 respectiva conta. Uma vez conectadas, voc\u00ea pode participar a partir da p\u00e1gina da Conta."
+            ],
+            "Save settings": [
+                "Salvar configura\u00e7\u00f5es"
+            ],
+            "First engine that is set up": [
+                "Primeiro motor configurado"
+            ],
+            "Key saved. It is stored encrypted and never shown again.": [
+                "Chave salva. Ela \u00e9 armazenada de forma criptografada e nunca mais ser\u00e1 exibida."
+            ],
+            "Engine settings saved.": [
+                "Configura\u00e7\u00f5es do motor salvas."
+            ],
+            "Glossary saved.": [
+                "Gloss\u00e1rio salvo."
+            ],
+            "Your keys": [
+                "Suas chaves"
+            ],
+            "Tranzly calls the translation services with your own account. Keys are stored encrypted in your database and are only ever sent to the service they belong to. AI model keys are set in the AI settings.": [
+                "O Tranzly chama os servi\u00e7os de tradu\u00e7\u00e3o com a sua pr\u00f3pria conta. As chaves s\u00e3o armazenadas de forma criptografada no seu banco de dados e s\u00f3 s\u00e3o enviadas para o servi\u00e7o ao qual pertencem. As chaves do modelo de IA s\u00e3o definidas nas configura\u00e7\u00f5es de IA."
+            ],
+            "%s API key": [
+                "Chave de API %s"
+            ],
+            "Saved: %s. Enter a new key to replace it, or save an empty field to remove it.": [
+                "Salvo: %s. Insira uma nova chave para substitu\u00ed-lo ou salve um campo vazio para remov\u00ea-lo."
+            ],
+            "No key saved.": [
+                "Nenhuma chave salva."
+            ],
+            "Azure region (leave empty for a global resource)": [
+                "Regi\u00e3o do Azure (deixe em branco para um recurso global)"
+            ],
+            "Save key": [
+                "Salvar chave"
+            ],
+            "Check my DeepL usage": [
+                "Verificar meu uso do DeepL"
+            ],
+            "%1$s of %2$s characters used this billing period.": [
+                "%1$s de %2$s caracteres usados neste per\u00edodo de cobran\u00e7a."
+            ],
+            "Which engine translates": [
+                "Qual motor traduz"
+            ],
+            "No engine is set up yet. Save a key above (or set up an AI model) to start translating.": [
+                "Nenhum mecanismo foi configurado ainda. Salve uma chave acima (ou configure um modelo de IA) para come\u00e7ar a traduzir."
+            ],
+            "Default engine": [
+                "Mecanismo padr\u00e3o"
+            ],
+            "A different engine per language, automatic fallback and monthly spending caps are Tranzly Pro features.": [
+                "Um motor diferente por idioma, fallback autom\u00e1tico e limites de gastos mensais s\u00e3o recursos do Tranzly Pro."
+            ],
+            "Engine for %s": [
+                "Mecanismo para %s"
+            ],
+            "The default engine": [
+                "O mecanismo padr\u00e3o"
+            ],
+            "If an engine fails or reaches a limit, try these next, in this order": [
+                "Se um motor falhar ou atingir um limite, tente estes a seguir, nesta ordem"
+            ],
+            "Monthly spending caps": [
+                "Limites de gastos mensais"
+            ],
+            "When an engine reaches its cap, nothing more is sent to it until next month and the failed-translation report says why. Leave empty for no cap.": [
+                "Quando um motor atinge o seu limite, nada mais \u00e9 enviado para ele at\u00e9 o m\u00eas que vem e o relat\u00f3rio de tradu\u00e7\u00e3o falhada diz o motivo. Deixe em vazio para nenhum limite."
+            ],
+            "%1$s (spent this month: $%2$s)": [
+                "%1$s (gasto este m\u00eas: $%2$s)"
+            ],
+            "Save caps": [
+                "Salvar mai\u00fasculas"
+            ],
+            "Glossary and words never translated": [
+                "Gloss\u00e1rio e palavras nunca traduzidas"
+            ],
+            "Never translate these words (one per line)": [
+                "Nunca traduza estas palavras"
+            ],
+            "Brand and product names stay exactly as they are, with every engine.": [
+                "Os nomes de marcas e produtos permanecem exatamente como est\u00e3o, em qualquer mecanismo."
+            ],
+            "Preferred translations and tone per language are Tranzly Pro features.": [
+                "Tradu\u00e7\u00f5es preferidas e tom por idioma s\u00e3o recursos do Tranzly Pro."
+            ],
+            "Preferred translations (one per line: term = translation)": [
+                "Tradu\u00e7\u00f5es preferidas (uma por linha: termo = tradu\u00e7\u00e3o)"
+            ],
+            "Formality": [
+                "Formalidade"
+            ],
+            "Default": [
+                "Padr\u00e3o"
+            ],
+            "Formal": [
+                "Formal"
+            ],
+            "Informal": [
+                "Informal"
+            ],
+            "Style instructions (audience, brand voice)": [
+                "Instru\u00e7\u00f5es de estilo (p\u00fablico, tom da marca)"
+            ],
+            "Save glossary": [
+                "Salvar gloss\u00e1rio"
+            ],
+            "Settings": [
+                "Configura\u00e7\u00f5es"
+            ],
+            "Translation engine": [
+                "Mecanismo de tradu\u00e7\u00e3o"
+            ],
+            "What Tranzly translates on this site": [
+                "O que o Tranzly traduz neste site"
+            ],
+            "found, translated with your content": [
+                "encontrado, traduzido com o seu conte\u00fado"
+            ],
+            "not on this site": [
+                "n\u00e3o est\u00e1 neste site"
+            ],
+            "With Tranzly Pro: Elementor, Bricks, Divi, Beaver Builder, Oxygen and WPBakery pages; everything in WooCommerce, with prices in the visitor\u2019s currency; the SEO fields of Yoast SEO, Rank Math, SEOPress and All in One SEO; ACF, Meta Box and Pods fields; forms and their e-mails; your theme\u2019s and plugins\u2019 own text; and comments and reviews.": [
+                "Com o Tranzly Pro: p\u00e1ginas do Elementor, Bricks, Divi, Beaver Builder, Oxygen e WPBakery; tudo no WooCommerce, com pre\u00e7os na moeda do visitante; os campos de SEO do Yoast SEO, Rank Math, SEOPress e All in One SEO; campos do ACF, Meta Box e Pods; formul\u00e1rios e seus e-mails; o texto pr\u00f3prio do seu tema e dos seus plugins; e coment\u00e1rios e avalia\u00e7\u00f5es."
+            ],
+            "Shop text and e-mails": [
+                "Textos e e-mails da loja"
+            ],
+            "E-mail subjects and headings, payment and shipping method names, and the checkout notices. Each order\u2019s e-mails go out in the language it was placed in.": [
+                "Assuntos de e-mail e cabe\u00e7alhos, nomes de m\u00e9todos de pagamento e envio, e os avisos de finaliza\u00e7\u00e3o de compra. Os e-mails de cada pedido s\u00e3o enviados no idioma em que ele foi realizado."
+            ],
+            "Forms and their e-mails": [
+                "Formul\u00e1rios e seus e-mails"
+            ],
+            "Every form keeps one list of entries; its labels, buttons, messages and e-mails appear in the visitor\u2019s language.": [
+                "Cada formul\u00e1rio mant\u00e9m uma lista de entradas; seus r\u00f3tulos, bot\u00f5es, mensagens e e-mails aparecem no idioma do visitante."
+            ],
+            "Saved.": [
+                "Salvo."
+            ],
+            "No ACF, Meta Box or Pods fields are defined yet.": [
+                "Nenhum campo ACF, Meta Box ou Pods foi definido ainda."
+            ],
+            "Field": [
+                "Campo"
+            ],
+            "Where": [
+                "Onde"
+            ],
+            "In a translation": [
+                "Em uma tradu\u00e7\u00e3o"
+            ],
+            "What happens to %s in a translation": [
+                "O que acontece com %s em uma tradu\u00e7\u00e3o"
+            ],
+            "Translate it": [
+                "Traduzir"
+            ],
+            "Copy it as it is": [
+                "Copie como est\u00e1"
+            ],
+            "Leave it empty": [
+                "Deixe em branco"
+            ],
+            "The shop\u2019s currency": [
+                "A moeda da loja"
+            ],
+            "Currencies": [
+                "Moedas"
+            ],
+            "Show prices in other currencies (the shop\u2019s own is %s)": [
+                "Mostrar pre\u00e7os em outras moedas (a da pr\u00f3pria loja \u00e9 %s)"
+            ],
+            "Exchange rates": [
+                "Taxas de c\u00e2mbio"
+            ],
+            "Rates last updated %s.": [
+                "Taxas atualizadas pela \u00faltima vez em %s."
+            ],
+            "Rates have not been fetched yet.": [
+                "As taxas ainda n\u00e3o foram obtidas."
+            ],
+            "Update the rates now": [
+                "Atualizar as taxas agora"
+            ],
+            "New currency": [
+                "Nova moeda"
+            ],
+            "Choose\u2026": [
+                "Escolher\u2026"
+            ],
+            "Rate (per 1 %s)": [
+                "Taxa (por 1 %s)"
+            ],
+            "Typing a rate keeps it: the daily update will not change it.": [
+                "Digitar uma taxa a mant\u00e9m: a atualiza\u00e7\u00e3o di\u00e1ria n\u00e3o a alterar\u00e1."
+            ],
+            "Rounding": [
+                "Arredondamento"
+            ],
+            "None": [
+                "Nenhum"
+            ],
+            "Round up": [
+                "Arredondar para cima"
+            ],
+            "Round to the nearest": [
+                "Arredondar para o mais pr\u00f3ximo"
+            ],
+            "Round down": [
+                "Arredondar para baixo"
+            ],
+            "Round to (for example 1, 0.05 or 10)": [
+                "Arredondar para (por exemplo 1, 0.05 ou 10)"
+            ],
+            "Prices end in (for example 0.99)": [
+                "Os pre\u00e7os terminam em (por exemplo 0,99)"
+            ],
+            "Add a currency": [
+                "Adicionar moeda"
+            ],
+            "Which visitors see which currency": [
+                "Quais visitantes veem qual moeda"
+            ],
+            "By country: two-letter country code (for example CH)": [
+                "Por pa\u00eds: c\u00f3digo de pa\u00eds de duas letras (por exemplo, CH)"
+            ],
+            "Visitors from %s": [
+                "Visitantes de %s"
+            ],
+            "Let visitors choose (shortcode [tranzly_currency_switcher])": [
+                "Permita que os visitantes escolham (shortcode [tranzly_currency_switcher])"
+            ],
+            "Prices now depend on a cookie or on the visitor\u2019s country: make sure your page cache varies by the \"tranzly_currency\" cookie, or excludes shop pages.": [
+                "Os pre\u00e7os agora dependem de um cookie ou do pa\u00eds do visitante: certifique-se de que o cache da sua p\u00e1gina varie de acordo com o cookie \"tranzly_currency\" ou exclua as p\u00e1ginas da loja."
+            ],
+            "Save currencies": [
+                "Salvar moedas"
+            ],
+            "The words your theme and plugins print themselves (buttons, labels). Read a theme or plugin once, then translate its text here; your translation wins over the plugin\u2019s own.": [
+                "As palavras que seu tema e seus plugins exibem por conta pr\u00f3pria (bot\u00f5es, r\u00f3tulos). Leia um tema ou plugin uma vez e traduza o texto dele aqui; sua tradu\u00e7\u00e3o prevalece sobre a do pr\u00f3prio plugin."
+            ],
+            "%d texts": [
+                "%d textos"
+            ],
+            "not read yet": [
+                "n\u00e3o lido ainda"
+            ],
+            "Read again": [
+                "Ler novamente"
+            ],
+            "Read its text": [
+                "Ler seu texto"
+            ],
+            "Job started with %d translations to do. It runs in the background: you can close this page.": [
+                "Tarefa iniciada com %d tradu\u00e7\u00f5es para fazer. Ela \u00e9 executada em segundo plano: voc\u00ea pode fechar esta p\u00e1gina."
+            ],
+            "Queued again.": [
+                "Novamente na fila."
+            ],
+            "Running": [
+                "Executando"
+            ],
+            "Finished": [
+                "Conclu\u00eddo"
+            ],
+            "Set up a translation engine in the Engines tab first.": [
+                "Configure um mecanismo de tradu\u00e7\u00e3o na aba Mecanismos primeiro."
+            ],
+            "Translate every": [
+                "Traduzir tudo"
+            ],
+            "Into": [
+                "Para"
+            ],
+            "With": [
+                "Com"
+            ],
+            "Each language\u2019s own engine": [
+                "O pr\u00f3prio mecanismo de cada idioma"
+            ],
+            "Publish the translations (otherwise they are saved as drafts)": [
+                "Publique as tradu\u00e7\u00f5es (caso contr\u00e1rio, elas ser\u00e3o salvas como rascunhos)"
+            ],
+            "Estimate the cost": [
+                "Estimar o custo"
+            ],
+            "%1$d posts, %2$s characters. The price for this engine is not known in advance.": [
+                "%1$d publica\u00e7\u00f5es, %2$s caracteres. O pre\u00e7o deste mecanismo n\u00e3o \u00e9 conhecido antecipadamente."
+            ],
+            "%1$d posts, %2$s characters: about $%3$s on your own account.": [
+                "%1$d posts, %2$s caracteres: cerca de $%3$s na sua pr\u00f3pria conta."
+            ],
+            "Start translating": [
+                "Iniciar tradu\u00e7\u00e3o"
+            ],
+            "Jobs": [
+                "Tarefas"
+            ],
+            "No translation jobs yet.": [
+                "Nenhum trabalho de tradu\u00e7\u00e3o ainda."
+            ],
+            "Job %1$d \u2014 %2$s": [
+                "Tarefa %1$d \u2014 %2$s"
+            ],
+            "%1$d of %2$d translated, %3$d failed, %4$d skipped (protected or already in that language)": [
+                "%1$d de %2$d traduzido, %3$d com falha, %4$d ignorado (protegido ou j\u00e1 nesse idioma)"
+            ],
+            "Stop this job": [
+                "Parar esta tarefa"
+            ],
+            "See what failed and why": [
+                "Veja o que falhou e o porqu\u00ea"
+            ],
+            "Content": [
+                "Conte\u00fado"
+            ],
+            "Language": [
+                "Idioma"
+            ],
+            "What went wrong": [
+                "O que deu errado"
+            ],
+            "Fix it": [
+                "Corrigir"
+            ],
+            "Retry with": [
+                "Tentar novamente com"
+            ],
+            "The same engine": [
+                "O mesmo mecanismo"
+            ],
+            "Retry": [
+                "Tentar novamente"
+            ],
+            "Translate by hand": [
+                "Traduzir manualmente"
+            ],
+            "Menus saved.": [
+                "Menus salvos."
+            ],
+            "%d texts translated.": [
+                "%d textos traduzidos."
+            ],
+            "Saved. Your corrections are protected from machine translation.": [
+                "Salvo. Suas corre\u00e7\u00f5es est\u00e3o protegidas contra tradu\u00e7\u00e3o autom\u00e1tica."
+            ],
+            "The same menu, translated": [
+                "O mesmo menu, traduzido"
+            ],
+            "A separate menu per language": [
+                "Um menu separado por idioma"
+            ],
+            "By default each menu is translated: its links lead to the translated pages, with their titles. Choose a menu of its own for a language here instead.": [
+                "Por padr\u00e3o, cada menu \u00e9 traduzido: seus links levam \u00e0s p\u00e1ginas traduzidas, com seus t\u00edtulos. Escolha aqui um menu pr\u00f3prio para um idioma."
+            ],
+            "Shared text": [
+                "Texto compartilhado"
+            ],
+            "Which text": [
+                "Qual texto"
+            ],
+            "Menu labels": [
+                "R\u00f3tulos do menu"
+            ],
+            "Site title, tagline and widgets": [
+                "T\u00edtulo do site, slogan e widgets"
+            ],
+            "Templates, headers, footers and patterns": [
+                "Modelos, cabe\u00e7alhos, rodap\u00e9s e padr\u00f5es"
+            ],
+            "Translate the missing text": [
+                "Traduzir o texto ausente"
+            ],
+            "There is no text to translate here.": [
+                "N\u00e3o h\u00e1 texto para traduzir aqui."
+            ],
+            "Corrected by a person, protected": [
+                "Corrigido por uma pessoa, protegido"
+            ],
+            "Save corrections": [
+                "Salvar corre\u00e7\u00f5es"
+            ],
+            "Languages and settings": [
+                "Idiomas e configura\u00e7\u00f5es"
+            ],
+            "Engines": [
+                "Mecanismos"
+            ],
+            "Translation jobs": [
+                "Trabalhos de tradu\u00e7\u00e3o"
+            ],
+            "Addresses and SEO": [
+                "Endere\u00e7os e SEO"
+            ],
+            "Language switchers": [
+                "Seletores de idioma"
+            ],
+            "SEO audit": [
+                "Auditoria de SEO"
+            ],
+            "Menus and shared text": [
+                "Menus e texto compartilhado"
+            ],
+            "Translation status": [
+                "Status da tradu\u00e7\u00e3o"
+            ],
+            "Integrations": [
+                "Integra\u00e7\u00f5es"
+            ],
+            "No meta description": [
+                "Sem meta descri\u00e7\u00e3o"
+            ],
+            "A language version visitors cannot open (draft, private or password)": [
+                "Uma vers\u00e3o de idioma que os visitantes n\u00e3o podem abrir (rascunho, privada ou protegida por senha)"
+            ],
+            "The address still uses the original words": [
+                "O endere\u00e7o ainda usa as palavras originais"
+            ],
+            "Still holds the original text": [
+                "Ainda mant\u00e9m o texto original"
+            ],
+            "The multilingual SEO audit is part of Tranzly Pro. It finds missing meta descriptions, broken hreflang, untranslated addresses and duplicate content, per language.": [
+                "A auditoria de SEO multil\u00edngue faz parte do Tranzly Pro. Ela encontra meta descri\u00e7\u00f5es ausentes, hreflang quebrado, endere\u00e7os n\u00e3o traduzidos e conte\u00fado duplicado, por idioma."
+            ],
+            "Language to audit": [
+                "Idioma para auditar"
+            ],
+            "Run the audit": [
+                "Executar a auditoria"
+            ],
+            "Check the next pages": [
+                "Verificar as pr\u00f3ximas p\u00e1ginas"
+            ],
+            "%1$d pages checked, %2$d problems found.": [
+                "%1$d p\u00e1ginas verificadas, %2$d problemas encontrados."
+            ],
+            "The whole language has been checked.": [
+                "Todo o idioma foi verificado."
+            ],
+            "Page": [
+                "P\u00e1gina"
+            ],
+            "Problem": [
+                "Problema"
+            ],
+            "Job %1$d started: %2$d pages are being translated in the background. Follow it in Translation jobs.": [
+                "Tarefa %1$d iniciada: %2$d p\u00e1ginas est\u00e3o sendo traduzidas em segundo plano. Acompanhe em Trabalhos de tradu\u00e7\u00e3o."
+            ],
+            "%d translations are being checked in the background. Scores appear here as they arrive.": [
+                "%d tradu\u00e7\u00f5es est\u00e3o sendo verificadas em segundo plano. As pontua\u00e7\u00f5es aparecem aqui \u00e0 medida que chegam."
+            ],
+            "Missing": [
+                "Ausente"
+            ],
+            "Out of date": [
+                "Desatualizado"
+            ],
+            "Translated": [
+                "Traduzido"
+            ],
+            "Edited by a person": [
+                "Editado por uma pessoa"
+            ],
+            "Machine translated": [
+                "Traduzido por m\u00e1quina"
+            ],
+            "Waiting for review": [
+                "Aguardando revis\u00e3o"
+            ],
+            "Needs a human look": [
+                "Necessita de revis\u00e3o humana"
+            ],
+            "Everything": [
+                "Tudo"
+            ],
+            "Up to date": [
+                "Atualizado"
+            ],
+            "Tranzly is still working out which older translations are out of date. The \"out of date\" numbers will grow while it does.": [
+                "O Tranzly ainda est\u00e1 determinando quais tradu\u00e7\u00f5es mais antigas est\u00e3o desatualizadas. Os n\u00fameros de \"desatualizadas\" aumentar\u00e3o enquanto isso \u00e9 feito."
+            ],
+            "Content type": [
+                "Tipo de conte\u00fado"
+            ],
+            "All content": [
+                "Todo o conte\u00fado"
+            ],
+            "Average quality": [
+                "Qualidade m\u00e9dia"
+            ],
+            "%1$d translated (%2$d%%)": [
+                "%1$d traduzidos (%2$d%%)"
+            ],
+            "Show": [
+                "Exibir"
+            ],
+            "Translate everything missing": [
+                "Traduzir tudo o que falta"
+            ],
+            "Update everything out of date": [
+                "Atualize tudo o que estiver desatualizado"
+            ],
+            "Check the quality with AI": [
+                "Verifique a qualidade com IA"
+            ],
+            "Translate the low-scoring pages again": [
+                "Traduzir as p\u00e1ginas de baixa pontua\u00e7\u00e3o novamente"
+            ],
+            "Nothing here.": [
+                "Nada aqui."
+            ],
+            "Quality": [
+                "Qualidade"
+            ],
+            "by a person": [
+                "por uma pessoa"
+            ],
+            "waiting for review": [
+                "aguardando revis\u00e3o"
+            ],
+            "Show more": [
+                "Mostrar mais"
+            ],
+            "Bulk translate the whole site (Pro)": [
+                "Tradu\u00e7\u00e3o em massa de todo o site (Pro)"
+            ],
+            "With Tranzly Pro, choose content types and languages, see the estimate, and translate the whole site in one go.": [
+                "Com o Tranzly Pro, escolha os tipos de conte\u00fado e idiomas, visualize a estimativa e traduza o site inteiro de uma s\u00f3 vez."
+            ],
+            "%d background jobs started, one per language. Follow them in Translation jobs.": [
+                "%d tarefas em segundo plano iniciadas, uma por idioma. Acompanhe-as em Trabalhos de tradu\u00e7\u00e3o."
+            ],
+            "Content types": [
+                "Tipos de conte\u00fado"
+            ],
+            "What to translate": [
+                "O que traduzir"
+            ],
+            "Only what is missing": [
+                "Apenas o que falta"
+            ],
+            "Only what is out of date": [
+                "Apenas o que estiver desatualizado"
+            ],
+            "Everything (pages edited by a person stay as they are)": [
+                "Tudo (as p\u00e1ginas editadas por uma pessoa permanecem como est\u00e3o)"
+            ],
+            "Estimate": [
+                "Estimar"
+            ],
+            "%1$d pages, %2$s characters. This engine does not publish a price.": [
+                "%1$d p\u00e1ginas, %2$s caracteres. Este mecanismo n\u00e3o publica um pre\u00e7o."
+            ],
+            "%1$d pages, %2$s characters, about $%3$s.": [
+                "%1$d p\u00e1ginas, %2$s caracteres, cerca de $%3$s."
+            ],
+            "Find a text": [
+                "Localizar um texto"
+            ],
+            "%d more: type in \"Find a text\" to narrow the list.": [
+                "mais %d: digite em \"Localizar um texto\" para restringir a lista."
+            ],
+            "A small button in a corner of every page, on any theme, with no set-up.": [
+                "Um pequeno bot\u00e3o em um canto de cada p\u00e1gina, em qualquer tema, sem necessidade de configura\u00e7\u00e3o."
+            ],
+            "Off": [
+                "Desligado"
+            ],
+            "Bottom corner, end side": [
+                "Canto inferior, extremidade lateral"
+            ],
+            "Bottom corner, start side": [
+                "Canto inferior, lado inicial"
+            ],
+            "Top corner, end side": [
+                "Canto superior, extremidade lateral"
+            ],
+            "Top corner, start side": [
+                "Canto superior, lado inicial"
+            ],
+            "Switcher around the content": [
+                "Alternador ao redor do conte\u00fado"
+            ],
+            "Add a switcher to every post and page": [
+                "Adicionar um seletor a cada postagem e p\u00e1gina"
+            ],
+            "Before the content": [
+                "Antes do conte\u00fado"
+            ],
+            "After the content": [
+                "Ap\u00f3s o conte\u00fado"
+            ],
+            "Other ways to add a switcher": [
+                "Outras maneiras de adicionar um alternador"
+            ],
+            "Block editor and site editor: the \u201cLanguage switcher\u201d block, with five designs.": [
+                "Editor de blocos e editor de sites: o bloco \u201cSeletor de idioma\u201d, com cinco designs."
+            ],
+            "Page Builder Sandwich: the \u201cLanguage switcher\u201d element.": [
+                "Page Builder Sandwich: o elemento \u201cLanguage switcher\u201d."
+            ],
+            "Menus: Appearance \u2192 Menus \u2192 \u201cLanguage switcher\u201d box.": [
+                "Menus: Apar\u00eancia \u2192 Menus \u2192 Caixa \u201cLanguage switcher\u201d."
+            ],
+            "Sidebars: the \u201cLanguage switcher\u201d widget.": [
+                "Barras laterais: o widget \"Seletor de idioma\"."
+            ],
+            "Anywhere else, the shortcode:": [
+                "Qualquer outro lugar, o shortcode:"
+            ],
+            "Elementor and Bricks: the \u201cLanguage switcher\u201d widget in each builder.": [
+                "Elementor e Bricks: o widget \u201cLanguage switcher\u201d em cada construtor."
+            ],
+            "Elementor and Bricks widgets are part of Tranzly Pro.": [
+                "Os widgets do Elementor e do Bricks fazem parte do Tranzly Pro."
+            ],
+            "Save": [
+                "Salvar"
+            ],
+            "A folder per language: example.com\/de\/": [
+                "Uma pasta por idioma: example.com\/de\/"
+            ],
+            "A subdomain per language: de.example.com": [
+                "Um subdom\u00ednio por idioma: de.example.com"
+            ],
+            "A separate domain per language: example.de": [
+                "Um dom\u00ednio separado por idioma: example.de"
+            ],
+            "A query parameter: example.com\/?lang=de (older sites)": [
+                "Um par\u00e2metro de consulta: example.com\/?lang=de (sites mais antigos)"
+            ],
+            "Category": [
+                "Categoria"
+            ],
+            "Tag": [
+                "Marcador"
+            ],
+            "Product": [
+                "Produto"
+            ],
+            "Product category": [
+                "Categoria de produto"
+            ],
+            "Product tag": [
+                "Marcador do produto"
+            ],
+            "Saved. Your language addresses have changed as shown below.": [
+                "Salvo. Seus endere\u00e7os de idioma foram alterados conforme mostrado abaixo."
+            ],
+            "Language in the address": [
+                "Idioma no endere\u00e7o"
+            ],
+            "How visitors and search engines reach each language": [
+                "Como os visitantes e os mecanismos de busca encontram cada idioma"
+            ],
+            "Address word for %s": [
+                "Palavra de endere\u00e7o para %s"
+            ],
+            "The default language has no word in its addresses.": [
+                "O idioma padr\u00e3o n\u00e3o possui nenhuma palavra em seus endere\u00e7os."
+            ],
+            "Domain for %s (optional)": [
+                "Dom\u00ednio para %s (opcional)"
+            ],
+            "Point the domain at this site first. A language with no domain uses a folder on your main domain.": [
+                "Aponte o dom\u00ednio para este site primeiro. Um idioma sem dom\u00ednio usa uma pasta no seu dom\u00ednio principal."
+            ],
+            "Where each language lives now": [
+                "Onde cada idioma vive agora"
+            ],
+            "Translated address words": [
+                "Palavras de endere\u00e7o traduzidas"
+            ],
+            "Page and post addresses come from their translated titles. Here you translate the fixed words, so \/de\/kategorie\/ replaces \/de\/category\/.": [
+                "Os endere\u00e7os de p\u00e1ginas e publica\u00e7\u00f5es v\u00eam de seus t\u00edtulos traduzidos. Aqui voc\u00ea traduz as palavras fixas, ent\u00e3o \/de\/kategorie\/ substitui \/de\/category\/."
+            ],
+            "%1$s (now \u201c%2$s\u201d)": [
+                "%1$s (agora \u201c%2$s\u201d)"
+            ],
+            "Search engines and visitors": [
+                "Mecanismos de busca e visitantes"
+            ],
+            "Offer visitors their own language with a small banner (never a redirect)": [
+                "Ofere\u00e7a aos visitantes o pr\u00f3prio idioma deles com um pequeno banner (nunca um redirecionamento)"
+            ],
+            "Hide untranslated pages from search engines (noindex)": [
+                "Ocultar p\u00e1ginas n\u00e3o traduzidas dos mecanismos de busca (noindex)"
+            ],
+            "A translation that still holds the original text is kept out of search results until it is translated.": [
+                "Uma tradu\u00e7\u00e3o que ainda cont\u00e9m o texto original fica de fora dos resultados de pesquisa at\u00e9 que seja traduzida."
+            ],
+            "Part of Tranzly Pro.": [
+                "Parte do Tranzly Pro."
+            ],
+            "Tranzly adds hreflang links (with x-default), the page language and direction, and every language to your sitemap:": [
+                "O Tranzly adiciona links hreflang (com x-default), o idioma e a dire\u00e7\u00e3o da p\u00e1gina e todos os idiomas ao seu sitemap:"
+            ],
+            "Working together with: %s.": [
+                "Trabalhando em conjunto com: %s."
+            ],
+            "Each address word is 2 to 12 lowercase letters, digits or hyphens.": [
+                "Cada palavra de endere\u00e7o tem de 2 a 12 letras min\u00fasculas, d\u00edgitos ou hifens."
+            ],
+            "Auto-translate on update, reviewer roles, XLIFF export for translators, switching from WPML, Polylang or TranslatePress and the AI quality check come with Tranzly Pro.": [
+                "A tradu\u00e7\u00e3o autom\u00e1tica na atualiza\u00e7\u00e3o, pap\u00e9is de revisor, exporta\u00e7\u00e3o XLIFF para tradutores, migra\u00e7\u00e3o do WPML, Polylang ou TranslatePress e a verifica\u00e7\u00e3o de qualidade por IA v\u00eam inclu\u00eddos no Tranzly Pro."
+            ],
+            "When an original changes": [
+                "Quando um original for alterado"
+            ],
+            "When a page is edited": [
+                "Quando uma p\u00e1gina \u00e9 editada"
+            ],
+            "Mark its translations out of date": [
+                "Marcar suas tradu\u00e7\u00f5es como desatualizadas"
+            ],
+            "Translate its translations again in the background": [
+                "Traduzir suas tradu\u00e7\u00f5es novamente em segundo plano"
+            ],
+            "Do nothing": [
+                "N\u00e3o fazer nada"
+            ],
+            "A translation a person edited is never overwritten; it is marked out of date instead.": [
+                "Uma tradu\u00e7\u00e3o editada por uma pessoa nunca \u00e9 sobrescrita; em vez disso, ela \u00e9 marcada como desatualizada."
+            ],
+            "Translate new pages into every language when they are published": [
+                "Traduza novas p\u00e1ginas para todos os idiomas quando forem publicadas"
+            ],
+            "A second AI model reads each translation beside its original, scores it and names the mistakes. It uses your own AI key from the AI settings. Start a check from Translation status.": [
+                "Um segundo modelo de intelig\u00eancia artificial l\u00ea cada tradu\u00e7\u00e3o ao lado de seu original, pontua-a e aponta os erros. Ele usa sua pr\u00f3pria chave de IA nas configura\u00e7\u00f5es de IA. Inicie uma verifica\u00e7\u00e3o a partir de Status da tradu\u00e7\u00e3o."
+            ],
+            "AI provider": [
+                "Provedor de IA"
+            ],
+            "The AI settings\u2019 general model": [
+                "O modelo geral das configura\u00e7\u00f5es de IA"
+            ],
+            "Recommended": [
+                "Recomendado"
+            ],
+            "A page needs a human look below this score": [
+                "Uma p\u00e1gina precisa de uma revis\u00e3o humana abaixo desta pontua\u00e7\u00e3o"
+            ],
+            "Publish only translations a reviewer approved": [
+                "Publique apenas tradu\u00e7\u00f5es aprovadas por um revisor"
+            ],
+            "Give people the Translator role (edits translations, never the originals, cannot publish) or the Translation reviewer role (also approves). Reviewers also find everything waiting in the Posts and Pages lists under \u201cPending\u201d; publishing one there approves it.": [
+                "Atribua \u00e0s pessoas a fun\u00e7\u00e3o de Tradutor (edita tradu\u00e7\u00f5es, nunca os originais, n\u00e3o pode publicar) ou a fun\u00e7\u00e3o de Revisor de tradu\u00e7\u00e3o (tamb\u00e9m aprova). Os revisores tamb\u00e9m encontram tudo aguardando nas listas de Posts e P\u00e1ginas em \"Pendente\"; publicar um item l\u00e1 o aprova."
+            ],
+            "Manage users": [
+                "Gerenciar usu\u00e1rios"
+            ],
+            "Nothing is waiting for review.": [
+                "Nada aguarda revis\u00e3o."
+            ],
+            "Note for the translator (optional)": [
+                "Nota para o tradutor (opcional)"
+            ],
+            "Read side by side": [
+                "Ler lado a lado"
+            ],
+            "Approve": [
+                "Aprovar"
+            ],
+            "Ask for changes": [
+                "Solicitar altera\u00e7\u00f5es"
+            ],
+            "%d translations imported and protected from machine translation.": [
+                "%d tradu\u00e7\u00f5es importadas e protegidas contra tradu\u00e7\u00e3o autom\u00e1tica."
+            ],
+            "Export and import for translators": [
+                "Exportar e importar para tradutores"
+            ],
+            "Not translated yet": [
+                "Ainda n\u00e3o traduzido"
+            ],
+            "Already translated": [
+                "J\u00e1 traduzido"
+            ],
+            "Format": [
+                "Formatar"
+            ],
+            "XLIFF 1.2 (translation tools)": [
+                "XLIFF 1.2 (ferramentas de tradu\u00e7\u00e3o)"
+            ],
+            "CSV (spreadsheets)": [
+                "CSV (planilhas)"
+            ],
+            "Download the file": [
+                "Baixar o arquivo"
+            ],
+            "Import a translated file": [
+                "Importar um arquivo traduzido"
+            ],
+            "Undone: %1$d links removed, %2$d imported pages deleted.": [
+                "Desfeito: %1$d links removidos, %2$d p\u00e1ginas importadas exclu\u00eddas."
+            ],
+            "Dry run, nothing changed:": [
+                "Simula\u00e7\u00e3o, nada alterado:"
+            ],
+            "Imported:": [
+                "Importado:"
+            ],
+            "%1$d languages added, %2$d translations linked, %3$d pages built, %4$d texts.": [
+                "%1$d idiomas adicionados, %2$d tradu\u00e7\u00f5es vinculadas, %3$d p\u00e1ginas criadas, %4$d textos."
+            ],
+            "Switch the other plugin off first (its addresses and switchers would fight Tranzly). Its data stays where it is, so you can switch back; Undo removes exactly what the import added.": [
+                "Desative o outro plugin primeiro (os endere\u00e7os e seletores dele entrariam em conflito com o Tranzly). Os dados dele continuam onde est\u00e3o, para que voc\u00ea possa reativ\u00e1-lo; a op\u00e7\u00e3o Desfazer remove exatamente o que a importa\u00e7\u00e3o adicionou."
+            ],
+            "No data from this plugin on this site.": [
+                "Nenhum dado deste plugin neste site."
+            ],
+            "Languages: %s": [
+                "Idiomas: %s"
+            ],
+            "still active: switch it off first.": [
+                "ainda ativo: desative-o primeiro."
+            ],
+            "Dry run": [
+                "Simula\u00e7\u00e3o"
+            ],
+            "Import": [
+                "Importar"
+            ],
+            "Undo the import": [
+                "Desfazer a importa\u00e7\u00e3o"
+            ],
+            "Comments and product reviews": [
+                "Coment\u00e1rios e avalia\u00e7\u00f5es de produtos"
+            ],
+            "Each language keeps its own": [
+                "Cada idioma mant\u00e9m o seu pr\u00f3prio"
+            ],
+            "Show every language\u2019s comments on every version": [
+                "Mostrar os coment\u00e1rios de todos os idiomas em todas as vers\u00f5es"
+            ],
+            "Show them all, translated into the reader\u2019s language": [
+                "Exibir todas, traduzidas para o idioma do leitor"
+            ],
+            "Translating uses your translation engine for every approved comment. Spam and comments waiting for moderation are never sent.": [
+                "A tradu\u00e7\u00e3o usa seu mecanismo de tradu\u00e7\u00e3o para cada coment\u00e1rio aprovado. Spam e coment\u00e1rios aguardando modera\u00e7\u00e3o nunca s\u00e3o enviados."
+            ]
+        }
+    }
+}
