@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2026-09-30T11:22:23+00:00",
+    "translation-revision-date": "2026-10-01T13:18:36+00:00",
     "generator": "WP-CLI\/2.12.0",
     "source": "build\/settings.js",
     "domain": "messages",
@@ -85,9 +85,6 @@
             "No": [
                 "No"
             ],
-            "Other": [
-                "Altro"
-            ],
             "Sites": [
                 "Siti"
             ],
@@ -108,6 +105,45 @@
             ],
             "Theme and plugin text": [
                 "Tema e testo del plugin"
+            ],
+            "AI agents (MCP)": [
+                "Agenti IA (MCP)"
+            ],
+            "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do.": [
+                "Permetta ad assistenti di IA come Claude, Cursor o VS Code di lavorare a questo sito per Lei tramite MCP (Model Context Protocol). Effettuano l'accesso come utente WordPress con una password per applicazioni e possono fare esclusivamente ci\u00f2 che a quell'utente \u00e8 consentito fare."
+            ],
+            "AI agents need WordPress 6.9 or later. Update WordPress to use them.": [
+                "Gli agenti di intelligenza artificiale richiedono WordPress 6.9 o versioni successive. Aggiorna WordPress per poterli utilizzare."
+            ],
+            "Allow AI agents (MCP)": [
+                "Consenti agenti IA (MCP)"
+            ],
+            "Off: the tools below and their REST routes are not registered at all.": [
+                "Disattivato: gli strumenti sottostanti e le relative route REST non sono registrati del tutto."
+            ],
+            "Connection address (MCP endpoint)": [
+                "Indirizzo di connessione (endpoint MCP)"
+            ],
+            "Create an application password for your user": [
+                "Crea una password per l'applicazione per il tuo utente"
+            ],
+            "Add this to your AI app\u2019s MCP settings, with your username and that password:": [
+                "Aggiunga questo alle impostazioni MCP della sua applicazione di IA, inserendo il suo nome utente e quella password:"
+            ],
+            "VS Code: put the same entry under \"servers\" in .vscode\/mcp.json, not under \"mcpServers\".": [
+                "VS Code: inserire la stessa voce sotto \"servers\" in .vscode\/mcp.json, non sotto \"mcpServers\"."
+            ],
+            "Tools an AI agent can use here (%d):": [
+                "Strumenti che un agente IA pu\u00f2 utilizzare qui (%d):"
+            ],
+            "User guide: AI agents and MCP": [
+                "Guida utente: agenti IA e MCP"
+            ],
+            "Developer docs: abilities, REST and MCP": [
+                "Documentazione per sviluppatori: funzionalit\u00e0, REST e MCP"
+            ],
+            "Translation status": [
+                "Stato della traduzione"
             ],
             "Subdomains and separate domains per language are part of Tranzly Pro.": [
                 "I sottodomini e i domini separati per lingua fanno parte di Tranzly Pro."
@@ -361,9 +397,6 @@
             "only if you tick it: site details (WordPress and PHP versions, theme, plugins, an excerpt of the error log with passwords and e-mail addresses removed), which you can read before sending;": [
                 "solo se lo selezioni: i dettagli del sito (versioni di WordPress e PHP, tema, plugin, un estratto del registro degli errori con password e indirizzi email rimossi), che puoi leggere prima dell'invio;"
             ],
-            "only if you add them: logins for your site, stored encrypted and deleted 30 days after your request is closed.": [
-                "solo se li aggiunge Lei: i dati di accesso al Suo sito, memorizzati in modo crittografato ed eliminati 30 giorni dopo la chiusura della Sua richiesta."
-            ],
             "Privacy policy": [
                 "Informativa sulla privacy"
             ],
@@ -424,18 +457,6 @@
             "Your request could not be sent. Try again in a few minutes.": [
                 "Non \u00e8 stato possibile inviare la richiesta. Riprova tra qualche minuto."
             ],
-            "WordPress admin": [
-                "Amministratore WordPress"
-            ],
-            "File manager": [
-                "Gestione file"
-            ],
-            "cPanel": [
-                "cPanel"
-            ],
-            "FTP \/ SFTP": [
-                "FTP \/ SFTP"
-            ],
             "Feedback and feature requests": [
                 "Feedback e richieste di funzionalit\u00e0"
             ],
@@ -463,58 +484,8 @@
             "Loading\u2026": [
                 "Caricamento in corso\u2026"
             ],
-            "Logins for support (optional, stored encrypted)": [
-                "Credenziali per l'assistenza (facoltativo, memorizzate in modo crittografato)"
-            ],
-            "A login is only sent with its password. Leave a row out rather than half-filled.": [
-                "Un accesso viene inviato solo insieme alla sua password. Lascia una riga vuota piuttosto che riempirla a met\u00e0."
-            ],
-            "Login address": [
-                "Indirizzo di accesso"
-            ],
-            "Username": [
-                "Nome utente"
-            ],
-            "Password": [
-                "Password"
-            ],
-            "Add a login": [
-                "Aggiungi un accesso"
-            ],
-            "Create a temporary support login": [
-                "Crea un login di supporto temporaneo"
-            ],
-            "A separate user for our support team, without access to users, plugins installation or code editing. It is deleted automatically when it expires, or whenever you revoke it below.": [
-                "Un utente separato per il nostro team di supporto, senza accesso agli utenti, all'installazione di plugin o alla modifica del codice. Viene eliminato automaticamente alla scadenza o ogni volta che lo revochi qui sotto."
-            ],
-            "Yes, for %d day": [
-                "S\u00ec, per %d giorno",
-                "S\u00ec, per %d giorni",
-                "S\u00ec, per %d giorni"
-            ],
             "Send": [
                 "Invia"
-            ],
-            "The list could not be loaded.": [
-                "Impossibile caricare l'elenco."
-            ],
-            "That login could not be removed.": [
-                "Impossibile rimuovere quel login."
-            ],
-            "Temporary support logins": [
-                "Accessi di supporto temporanei"
-            ],
-            "None. Support can only log in to this site if you create a login here.": [
-                "Nessuno. Il supporto pu\u00f2 accedere a questo sito solo se si crea un account qui."
-            ],
-            "expired, being removed": [
-                "scaduto, in fase di rimozione"
-            ],
-            "expires %s": [
-                "scade %s"
-            ],
-            "Revoke now": [
-                "Revoca ora"
             ],
             "Step %1$d of %2$d": [
                 "Passaggio %1$d di %2$d"
@@ -584,12 +555,6 @@
             ],
             "Describe what happened. You choose whether to attach site information, and you can see exactly what it contains first.": [
                 "Descrivi cosa \u00e8 successo. Puoi scegliere se allegare le informazioni del sito e puoi vedere esattamente cosa contengono prima."
-            ],
-            "Temporary support access": [
-                "Accesso al supporto temporaneo"
-            ],
-            "If support needs to look inside your site, create a temporary login here. It deletes itself when it expires, and you can remove it at any time.": [
-                "Se l'assistenza ha bisogno di esaminare il Suo sito, crei qui un accesso temporaneo. Si elimina automaticamente alla scadenza e Lei pu\u00f2 rimuoverlo in qualsiasi momento."
             ],
             "Tell us what to build": [
                 "Diteci cosa realizzare"
@@ -738,27 +703,6 @@
             "A different engine per language, automatic fallback and monthly spending caps are Tranzly Pro features.": [
                 "Un motore diverso per lingua, il fallback automatico e i tetti di spesa mensili sono funzionalit\u00e0 di Tranzly Pro."
             ],
-            "Engine for %s": [
-                "Motore per %s"
-            ],
-            "The default engine": [
-                "Il motore predefinito"
-            ],
-            "If an engine fails or reaches a limit, try these next, in this order": [
-                "Se un motore si guasta o raggiunge un limite, prova questi passaggi nell'ordine indicato"
-            ],
-            "Monthly spending caps": [
-                "Limiti di spesa mensili"
-            ],
-            "When an engine reaches its cap, nothing more is sent to it until next month and the failed-translation report says why. Leave empty for no cap.": [
-                "Quando un motore raggiunge il suo limite, non gli viene inviato pi\u00f9 nulla fino al mese prossimo e il rapporto sulle traduzioni non riuscite ne spiega il motivo. Lasciare vuoto per nessun limite."
-            ],
-            "%1$s (spent this month: $%2$s)": [
-                "%1$s (speso questo mese: $%2$s)"
-            ],
-            "Save caps": [
-                "Salva maiuscole"
-            ],
             "Glossary and words never translated": [
                 "Glossario e parole mai tradotte"
             ],
@@ -770,24 +714,6 @@
             ],
             "Preferred translations and tone per language are Tranzly Pro features.": [
                 "Le traduzioni preferite e il tono per lingua sono funzionalit\u00e0 di Tranzly Pro."
-            ],
-            "Preferred translations (one per line: term = translation)": [
-                "Traduzioni preferite (una per riga: termine = traduzione)"
-            ],
-            "Formality": [
-                "Formalit\u00e0"
-            ],
-            "Default": [
-                "Predefinito"
-            ],
-            "Formal": [
-                "Formale"
-            ],
-            "Informal": [
-                "Informale"
-            ],
-            "Style instructions (audience, brand voice)": [
-                "Istruzioni di stile (pubblico, tono del marchio)"
             ],
             "Save glossary": [
                 "Salva glossario"
@@ -1088,9 +1014,6 @@
             ],
             "Menus and shared text": [
                 "Menu e testo condiviso"
-            ],
-            "Translation status": [
-                "Stato della traduzione"
             ],
             "Integrations": [
                 "Integrazioni"
@@ -1526,6 +1449,12 @@
             ],
             "Translating uses your translation engine for every approved comment. Spam and comments waiting for moderation are never sent.": [
                 "La traduzione utilizza il Suo motore di traduzione per ogni commento approvato. Lo spam e i commenti in attesa di moderazione non vengono mai inviati."
+            ],
+            "AI agents are allowed. Reload this page to see the tools.": [
+                "Gli agenti IA sono consentiti. Ricarica questa pagina per vedere gli strumenti."
+            ],
+            "AI agents are turned off. Their connection address no longer answers.": [
+                "Gli agenti AI sono disattivati. Il loro indirizzo di connessione non risponde pi\u00f9."
             ]
         }
     }

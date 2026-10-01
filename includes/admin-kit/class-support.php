@@ -35,9 +35,6 @@ final class Support {
 	/** Ticket kinds the API accepts. */
 	public const KINDS = array( 'help', 'bug', 'feedback', 'feature_request' );
 
-	/** Credential kinds the API accepts (temporary_access is added by this class only). */
-	public const CREDENTIAL_KINDS = array( 'wp_admin', 'file_manager', 'cpanel', 'ftp', 'other' );
-
 	/**
 	 * Has someone on this site agreed to send support data to Zinn Digital?
 	 *
@@ -69,9 +66,12 @@ final class Support {
 	 * File a ticket.
 	 *
 	 * @param array<string, mixed> $input Fields from the screen: kind, email, name, subject,
-	 *                                    message, diagnostics (bool), credentials (list),
-	 *                                    access_days (0 for none).
-	 * @return array{ok: bool, status: int, message: string, reference: string, priority: string, access: array<string, mixed>|null}
+	 *                                    message, diagnostics (bool).
+	 *
+	 * ⛔⛔ A ticket NEVER carries a login (WordPress.org review 2026-10-01, "Remote
+	 * administration"): no user is created and no credentials are sent. A `credentials` or
+	 * `access_days` field from an old screen is ignored.
+	 * @return array{ok: bool, status: int, message: string, reference: string, priority: string, access: null}
 	 */
 	public static function send( array $input ): array {
 		if ( ! self::has_consent() ) {
@@ -80,7 +80,7 @@ final class Support {
 		$kind    = in_array( $input['kind'] ?? '', self::KINDS, true ) ? (string) $input['kind'] : 'help';
 		$subject = trim( sanitize_text_field( (string) ( $input['subject'] ?? '' ) ) );
 		$message = trim( sanitize_textarea_field( (string) ( $input['message'] ?? '' ) ) );
-		$email   = sanitize_email( (string) ( $input['email'] ?? '' ) );
+		$email   = self::reply_address( (string) ( $input['email'] ?? '' ) );
 		$token   = Connection::token();
 		if ( '' === $subject || '' === $message ) {
 			return self::fail( 400, __( 'Write a subject and a message.', 'tranzly' ) );
@@ -88,33 +88,6 @@ final class Support {
 		if ( '' === $token && ! is_email( $email ) ) {
 			return self::fail( 400, __( 'Enter an e-mail address support can reply to.', 'tranzly' ) );
 		}
-
-		$credentials = self::credentials( (array) ( $input['credentials'] ?? array() ) );
-		$access      = null;
-		$days        = (int) ( $input['access_days'] ?? 0 );
-		$may_attach  = in_array( $kind, array( 'help', 'bug' ), true );
-		if ( ! $may_attach ) {
-			$credentials = array(); // Feedback and feature requests never carry access.
-			$days        = 0;
-		}
-		if ( $days > 0 ) {
-			$created = Temp_Access::create( $days );
-			if ( is_wp_error( $created ) ) {
-				$data = $created->get_error_data();
-
-				return self::fail( is_array( $data ) ? (int) ( $data['status'] ?? 400 ) : 400, $created->get_error_message() );
-			}
-			$access        = $created;
-			$credentials[] = array(
-				'kind'       => 'temporary_access',
-				'url'        => $created['url'],
-				'username'   => $created['username'],
-				'secret'     => $created['password'],
-				'notes'      => __( 'Temporary support access created by the site owner. It is deleted automatically when it expires.', 'tranzly' ),
-				'expires_at' => $created['expires_at'],
-			);
-		}
-
 		$licence = Licence::snapshot();
 		$body    = array(
 			'name'                => sanitize_text_field( (string) ( $input['name'] ?? '' ) ),
@@ -137,19 +110,11 @@ final class Support {
 		if ( $body['consent_diagnostics'] ) {
 			$body['diagnostics'] = Diagnostics::collect();
 		}
-		if ( array() !== $credentials ) {
-			$body['credentials'] = $credentials;
-		}
-
 		$result = Engine::call( 'POST', '/v1/plugin-support/tickets', $body, $token );
 		if ( ! $result['ok'] && 401 === $result['status'] && '' !== $token ) {
 			Connection::mark_revoked( 'connection_revoked' === $result['code'] ? 'revoked_by_zinn' : 'unknown_to_zinn' );
 		}
 		if ( ! $result['ok'] ) {
-			if ( null !== $access ) {
-				Temp_Access::revoke( (int) $access['user_id'] ); // Access that reached nobody must not linger.
-			}
-
 			// A 4xx is the site's own request and keeps its meaning (422, 429 …); anything from the
 			// far side failing, or not answering, is a 502 from this site, never its own 500.
 			$status = $result['status'] >= 400 && $result['status'] < 500 ? $result['status'] : 502;
@@ -163,45 +128,26 @@ final class Support {
 			'message'   => '',
 			'reference' => sanitize_text_field( (string) ( $result['body']['reference'] ?? '' ) ),
 			'priority'  => 'high' === ( $result['body']['priority'] ?? '' ) ? 'high' : 'normal',
-			'access'    => null === $access ? null : array(
-				'username'   => $access['username'],
-				'expires_at' => $access['expires_at'],
-			),
+			'access'    => null,
 		);
 	}
 
 	/**
-	 * The optional access details the owner typed, cleaned. Secrets are passed through as
-	 * typed (they are the point) and are never logged or stored on this site.
+	 * The reply address exactly as typed, or '' when it is not one plain address.
 	 *
-	 * @param array<int, mixed> $rows Rows from the screen.
-	 * @return array<int, array{kind: string, url: string, username: string, secret: string, notes: string}>
+	 * ⛔ sanitize_email() CLEANS an address rather than refusing it: "a@b.test\r\nBcc: c@d.test"
+	 * came back as the single address "a@b.testBccc@d.test", which passed is_email() and was sent
+	 * to support as the customer's reply address, so the answer went nowhere (D28904). An address
+	 * that sanitize_email() had to change is not the address the person meant: refuse it.
+	 *
+	 * @param string $raw What the screen sent.
+	 * @return string
 	 */
-	public static function credentials( array $rows ): array {
-		$out = array();
-		foreach ( array_slice( $rows, 0, 5 ) as $row ) {
-			if ( ! is_array( $row ) ) {
-				continue;
-			}
-			$kind   = in_array( $row['kind'] ?? '', self::CREDENTIAL_KINDS, true ) ? (string) $row['kind'] : 'other';
-			$secret = (string) ( $row['secret'] ?? '' );
-			$user   = sanitize_text_field( (string) ( $row['username'] ?? '' ) );
-			// The engine refuses a login with no secret, and a truncated password is a wrong
-			// one, so both are dropped here rather than sent to fail (engine limits: secret 2000,
-			// notes 1000 — `docs/plugins-overhaul/x1-x7-contract.md` §4).
-			if ( '' === $secret || mb_strlen( $secret ) > 2000 ) {
-				continue;
-			}
-			$out[] = array(
-				'kind'     => $kind,
-				'url'      => esc_url_raw( (string) ( $row['url'] ?? '' ) ),
-				'username' => mb_substr( $user, 0, 200 ),
-				'secret'   => $secret,
-				'notes'    => mb_substr( sanitize_textarea_field( (string) ( $row['notes'] ?? '' ) ), 0, 1000 ),
-			);
-		}
+	public static function reply_address( string $raw ): string {
+		$typed = trim( $raw );
+		$clean = sanitize_email( $typed );
 
-		return $out;
+		return ( '' !== $typed && $clean === $typed ) ? $clean : '';
 	}
 
 	/**

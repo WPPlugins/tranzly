@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2026-09-30T11:22:23+00:00",
+    "translation-revision-date": "2026-10-01T13:18:37+00:00",
     "generator": "WP-CLI\/2.12.0",
     "source": "build\/settings.js",
     "domain": "messages",
@@ -85,9 +85,6 @@
             "No": [
                 "Tidak"
             ],
-            "Other": [
-                "Lainnya"
-            ],
             "Sites": [
                 "Situs"
             ],
@@ -108,6 +105,45 @@
             ],
             "Theme and plugin text": [
                 "Teks tema dan plugin"
+            ],
+            "AI agents (MCP)": [
+                "Agen AI (MCP)"
+            ],
+            "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do.": [
+                "Biarkan asisten AI seperti Claude, Cursor, atau VS Code bekerja di situs ini untuk Anda melalui MCP (Model Context Protocol). Mereka masuk sebagai pengguna WordPress dengan kata sandi aplikasi dan hanya dapat melakukan apa yang diizinkan untuk dilakukan oleh pengguna tersebut."
+            ],
+            "AI agents need WordPress 6.9 or later. Update WordPress to use them.": [
+                "Agen AI memerlukan WordPress 6.9 atau yang lebih baru. Perbarui WordPress untuk menggunakannya."
+            ],
+            "Allow AI agents (MCP)": [
+                "Izinkan agen AI (MCP)"
+            ],
+            "Off: the tools below and their REST routes are not registered at all.": [
+                "Nonaktif: alat di bawah ini dan rute REST-nya sama sekali tidak terdaftar."
+            ],
+            "Connection address (MCP endpoint)": [
+                "Alamat koneksi (endpoint MCP)"
+            ],
+            "Create an application password for your user": [
+                "Buat kata sandi aplikasi untuk pengguna Anda"
+            ],
+            "Add this to your AI app\u2019s MCP settings, with your username and that password:": [
+                "Tambahkan ini ke pengaturan MCP aplikasi AI Anda, beserta nama pengguna dan kata sandi tersebut:"
+            ],
+            "VS Code: put the same entry under \"servers\" in .vscode\/mcp.json, not under \"mcpServers\".": [
+                "VS Code: letakkan entri yang sama di bawah \"servers\" di .vscode\/mcp.json, bukan di bawah \"mcpServers\"."
+            ],
+            "Tools an AI agent can use here (%d):": [
+                "Alat yang dapat digunakan oleh agen AI di sini (%d):"
+            ],
+            "User guide: AI agents and MCP": [
+                "Panduan pengguna: Agen AI dan MCP"
+            ],
+            "Developer docs: abilities, REST and MCP": [
+                "Dokumentasi pengembang: kemampuan, REST, dan MCP"
+            ],
+            "Translation status": [
+                "Status terjemahan"
             ],
             "Subdomains and separate domains per language are part of Tranzly Pro.": [
                 "Subdomain dan domain terpisah per bahasa merupakan bagian dari Tranzly Pro."
@@ -355,9 +391,6 @@
             "only if you tick it: site details (WordPress and PHP versions, theme, plugins, an excerpt of the error log with passwords and e-mail addresses removed), which you can read before sending;": [
                 "hanya jika Anda mencentangnya: detail situs (versi WordPress dan PHP, tema, plugin, kutipan log kesalahan dengan kata sandi dan alamat email yang dihapus), yang dapat Anda baca sebelum mengirim;"
             ],
-            "only if you add them: logins for your site, stored encrypted and deleted 30 days after your request is closed.": [
-                "hanya jika Anda menambahkannya: login untuk situs Anda, disimpan secara terenkripsi dan dihapus 30 hari setelah permintaan Anda ditutup."
-            ],
             "Privacy policy": [
                 "Kebijakan privasi"
             ],
@@ -418,18 +451,6 @@
             "Your request could not be sent. Try again in a few minutes.": [
                 "Permintaan Anda tidak dapat dikirim. Coba lagi dalam beberapa menit."
             ],
-            "WordPress admin": [
-                "WordPress admin"
-            ],
-            "File manager": [
-                "Pengelola file"
-            ],
-            "cPanel": [
-                "cPanel"
-            ],
-            "FTP \/ SFTP": [
-                "FTP \/ SFTP"
-            ],
             "Feedback and feature requests": [
                 "Masukan dan permintaan fitur"
             ],
@@ -457,56 +478,8 @@
             "Loading\u2026": [
                 "Memuat\u2026"
             ],
-            "Logins for support (optional, stored encrypted)": [
-                "Masuk untuk dukungan (opsional, disimpan secara terenkripsi)"
-            ],
-            "A login is only sent with its password. Leave a row out rather than half-filled.": [
-                "Masuk hanya dikirimkan dengan kata sandinya. Tinggalkan baris kosong daripada mengisinya setengah-setengah."
-            ],
-            "Login address": [
-                "Alamat masuk"
-            ],
-            "Username": [
-                "Nama Pengguna"
-            ],
-            "Password": [
-                "Kata Sandi"
-            ],
-            "Add a login": [
-                "Tambahkan login"
-            ],
-            "Create a temporary support login": [
-                "Buat login dukungan sementara"
-            ],
-            "A separate user for our support team, without access to users, plugins installation or code editing. It is deleted automatically when it expires, or whenever you revoke it below.": [
-                "Pengguna terpisah untuk tim dukungan kami, tanpa akses ke pengguna, instalasi plugin, atau pengeditan kode. Ini akan dihapus secara otomatis saat masa berlakunya habis, atau kapan pun Anda mencabutnya di bawah."
-            ],
-            "Yes, for %d day": [
-                "Ya, selama %d hari"
-            ],
             "Send": [
                 "Kirim"
-            ],
-            "The list could not be loaded.": [
-                "Daftar tidak dapat dimuat."
-            ],
-            "That login could not be removed.": [
-                "Login tersebut tidak dapat dihapus."
-            ],
-            "Temporary support logins": [
-                "Login dukungan sementara"
-            ],
-            "None. Support can only log in to this site if you create a login here.": [
-                "Tidak ada. Dukungan hanya dapat masuk ke situs ini jika Anda membuat login di sini."
-            ],
-            "expired, being removed": [
-                "kedaluwarsa, sedang dihapus"
-            ],
-            "expires %s": [
-                "kedaluwarsa %s"
-            ],
-            "Revoke now": [
-                "Cabut sekarang"
             ],
             "Step %1$d of %2$d": [
                 "Langkah %1$d dari %2$d"
@@ -576,12 +549,6 @@
             ],
             "Describe what happened. You choose whether to attach site information, and you can see exactly what it contains first.": [
                 "Jelaskan apa yang terjadi. Anda dapat memilih untuk melampirkan informasi situs, dan Anda dapat melihat dengan tepat apa isinya terlebih dahulu."
-            ],
-            "Temporary support access": [
-                "Akses dukungan sementara"
-            ],
-            "If support needs to look inside your site, create a temporary login here. It deletes itself when it expires, and you can remove it at any time.": [
-                "Jika dukungan perlu melihat ke dalam situs Anda, buatlah login sementara di sini. Login tersebut akan terhapus sendiri saat kedaluwarsa, dan Anda dapat menghapusnya kapan saja."
             ],
             "Tell us what to build": [
                 "Beritahu kami apa yang ingin dibangun"
@@ -730,27 +697,6 @@
             "A different engine per language, automatic fallback and monthly spending caps are Tranzly Pro features.": [
                 "Mesin yang berbeda untuk setiap bahasa, fallback otomatis, dan batas pengeluaran bulanan adalah fitur Tranzly Pro."
             ],
-            "Engine for %s": [
-                "Mesin untuk %s"
-            ],
-            "The default engine": [
-                "Mesin default"
-            ],
-            "If an engine fails or reaches a limit, try these next, in this order": [
-                "Jika sebuah mesin gagal atau mencapai batas, coba langkah-langkah berikut secara berurutan"
-            ],
-            "Monthly spending caps": [
-                "Batas pengeluaran bulanan"
-            ],
-            "When an engine reaches its cap, nothing more is sent to it until next month and the failed-translation report says why. Leave empty for no cap.": [
-                "Ketika mesin mencapai batasnya, tidak ada lagi yang dikirimkan ke mesin tersebut hingga bulan depan dan laporan penerjemahan yang gagal akan menjelaskan alasannya. Biarkan kosong jika tidak ada batas."
-            ],
-            "%1$s (spent this month: $%2$s)": [
-                "%1$s (digunakan bulan ini: $%2$s)"
-            ],
-            "Save caps": [
-                "Simpan batas"
-            ],
             "Glossary and words never translated": [
                 "Glosarium dan kata-kata yang tidak pernah diterjemahkan"
             ],
@@ -762,24 +708,6 @@
             ],
             "Preferred translations and tone per language are Tranzly Pro features.": [
                 "Terjemahan dan nada pilihan per bahasa adalah fitur Tranzly Pro."
-            ],
-            "Preferred translations (one per line: term = translation)": [
-                "Terjemahan pilihan (satu per baris: term = translation)"
-            ],
-            "Formality": [
-                "Formalitas"
-            ],
-            "Default": [
-                "Default"
-            ],
-            "Formal": [
-                "Formal"
-            ],
-            "Informal": [
-                "Tidak formal"
-            ],
-            "Style instructions (audience, brand voice)": [
-                "Instruksi gaya (audiens, suara merek)"
             ],
             "Save glossary": [
                 "Simpan glosarium"
@@ -1080,9 +1008,6 @@
             ],
             "Menus and shared text": [
                 "Menu dan teks bersama"
-            ],
-            "Translation status": [
-                "Status terjemahan"
             ],
             "Integrations": [
                 "Integrasi"
@@ -1518,6 +1443,12 @@
             ],
             "Translating uses your translation engine for every approved comment. Spam and comments waiting for moderation are never sent.": [
                 "Penerjemahan menggunakan mesin terjemahan Anda untuk setiap komentar yang disetujui. Spam dan komentar yang menunggu moderasi tidak pernah dikirim."
+            ],
+            "AI agents are allowed. Reload this page to see the tools.": [
+                "Agen AI diizinkan. Muat ulang halaman ini untuk melihat alat."
+            ],
+            "AI agents are turned off. Their connection address no longer answers.": [
+                "Agen AI dinonaktifkan. Alamat koneksinya tidak lagi merespons."
             ]
         }
     }
