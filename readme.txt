@@ -7,7 +7,7 @@ Tags: translation, multilingual, language switcher, languages
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 3.22.0
+Stable tag: 3.24.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -153,6 +153,39 @@ Yes. Tranzly adds the multilingual parts (hreflang, language and direction, per-
 Yes. Tranzly adds WordPress abilities and its own MCP server at `/wp-json/tranzly/v1/mcp` (WordPress 6.9 or later): languages, engines, translating posts, categories, media, menus and site texts, jobs, status, review, SEO addresses and more — everything the Tranzly screens do, with the same permission checks. In Pro, AI agents can also translate the whole site in the background, run the AI quality check, manage the glossary and export files for human translators. Create an application password under Users, Profile, then follow Tranzly, AI agents (MCP). The same actions are available over the REST API at `/wp-json/wp-abilities/v1/abilities`.
 
 == Changelog ==
+
+= 3.24.2 =
+* Serbian: quotation marks are now „…“ throughout, as the Serbian WordPress translation team writes them.
+
+= 3.24.1 =
+* Translations follow each language's WordPress.org translation team style guide: its quotation marks, spacing before punctuation, apostrophes and ellipsis, and the forms of address it uses.
+
+= 3.24.0 =
+* New: on a translated page, links to your own pages lead to their translations in the same language - in the content, in menus (custom links too) and in page-builder blocks - each with its own translated address. Links to other sites, to files, to pages without a translation and language-switcher links are left as they are. The answer is kept with the page, so a repeat visit costs no extra database query. Turn it off with the `tranzly_localize_links` filter.
+
+= 3.23.5 =
+* Ukrainian: a site's visitors are now «відвідувачі» everywhere; some screens called them «користувачі» (users).
+
+= 3.23.4 =
+* Japanese follows the WordPress.org Japanese team's style guide: a half-width space around Latin text, half-width colons and question marks.
+
+= 3.23.3 =
+* Fix: the licensing SDK's Contact Us screen opens instead of failing with an error on a site whose licensing connection was just reset (for example in the first request after the site moved to a new address).
+
+= 3.23.2 =
+* Security: the AI-app sign-in (MCP OAuth) checks a client's metadata address more strictly before fetching it (a public web address only, a limit per address, and a refused address remembered).
+
+= 3.23.1 =
+* Fix: on a WordPress network where Tranzly is active on some sites only, code on one site that writes a post on another (a network plugin, an import, WP-CLI) no longer hits a database error from Tranzly's tables, which that site does not have.
+
+= 3.23.0 =
+* AI apps such as Claude and ChatGPT can connect by signing in (OAuth 2.1) — no application password needed; every MCP tool declares whether it is read-only or destructive.
+
+= 3.22.2 =
+* Every bundled translation is redone with the current Google model: each locale in its own script (Serbian in Cyrillic), in the register its WordPress translation team uses, with the original spacing, placeholders and entities preserved.
+
+= 3.22.1 =
+* New: the plugin's own icon is back — the Tranzly T/文 card, redrawn clean — in the WordPress admin menu, on WordPress.org and on the licensing screens, instead of a generic translation icon.
 
 = 3.22.0 =
 * Security: the Get help screen no longer creates a temporary support login and a support request never carries a login. It sends your message and, only if you tick it, the site details. Support users created by earlier versions are removed the next time an administrator opens wp-admin.
