@@ -41,6 +41,7 @@ final class Matrix {
 		'tz-e8'   => 'personal',
 		'tz-e9'   => 'personal',
 		'tz-e10'  => 'free',
+		'tz-e11'  => 'free',
 		'tz-c1'   => 'free',
 		'tz-c2'   => 'free',
 		'tz-c3'   => 'free',
@@ -100,7 +101,6 @@ final class Matrix {
 		'adm-4'   => 'free',
 		'adm-5'   => 'free',
 		'adm-6'   => 'free',
-		'adm-7'   => 'personal',
 		'adm-8'   => 'personal',
 		'adm-9'   => 'free',
 		'adm-10'  => 'free',
@@ -123,7 +123,7 @@ final class Matrix {
 		'sh-r2'   => 'free',
 		'sh-r3'   => 'free',
 		'sh-r4'   => 'free',
-		'sh-r5'   => 'business',
+		'sh-r5'   => 'personal',
 		'sh-r6'   => 'free',
 		'sh-r7'   => 'free',
 		'sh-r8'   => 'free',
@@ -148,6 +148,7 @@ final class Matrix {
 		'tz-e8'   => array( 1, true ),
 		'tz-e9'   => array( 1, true ),
 		'tz-e10'  => array( 1, true ),
+		'tz-e11'  => array( 1, true ),
 		'tz-c1'   => array( 2, true ),
 		'tz-c2'   => array( 2, true ),
 		'tz-c3'   => array( 2, true ),
@@ -207,7 +208,6 @@ final class Matrix {
 		'adm-4'   => array( 8, false ),
 		'adm-5'   => array( 8, false ),
 		'adm-6'   => array( 8, false ),
-		'adm-7'   => array( 8, true ),
 		'adm-8'   => array( 8, true ),
 		'adm-9'   => array( 8, false ),
 		'adm-10'  => array( 8, false ),
@@ -236,15 +236,6 @@ final class Matrix {
 		'sh-r8'   => array( 10, true ),
 	);
 
-	/**
-	 * The lowest plan that includes a feature, or null for an unknown id.
-	 *
-	 * @param string $feature Feature id.
-	 * @return string|null
-	 */
-	public static function min_plan( string $feature ): ?string {
-		return self::MIN_PLAN[ $feature ] ?? null;
-	}
 
 	/**
 	 * The plans, lowest first, with their site limits (null = unlimited).
@@ -296,6 +287,7 @@ final class Matrix {
 			'tz-e8'   => __( 'Glossary and do-not-translate list for every engine', 'tranzly' ),
 			'tz-e9'   => __( 'Tone and style instructions', 'tranzly' ),
 			'tz-e10'  => __( 'DeepL\'s billed characters after each translation', 'tranzly' ),
+			'tz-e11'  => __( 'Expert request timeout for translation engines', 'tranzly' ),
 			'tz-c1'   => __( 'Posts, pages and custom post types', 'tranzly' ),
 			'tz-c2'   => __( 'Blocks translated safely', 'tranzly' ),
 			'tz-c3'   => __( 'Categories, tags and custom taxonomies', 'tranzly' ),
@@ -355,7 +347,6 @@ final class Matrix {
 			'adm-4'   => __( 'Cross-promotion between the two plugins', 'tranzly' ),
 			'adm-5'   => __( 'Zinn Digital® hosting promotion', 'tranzly' ),
 			'adm-6'   => __( 'Pro licensing through Freemius (latest SDK)', 'tranzly' ),
-			'adm-7'   => __( 'Free trial of Pro', 'tranzly' ),
 			'adm-8'   => __( 'Bundle: Page Builder Sandwich Pro + Tranzly Pro', 'tranzly' ),
 			'adm-9'   => __( 'Credited to Zinn Digital® Ltd', 'tranzly' ),
 			'adm-10'  => __( 'Synced to GitHub like our other plugins', 'tranzly' ),
@@ -378,7 +369,7 @@ final class Matrix {
 			'sh-r2'   => __( 'Docs site and short video guides', 'tranzly' ),
 			'sh-r3'   => __( 'Feedback and feature-request button', 'tranzly' ),
 			'sh-r4'   => __( 'Beta updates channel', 'tranzly' ),
-			'sh-r5'   => __( 'Priority support', 'tranzly' ),
+			'sh-r5'   => __( 'Full enterprise-level 24/7 support, included', 'tranzly' ),
 			'sh-r6'   => __( 'Bug reporter and support tickets', 'tranzly' ),
 			'sh-r7'   => __( 'Use Freemius fully', 'tranzly' ),
 			'sh-r8'   => __( 'Footprint-free front end, on by default', 'tranzly' ),
